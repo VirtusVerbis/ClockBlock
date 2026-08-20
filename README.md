@@ -53,9 +53,23 @@ The values phase prints a scrollable capture log (`Group \ Tag \ Value`) and tak
 
 ## Supported tags (MVP)
 
-Core tags with live data: `cm.markets.price`, `cm.blockchain.block_height`, `cm.markets.sats_per_dollar`, `cm.nextblock.median_fee`, `coinbase.BTC-USD.spot`, `memes.moscow_time`, `datetime.world.a`.
+Core tags with live data come from the [Clark Moody dashboard](https://bitcoin.clarkmoody.com/dashboard/) WebSocket snapshot (`cm.*` tags), plus `coinbase.BTC-USD.spot`, `memes.moscow_time`, and `datetime.world.a`.
 
-All **28 static group tags** (`static.bitcoin`, `static.b-best`, `static.sell.*`, etc.) are replayed from captured Coinkite samples in `data/tag_samples.json`. Other catalog tags that do not yet have live renderers are also replayed from those samples (`status=SAMPLED`) so they can be added to the clock's favorites list. Re-run `python scripts\crawl_coinkite.py` to refresh samples; restart the server to pick up a new file.
+When Clark Moody is unreachable, the server keeps serving the **last successful snapshot** indefinitely. Tags that have never been fetched live fall back to captured Coinkite samples in `data/tag_samples.json`.
+
+All **28 static group tags** (`static.bitcoin`, `static.b-best`, `static.sell.*`, etc.) are replayed from captured Coinkite samples in `data/tag_samples.json`. Re-run `python scripts\crawl_coinkite.py` to refresh samples; restart the server to pick up a new file.
+
+### Clark Moody live data
+
+| Item | Detail |
+|---|---|
+| Source | `wss://bitcoin.clarkmoody.com/dashboard/ws` (`mod` + `sta` channels) |
+| Refresh | Every 120s by default (`BLOCKCLOCK_CM_REFRESH_SECONDS`) |
+| Circuit breaker | **Always on** when CM is enabled — backs off after failures, hard rate cap (30 attempts/hour) |
+| Disable CM | `BLOCKCLOCK_CM_ENABLED=0` reverts to CoinGecko + mempool.space for 4 core `cm.*` tags |
+| Probe tool | `python scripts\probe_cm_ws.py` dumps a fixture to `tests\fixtures\cm_mod_snapshot.json` |
+
+Key env vars: `BLOCKCLOCK_CM_CIRCUIT_FAILURE_THRESHOLD` (default 3), `BLOCKCLOCK_CM_CIRCUIT_COOLDOWN_SECONDS` (default 900), `BLOCKCLOCK_CM_MAX_ATTEMPTS_PER_HOUR` (default 30), `BLOCKCLOCK_CM_MIN_INTERVAL_SECONDS` (default 60).
 
 Unknown tags (not in the catalog) still return `is_error` on `get_value`. Use `python scripts\audit_tags.py --status SAMPLED` to list tags waiting for a live renderer.
 
@@ -89,8 +103,11 @@ Run `python scripts\audit_tags.py` to classify every catalog tag and write `data
 
 | File | What to look for |
 |---|---|
-| `server/render.py` | **Primary implementation file.** `IMPLEMENTED_TAGS` — tags with live logic. `PLACEHOLDER_TAGS` — tags with stub layouts. `render_tag_value()` — add new `if tag == "..."` branches here for live or placeholder renderers. Unmatched tags fall through to `get_fallback_tag_value()` (sample replay). |
-| `server/data.py` | `MarketSnapshot` and `DataCache` — fetches live BTC price, block height, fees, etc. Extend here when a new tag needs an external API not already cached. |
+| `server/render.py` | **Primary implementation file.** `render_tag_value()` serves `cm.*` tags from the CM cache when enabled; non-`cm` live tags use explicit branches. Unmatched tags fall through to `get_fallback_tag_value()` (sample replay). |
+| `server/data.py` | `MarketSnapshot` and `DataCache` — Clark Moody WebSocket refresh, mandatory circuit breaker, last-good cache |
+| `server/cm_client.py` | WebSocket connect/subscribe and `sta` value extraction |
+| `server/cm_format.py` | Map Clark Moody labels to `cm.*` tags and format 7-panel `tag_value` dicts |
+| `server/cm_circuit.py` | Mandatory circuit breaker and hourly rate cap |
 | `server/display_log.py` | `TagStatus` enum and `classify_result()` — maps a rendered value to `OK` / `PLACEHOLDER` / `SAMPLED` / etc. Update if you add a new status category. |
 | `server/tag_html.py` | HTML preview for the clock Display UI (derived from `tag_value`). Usually no changes needed for a new tag unless the layout is unusual. |
 
@@ -176,8 +193,8 @@ clockblock is an independent project and is not affiliated with Coinkite. It exi
 
 | Source | Role |
 |---|---|
-| [CoinGecko API](https://www.coingecko.com/en/api) | Bitcoin/USD spot price (`cm.markets.price`, `coinbase.BTC-USD.spot`). |
-| [mempool.space API](https://mempool.space/docs/api) | Bitcoin block height (`cm.blockchain.block_height`) and recommended feerates (`cm.nextblock.median_fee`). |
+| [Clark Moody dashboard WebSocket](https://bitcoin.clarkmoody.com/dashboard/) | Primary live source for `cm.*` tags (one snapshot per refresh) |
+| [CoinGecko API](https://www.coingecko.com/en/api) | `coinbase.BTC-USD.spot` fallback price when CM price unavailable |
 
 ### Python libraries
 

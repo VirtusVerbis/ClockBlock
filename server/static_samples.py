@@ -116,5 +116,9 @@ def get_fallback_tag_value(tag: str) -> dict[str, Any] | None:
     return deepcopy(sample)
 
 
+def cm_fallback_samples() -> dict[str, dict[str, Any]]:
+    return {tag: sample for tag, sample in _ALL_SAMPLES.items() if tag.startswith("cm.")}
+
+
 def sample_label_for_tag(tag: str) -> str:
     return _SAMPLE_LABELS.get(tag, tag)

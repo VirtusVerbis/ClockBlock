@@ -7,7 +7,8 @@ from typing import Any
 
 from server.catalog import load_catalog
 from server.config import settings
-from server.render import IMPLEMENTED_TAGS, PLACEHOLDER_TAGS
+from server.data import MarketSnapshot
+from server.render import IMPLEMENTED_TAGS, PLACEHOLDER_TAGS, is_implemented_tag
 
 log = logging.getLogger("server.display")
 
@@ -63,7 +64,7 @@ def format_compact_display(contents: list[str] | None) -> str:
     return "".join(parts)
 
 
-def classify_result(tag: str, value: dict[str, Any]) -> TagStatus:
+def classify_result(tag: str, value: dict[str, Any], snap: MarketSnapshot | None = None) -> TagStatus:
     from server.catalog import all_known_tags
 
     if not value.get("is_error"):
@@ -72,12 +73,16 @@ def classify_result(tag: str, value: dict[str, Any]) -> TagStatus:
         br_text = value.get("br_text")
         if br_text and "placeholder" in str(br_text).lower():
             return TagStatus.PLACEHOLDER
+        if snap is not None and is_implemented_tag(tag, snap):
+            return TagStatus.OK
         if tag not in IMPLEMENTED_TAGS:
             return TagStatus.SAMPLED
         return TagStatus.OK
 
     if tag not in all_known_tags():
         return TagStatus.UNKNOWN
+    if snap is not None and is_implemented_tag(tag, snap):
+        return TagStatus.MISSING_DATA
     if tag in IMPLEMENTED_TAGS:
         return TagStatus.MISSING_DATA
     return TagStatus.UNIMPLEMENTED
@@ -134,8 +139,9 @@ def log_display_value(
     client_uuid: str | None,
     tag: str,
     value: dict[str, Any],
+    snap: MarketSnapshot | None = None,
 ) -> None:
-    status = classify_result(tag, value)
+    status = classify_result(tag, value, snap=snap)
     log.info("%s", format_log_line(client_uuid=client_uuid, tag=tag, value=value, status=status))
 
 

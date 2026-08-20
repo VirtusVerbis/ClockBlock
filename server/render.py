@@ -1,27 +1,50 @@
 from __future__ import annotations
 
 import math
+from copy import deepcopy
 from datetime import datetime
 from typing import Any
 from zoneinfo import ZoneInfo
 
 from server.catalog import all_known_tags
+from server.config import settings
 from server.data import MarketSnapshot
 from server.static_samples import get_fallback_tag_value, get_static_tag_value, static_tag_ids
 
-IMPLEMENTED_TAGS: frozenset[str] = frozenset(
+NON_CM_IMPLEMENTED_TAGS: frozenset[str] = frozenset(
     {
-        "cm.markets.price",
         "coinbase.BTC-USD.spot",
-        "cm.blockchain.block_height",
-        "cm.markets.sats_per_dollar",
-        "cm.nextblock.median_fee",
         "memes.moscow_time",
         "datetime.world.a",
     }
 ) | static_tag_ids()
 
+IMPLEMENTED_TAGS: frozenset[str] = NON_CM_IMPLEMENTED_TAGS | frozenset(
+    {
+        "cm.markets.price",
+        "cm.blockchain.block_height",
+        "cm.markets.sats_per_dollar",
+        "cm.nextblock.median_fee",
+    }
+)
+
 PLACEHOLDER_TAGS: frozenset[str] = frozenset({"halvening.expected"})
+
+
+def cm_live_tags(snap: MarketSnapshot) -> frozenset[str]:
+    if settings.cm.enabled and snap.cm_tag_values:
+        return frozenset(tag for tag in snap.cm_tag_values if tag.startswith("cm."))
+    return frozenset()
+
+
+def is_implemented_tag(tag: str, snap: MarketSnapshot) -> bool:
+    if tag in PLACEHOLDER_TAGS:
+        return True
+    if tag in cm_live_tags(snap):
+        return True
+    if settings.cm.enabled:
+        return tag in NON_CM_IMPLEMENTED_TAGS
+    return tag in IMPLEMENTED_TAGS
 
 
 def _error_tag_value(tag: str, label: str | None = None) -> dict[str, Any]:
@@ -71,6 +94,15 @@ def render_tag_value(tag: str, snap: MarketSnapshot, tz_name: str = "UTC") -> di
     static_value = get_static_tag_value(tag)
     if static_value is not None:
         return static_value
+
+    if settings.cm.enabled and tag.startswith("cm."):
+        cached = snap.cm_tag_values.get(tag)
+        if cached:
+            return deepcopy(cached)
+        fallback = get_fallback_tag_value(tag)
+        if fallback is not None:
+            return fallback
+        return _error_tag_value(tag)
 
     if tag == "cm.markets.price":
         if snap.btc_usd is None:
@@ -208,7 +240,6 @@ def render_tag_value(tag: str, snap: MarketSnapshot, tz_name: str = "UTC") -> di
         }
 
     if tag == "halvening.expected":
-        # Placeholder layout until a dedicated halving calculator is added.
         return {
             "tag": tag,
             "label": "Upcoming Halvening Expected",

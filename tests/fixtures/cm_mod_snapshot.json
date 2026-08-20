@@ -1,0 +1,2770 @@
+{
+  "handshake": {
+    "page_url": "https://bitcoin.clarkmoody.com/dashboard/"
+  },
+  "mod": [
+    {
+      "rows": [
+        {
+          "slug": "p-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "p-label",
+              "quiet": true,
+              "label": "Price"
+            },
+            {
+              "type": "price",
+              "slug": "p",
+              "def": "Market price of Bitcoin",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "sd-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "sd-label",
+              "quiet": true,
+              "label": "Sats per Dollar"
+            },
+            {
+              "type": "integer",
+              "slug": "sd",
+              "def": "Value of one US Dollar, expressed in Satoshis",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "c-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "c-label",
+              "quiet": true,
+              "label": "Market Capitalization"
+            },
+            {
+              "type": "price",
+              "slug": "c",
+              "def": "Product of market price times total mined supply",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "markets",
+      "name": "Markets",
+      "order": 10,
+      "help": "Bitcoin spot price and futures information",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "links-row",
+          "noInfo": true,
+          "cells": [
+            {
+              "type": "link",
+              "slug": "a",
+              "quiet": true
+            }
+          ]
+        }
+      ],
+      "slug": "links",
+      "name": " ",
+      "order": 15,
+      "help": null,
+      "feature": false,
+      "headless": true
+    },
+    {
+      "rows": [
+        {
+          "slug": "athp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "athp-label",
+              "quiet": true,
+              "label": "All-Time High Price"
+            },
+            {
+              "type": "price",
+              "slug": "athp",
+              "def": "Highest Bitcoin price in history",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "athdd-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "athdd-label",
+              "quiet": true,
+              "label": "Decline from ATH"
+            },
+            {
+              "type": "number",
+              "slug": "athdd",
+              "def": "Percentage change relative to all-time high",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "athd-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "athd-label",
+              "quiet": true,
+              "label": "ATH Date"
+            },
+            {
+              "type": "date",
+              "slug": "athd",
+              "def": "Date when the all-time high occurred"
+            }
+          ]
+        },
+        {
+          "slug": "athda-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "athda-label",
+              "quiet": true,
+              "label": "Days Since ATH"
+            },
+            {
+              "type": "integer",
+              "slug": "athda",
+              "def": "Number of days since Bitcoin price was at all-time high",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        }
+      ],
+      "slug": "all-time-high",
+      "name": "All-Time High",
+      "order": 16,
+      "help": "Bitcoin all-time high price stats",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "goz-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "goz-label",
+              "quiet": true,
+              "label": "Bitcoin priced in Gold"
+            },
+            {
+              "type": "number",
+              "slug": "goz",
+              "def": "Market price of Bitcoin, priced in Gold ounces. Gold price from PAXG exchange rate.",
+              "sep": true,
+              "unit": " oz",
+              "places": 1
+            }
+          ]
+        },
+        {
+          "slug": "cvg-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "cvg-label",
+              "quiet": true,
+              "label": "Bitcoin vs Gold Market Cap"
+            },
+            {
+              "type": "number",
+              "slug": "cvg",
+              "def": "Market capitalization of Bitcoin as a percentage of gold's market cap",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "commodity-markets",
+      "name": "Gold",
+      "order": 18,
+      "help": "Bitcoin compared with gold",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "trb-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "trb-label",
+              "quiet": true,
+              "label": "Held in Corp. Treasuries"
+            },
+            {
+              "type": "number",
+              "slug": "trb",
+              "def": "The amount of Bitcoin held in corporate treasuries.",
+              "sep": true,
+              "unit": " BTC",
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "trv-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "trv-label",
+              "quiet": true,
+              "label": "Value in Corp. Treasuries"
+            },
+            {
+              "type": "price",
+              "slug": "trv",
+              "def": "The value of Bitcoin held in corporate treasuries.",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "trp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "trp-label",
+              "quiet": true,
+              "label": "Supply Pct. in Corp. Treasuries"
+            },
+            {
+              "type": "number",
+              "slug": "trp",
+              "def": "The proportion of the total Bitcoin supply held in corporate treasuries.",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "treasuries",
+      "name": "Corporate Treasuries",
+      "order": 19,
+      "help": "Bitcoin held on corporate balance sheets. Data from <a href=\"https://bitcointreasuries.org/\" target=\"_blank\">bitcointreasuries.org</a>.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "s-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "s-label",
+              "quiet": true,
+              "label": "Money Supply"
+            },
+            {
+              "type": "number",
+              "slug": "s",
+              "def": "Total amount of Bitcoin in existence",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "pc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "pc-label",
+              "quiet": true,
+              "label": "Percentage Issued"
+            },
+            {
+              "type": "number",
+              "slug": "pc",
+              "def": "Percentage of total potential money supply issued to date",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "unsp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "unsp-label",
+              "quiet": true,
+              "label": "Unspendable"
+            },
+            {
+              "type": "number",
+              "slug": "unsp",
+              "def": "Number of provably unspendable coins, either via unclaimed rewards, null data outputs, BIP30 restrictions, or the Genesis Block.",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "rem-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "rem-label",
+              "quiet": true,
+              "label": "Issuance Remaining"
+            },
+            {
+              "type": "number",
+              "slug": "rem",
+              "def": "Total potential future coin issuance.",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "supply",
+      "name": "Supply",
+      "order": 20,
+      "help": "Bitcoin money supply information",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "h-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "h-label",
+              "quiet": true,
+              "label": "Block Height"
+            },
+            {
+              "type": "integer",
+              "slug": "h",
+              "def": "Number of blocks in the blockchain",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "utxos-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "utxos-label",
+              "quiet": true,
+              "label": "UTXO Set Size"
+            },
+            {
+              "type": "integer",
+              "slug": "utxos",
+              "def": "Number of unspent transaction outputs (UTXOs). Each Bitcoin transaction consumes some inputs and spends them to new outputs. Until outputs are spent, they count toward the UTXO set size.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "r365-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "r365-label",
+              "quiet": true,
+              "label": "Block Time, Prior Year"
+            },
+            {
+              "type": "interval",
+              "slug": "r365",
+              "def": "Average time to produce a block over the prior year"
+            }
+          ]
+        },
+        {
+          "slug": "cs-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "cs-label",
+              "quiet": true,
+              "label": "Chain Size"
+            },
+            {
+              "type": "number",
+              "slug": "cs",
+              "def": "Disk space required for the full blockchain",
+              "sep": true,
+              "unit": " GB",
+              "places": 1
+            }
+          ]
+        },
+        {
+          "slug": "nds-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nds-label",
+              "quiet": true,
+              "label": "OP_RETURN Data"
+            },
+            {
+              "type": "number",
+              "slug": "nds",
+              "def": "Disk space required for the null data outputs",
+              "sep": true,
+              "unit": " GB",
+              "places": 1
+            }
+          ]
+        }
+      ],
+      "slug": "blockchain",
+      "name": "Blockchain",
+      "order": 21,
+      "help": "The Bitcoin Blockchain",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "nn-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nn-label",
+              "quiet": true,
+              "label": "Reachable Bitcoin Nodes"
+            },
+            {
+              "type": "integer",
+              "slug": "nn",
+              "def": "Estimate of the total number of reachable Bitcoin nodes in the network",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "nt-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nt-label",
+              "quiet": true,
+              "label": "Bitcoin Tor Nodes"
+            },
+            {
+              "type": "integer",
+              "slug": "nt",
+              "def": "Number of Bitcoin nodes reachable over the Tor network",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "ntp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "ntp-label",
+              "quiet": true,
+              "label": "Percentage Tor Nodes"
+            },
+            {
+              "type": "number",
+              "slug": "ntp",
+              "def": "Proportion of the Bitcoin nodes listening on the Tor network",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "bitnodes",
+      "name": "Bitcoin Network",
+      "order": 24,
+      "help": "Stats about the Bitcoin Network, reported by Btcnodes @ btcnodes.io",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "lnbtc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "lnbtc-label",
+              "quiet": true,
+              "label": "Total Capacity"
+            },
+            {
+              "type": "number",
+              "slug": "lnbtc",
+              "def": "Bitcoin contained in public Lightning channels",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "lnusd-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "lnusd-label",
+              "quiet": true,
+              "label": "Capacity Value"
+            },
+            {
+              "type": "price",
+              "slug": "lnusd",
+              "def": "Notional value of Lightning Network capacity",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "lnn-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "lnn-label",
+              "quiet": true,
+              "label": "Total Nodes"
+            },
+            {
+              "type": "integer",
+              "slug": "lnn",
+              "def": "Total number of nodes visible to the backing Lightning node",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "lnch-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "lnch-label",
+              "quiet": true,
+              "label": "Total Channels"
+            },
+            {
+              "type": "integer",
+              "slug": "lnch",
+              "def": "Total number of channels visible to the backing Lightning node",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "lntbtc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "lntbtc-label",
+              "quiet": true,
+              "label": "Tor Capacity"
+            },
+            {
+              "type": "number",
+              "slug": "lntbtc",
+              "def": "Capacity of channels with at least one node on Tor",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "lntbtcp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "lntbtcp-label",
+              "quiet": true,
+              "label": "Percentage Tor Capacity"
+            },
+            {
+              "type": "number",
+              "slug": "lntbtcp",
+              "def": "Proportion of total capacity in Tor channels",
+              "sep": true,
+              "unit": "%",
+              "places": 1
+            }
+          ]
+        },
+        {
+          "slug": "lntn-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "lntn-label",
+              "quiet": true,
+              "label": "Tor Nodes"
+            },
+            {
+              "type": "integer",
+              "slug": "lntn",
+              "def": "Number of Lightning nodes available on Tor",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        }
+      ],
+      "slug": "lightning",
+      "name": "Lightning Network (Public)",
+      "order": 25,
+      "help": "The Lightning Network is a second layer on top of the blockchain designed for instant, private settlement of Bitcoin payments. All metrics are reported from public nodes and channels. Additional nodes and capacity exist beyond this public view into the network.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "bfxin-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "bfxin-label",
+              "quiet": true,
+              "label": "Inbound Capacity"
+            },
+            {
+              "type": "number",
+              "slug": "bfxin",
+              "def": "Bitcoin on the peer side of Bitfinex channels",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "bfxout-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "bfxout-label",
+              "quiet": true,
+              "label": "Outbound Capacity"
+            },
+            {
+              "type": "number",
+              "slug": "bfxout",
+              "def": "Bitcoin on the exchange side of Bitfinex channels",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "bfxch-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "bfxch-label",
+              "quiet": true,
+              "label": "Bitfinex Channels"
+            },
+            {
+              "type": "integer",
+              "slug": "bfxch",
+              "def": "Total number of channels visible to the Bitfinex Lightning node",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        }
+      ],
+      "slug": "bfxln",
+      "name": "Bitfinex Lightning Node",
+      "order": 26,
+      "help": "Stats about the Bitfinex Lightning Node, reported by Bitfinex",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "txt-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "txt-label",
+              "quiet": true,
+              "label": "Total All Time"
+            },
+            {
+              "type": "integer",
+              "slug": "txt",
+              "def": "Total number of transactions processed by the Bitcoin network",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "txr-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "txr-label",
+              "quiet": true,
+              "label": "Rate, 30 days"
+            },
+            {
+              "type": "number",
+              "slug": "txr",
+              "def": "Average number of transactions per second over the last 30 days",
+              "sep": true,
+              "unit": " tx/s",
+              "places": 1
+            }
+          ]
+        },
+        {
+          "slug": "txc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "txc-label",
+              "quiet": true,
+              "label": "Count, 30 days"
+            },
+            {
+              "type": "integer",
+              "slug": "txc",
+              "def": "Number of transactions confirmed in the last 30 days",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        }
+      ],
+      "slug": "transactions",
+      "name": "Transactions",
+      "order": 28,
+      "help": "Each transaction is a transfer of some amount of value on the network.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "hrq-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "hrq-label",
+              "quiet": true,
+              "label": "Hash Rate, 90 Days"
+            },
+            {
+              "type": "number",
+              "slug": "hrq",
+              "def": "Estimated hash rate over the previous quarter",
+              "sep": true,
+              "unit": " EH/s",
+              "places": 1
+            }
+          ]
+        },
+        {
+          "slug": "cw-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "cw-label",
+              "quiet": true,
+              "label": "Chain Work"
+            },
+            {
+              "type": "number",
+              "slug": "cw",
+              "def": "Base-2 logarithm of the total number of hashes performed to reach the current blockchain tip.",
+              "sep": true,
+              "unit": " bits",
+              "places": 1
+            }
+          ]
+        },
+        {
+          "slug": "crw-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "crw-label",
+              "quiet": true,
+              "label": "Chain Rewrite Days"
+            },
+            {
+              "type": "integer",
+              "slug": "crw",
+              "def": "At the current hash rate, the number of days it would take to perform the total number of hashes spent on the entire blockchain.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "mry-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "mry-label",
+              "quiet": true,
+              "label": "Annual Mining Revenue"
+            },
+            {
+              "type": "price",
+              "slug": "mry",
+              "def": "Block subsidy plus fees, in dollar terms, over the prior 365 days.",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "security",
+      "name": "Chain Security",
+      "order": 29,
+      "help": "Metrics related to the proof-of-work security of the blockchain.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "hra-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "hra-label",
+              "quiet": true,
+              "label": "Hash Rate, 2016 Blocks"
+            },
+            {
+              "type": "number",
+              "slug": "hra",
+              "def": "Estimated hash rate over the previous 2016 blocks, or one difficulty adjustment period",
+              "sep": true,
+              "unit": " EH/s",
+              "places": 1
+            }
+          ]
+        },
+        {
+          "slug": "d-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "d-label",
+              "quiet": true,
+              "label": "Difficulty"
+            },
+            {
+              "type": "scientific",
+              "slug": "d",
+              "def": "Required threshold for mining proof-of-work",
+              "sep": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "de-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "de-label",
+              "quiet": true,
+              "label": "Difficulty Epoch"
+            },
+            {
+              "type": "integer",
+              "slug": "de",
+              "def": "Each time the difficulty adjusts, it signals the beginning of a new difficulty epoch.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "dc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "dc-label",
+              "quiet": true,
+              "label": "Last Difficulty Change"
+            },
+            {
+              "type": "number",
+              "slug": "dc",
+              "def": "Amount of the last change in mining difficulty",
+              "sep": true,
+              "unit": "%",
+              "places": 1
+            }
+          ]
+        },
+        {
+          "slug": "r2016-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "r2016-label",
+              "quiet": true,
+              "label": "Block Time, 2016 Blocks"
+            },
+            {
+              "type": "interval",
+              "slug": "r2016",
+              "def": "The block interval over the previous 2016 blocks. The network targets blocks every 10 minutes."
+            }
+          ]
+        }
+      ],
+      "slug": "mining",
+      "name": "Mining",
+      "order": 30,
+      "help": "Economics of Bitcoin mining",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "db-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "db-label",
+              "quiet": true,
+              "label": "Blocks to Retarget"
+            },
+            {
+              "type": "integer",
+              "slug": "db",
+              "def": "Every 2016 blocks, the network adjusts the mining difficulty to moderate block issuance rate",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "dt-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "dt-label",
+              "quiet": true,
+              "label": "Retarget Date"
+            },
+            {
+              "type": "date",
+              "slug": "dt",
+              "def": "Estimated date of the next difficulty adjustment"
+            }
+          ]
+        },
+        {
+          "slug": "dest-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "dest-label",
+              "quiet": true,
+              "label": "Estimated Difficulty Change"
+            },
+            {
+              "type": "number",
+              "slug": "dest",
+              "def": "Predicted change in the network difficulty at the next adjustment. The network adjust difficulty to target a block time of ten minutes.",
+              "sep": true,
+              "unit": "%",
+              "places": 1
+            }
+          ]
+        },
+        {
+          "slug": "radj-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "radj-label",
+              "quiet": true,
+              "label": "Block Time, Diff. Epoch"
+            },
+            {
+              "type": "interval",
+              "slug": "radj",
+              "def": "The average block interval since the last difficulty adjustment."
+            }
+          ]
+        }
+      ],
+      "slug": "retarget",
+      "name": "Difficulty Retarget",
+      "order": 31,
+      "help": "Metrics related to the mining difficulty adjustment. Every 2016 blocks, the mining consensus rules retarget the proof-of-work threshold to bring the block issuance rate closer to a 10 minute interval.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "r-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "r-label",
+              "quiet": true,
+              "label": "Block Subsidy"
+            },
+            {
+              "type": "number",
+              "slug": "r",
+              "def": "New Bitcoin issued to the miner of each block",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "rv-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "rv-label",
+              "quiet": true,
+              "label": "Block Subsidy Value"
+            },
+            {
+              "type": "price",
+              "slug": "rv",
+              "def": "Dollar value of block subsidy",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "mhr-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "mhr-label",
+              "quiet": true,
+              "label": "Daily PHash/s Revenue"
+            },
+            {
+              "type": "integer",
+              "slug": "mhr",
+              "def": "Expected daily mining revenue per PHash/s of hash power, expressed in Satoshis.",
+              "sep": true,
+              "unit": " sats",
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "mhrv-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "mhrv-label",
+              "quiet": true,
+              "label": "Daily PHash/s Value"
+            },
+            {
+              "type": "price",
+              "slug": "mhrv",
+              "def": "Expected daily mining revenue per PHash/s of hash power, expressed in dollars.",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "fb-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "fb-label",
+              "quiet": true,
+              "label": "Avg. Fees per Block"
+            },
+            {
+              "type": "number",
+              "slug": "fb",
+              "def": "Average transaction fees per block over the last 2016 blocks.",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "fp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "fp-label",
+              "quiet": true,
+              "label": "Avg. Fees vs. Reward"
+            },
+            {
+              "type": "number",
+              "slug": "fp",
+              "def": "Transaction fees relative to the total block reward, last 2016 blocks.",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "mining-economics",
+      "name": "Mining Economics",
+      "order": 32,
+      "help": "Key metrics related to the financial side of mining.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "he-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "he-label",
+              "quiet": true,
+              "label": "Subsidy Epoch"
+            },
+            {
+              "type": "integer",
+              "slug": "he",
+              "def": "Each subsidy epoch is the time between halvings. The first epoch ended with the first halving.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "hb-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "hb-label",
+              "quiet": true,
+              "label": "Blocks to Halving"
+            },
+            {
+              "type": "integer",
+              "slug": "hb",
+              "def": "Every 210,000 blocks, the block reward decreases by half",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "ht-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "ht-label",
+              "quiet": true,
+              "label": "Halving Estimate"
+            },
+            {
+              "type": "date",
+              "slug": "ht",
+              "def": "Estimated date of the next block reward halving"
+            }
+          ]
+        }
+      ],
+      "slug": "halvings",
+      "name": "Halvings",
+      "order": 35,
+      "help": "Information about the supply schedule",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "mt-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "mt-label",
+              "quiet": true,
+              "label": "Transactions"
+            },
+            {
+              "type": "integer",
+              "slug": "mt",
+              "def": "Number of pending transactions in the mempool",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "lbt-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "lbt-label",
+              "quiet": true,
+              "label": "Time Since Last Block"
+            },
+            {
+              "type": "elapsed",
+              "slug": "lbt",
+              "def": "How much time has elapsed since the last block was found"
+            }
+          ]
+        },
+        {
+          "slug": "maf-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "maf-label",
+              "quiet": true,
+              "label": "Minimum Fee Rate"
+            },
+            {
+              "type": "number",
+              "slug": "maf",
+              "def": "Minimum transaction fee required to enter the mempool",
+              "sep": true,
+              "unit": " sat/vB",
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "mempool",
+      "name": "Mempool",
+      "order": 40,
+      "help": "The memory pool holds unconfirmed transactions. The number of transactions in the mempool, and the fees paid, determines how long it takes for new transactions to be confirmed in a block.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "nbtx-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nbtx-label",
+              "quiet": true,
+              "label": "Transactions"
+            },
+            {
+              "type": "integer",
+              "slug": "nbtx",
+              "def": "Number of transactions to be included in next block",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "nbo-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nbo-label",
+              "quiet": true,
+              "label": "Output"
+            },
+            {
+              "type": "number",
+              "slug": "nbo",
+              "def": "Total Bitcoin output amount for transactions in the next block",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "nbov-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nbov-label",
+              "quiet": true,
+              "label": "Output Value"
+            },
+            {
+              "type": "price",
+              "slug": "nbov",
+              "def": "Dollar value of total transaction output in the next block",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "nbr-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nbr-label",
+              "quiet": true,
+              "label": "Reward"
+            },
+            {
+              "type": "number",
+              "slug": "nbr",
+              "def": "Total Bitcoin for the next block reward. Includes subsidy and fees.",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "nbrv-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nbrv-label",
+              "quiet": true,
+              "label": "Reward Value"
+            },
+            {
+              "type": "price",
+              "slug": "nbrv",
+              "def": "Dollar value of total block reward in the next block",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "nbfp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nbfp-label",
+              "quiet": true,
+              "label": "Fees vs. Reward"
+            },
+            {
+              "type": "number",
+              "slug": "nbfp",
+              "def": "Next block fees as a fraction of the total block reward",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "nbmf-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "nbmf-label",
+              "quiet": true,
+              "label": "Median Fee"
+            },
+            {
+              "type": "integer",
+              "slug": "nbmf",
+              "def": "Median fee rate predicted for next block",
+              "sep": true,
+              "unit": " sat/vB",
+              "places": 0
+            }
+          ]
+        }
+      ],
+      "slug": "nextblock",
+      "name": "Predicted Next Block",
+      "order": 41,
+      "help": "Estimates of the next block to be mined, based on transactions in the mempool",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "tfr-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "tfr-label",
+              "quiet": true,
+              "label": "Fee Rate"
+            },
+            {
+              "type": "integer",
+              "slug": "tfr",
+              "def": "Average fee rate over the last 2016 blocks, expressed in Satoshis per vByte",
+              "sep": true,
+              "unit": " sat/vB",
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "tfp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "tfp-label",
+              "quiet": true,
+              "label": "Fee Percentage"
+            },
+            {
+              "type": "number",
+              "slug": "tfp",
+              "def": "Average transaction fee as a percentage of output sent, 2016 blocks",
+              "sep": true,
+              "unit": "%",
+              "places": 4
+            }
+          ]
+        },
+        {
+          "slug": "tfv-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "tfv-label",
+              "quiet": true,
+              "label": "Fee Value"
+            },
+            {
+              "type": "price",
+              "slug": "tfv",
+              "def": "Average transaction fee in dollars, over the last 2016 blocks",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "tx-fees",
+      "name": "Transaction Fees",
+      "order": 50,
+      "help": "Analysis of transaction fees over the last 2016 blocks",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "f2-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "f2-label",
+              "quiet": true,
+              "label": "Immediate"
+            },
+            {
+              "type": "integer",
+              "slug": "f2",
+              "def": "Fee required to confirm a transaction as soon as possible",
+              "sep": true,
+              "unit": " sat/vB",
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "f6-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "f6-label",
+              "quiet": true,
+              "label": "Hour"
+            },
+            {
+              "type": "integer",
+              "slug": "f6",
+              "def": "Fee required to confirm a transaction within an hour",
+              "sep": true,
+              "unit": " sat/vB",
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "f144-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "f144-label",
+              "quiet": true,
+              "label": "Day"
+            },
+            {
+              "type": "integer",
+              "slug": "f144",
+              "def": "Fee required to confirm a transaction within a day",
+              "sep": true,
+              "unit": " sat/vB",
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "f1008-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "f1008-label",
+              "quiet": true,
+              "label": "Week"
+            },
+            {
+              "type": "integer",
+              "slug": "f1008",
+              "def": "Fee required to confirm a transaction within a week",
+              "sep": true,
+              "unit": " sat/vB",
+              "places": 0
+            }
+          ]
+        }
+      ],
+      "slug": "fees",
+      "name": "Fee Estimates",
+      "order": 50,
+      "help": "Estimated fees required for inclusion in a certain timeframe.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "wpua-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "wpua-label",
+              "quiet": true,
+              "label": "Unspent Capacity"
+            },
+            {
+              "type": "number",
+              "slug": "wpua",
+              "def": "Amount of unspent Bitcoin in the Whirlpool system. This includes cycled and pre-mix coins.",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "wpuv-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "wpuv-label",
+              "quiet": true,
+              "label": "Unspent Value"
+            },
+            {
+              "type": "price",
+              "slug": "wpuv",
+              "def": "Value of Whirlpool unspent outputs",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "wpuc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "wpuc-label",
+              "quiet": true,
+              "label": "Unspent Count"
+            },
+            {
+              "type": "integer",
+              "slug": "wpuc",
+              "def": "Number of Whirlpool Bitcoin unspent outputs",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "wpvm-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "wpvm-label",
+              "quiet": true,
+              "label": "tx<sub>0</sub> Volume, 30 days"
+            },
+            {
+              "type": "number",
+              "slug": "wpvm",
+              "def": "Total volume entering Whirlpool over the prior month",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "wpsa-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "wpsa-label",
+              "quiet": true,
+              "label": "Spent Cycle Output, 30 days"
+            },
+            {
+              "type": "number",
+              "slug": "wpsa",
+              "def": "Amount of Whirlpool-cycled Bitcoin spent over the prior month. This does not include outputs joining another cycle.",
+              "sep": true,
+              "unit": " BTC",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "wpjm-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "wpjm-label",
+              "quiet": true,
+              "label": "Cycles, 30 days"
+            },
+            {
+              "type": "integer",
+              "slug": "wpjm",
+              "def": "Number of coinjoin cycles in the prior month",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        }
+      ],
+      "slug": "whirlpool",
+      "name": "Samourai Whirlpool",
+      "order": 55,
+      "help": "Usage of the Samourai Wallet Whirlpool coinjoin coordination service. Values are derived from on-chain analysis.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "ir-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "ir-label",
+              "quiet": true,
+              "label": "Realized Monetary Inflation"
+            },
+            {
+              "type": "number",
+              "slug": "ir",
+              "def": "Money supply increase over prior 365 days",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "ie-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "ie-label",
+              "quiet": true,
+              "label": "Forward Monetary Inflation"
+            },
+            {
+              "type": "number",
+              "slug": "ie",
+              "def": "Estimated one-year future inflation",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "vel-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "vel-label",
+              "quiet": true,
+              "label": "Velocity of Money"
+            },
+            {
+              "type": "number",
+              "slug": "vel",
+              "def": "Velocity is the turnover of the money supply over the prior year, defined as the sum of all transaction outputs divided by the supply.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "ovd-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "ovd-label",
+              "quiet": true,
+              "label": "Daily Value Throughput"
+            },
+            {
+              "type": "price",
+              "slug": "ovd",
+              "def": "The average daily value of all outputs processed over the most recent difficulty adjustment period (2016 blocks).",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "economics",
+      "name": "Economics",
+      "order": 60,
+      "help": "Fundamental monetary properties of Bitcoin",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "s2fr-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "s2fr-label",
+              "quiet": true,
+              "label": "Realized Stock-to-Flow Ratio"
+            },
+            {
+              "type": "integer",
+              "slug": "s2fr",
+              "def": "Prior year existing money stock divided by new supply",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "s2fp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "s2fp-label",
+              "quiet": true,
+              "label": "S2F Price"
+            },
+            {
+              "type": "price",
+              "slug": "s2fp",
+              "def": "Price predicted by S2F model",
+              "sep": true,
+              "unit": "$",
+              "prefix": true,
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "s2fe-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "s2fe-label",
+              "quiet": true,
+              "label": "Forward Stock-to-Flow Ratio"
+            },
+            {
+              "type": "integer",
+              "slug": "s2fe",
+              "def": "Existing money stock divided by estimated supply increase",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        }
+      ],
+      "slug": "s2f",
+      "name": "Stock-to-Flow (S2F)",
+      "order": 70,
+      "help": "Quantities related to the Stock-to-Flow analysis of @100trillionUSD",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "opkhp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "opkhp-label",
+              "quiet": true,
+              "label": "Pubkey Hash"
+            },
+            {
+              "type": "number",
+              "slug": "opkhp",
+              "def": "Pay to Pubkey Hash (P2PKH) addresses start with 1 and represent a single public key.",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "oshp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "oshp-label",
+              "quiet": true,
+              "label": "Script Hash"
+            },
+            {
+              "type": "number",
+              "slug": "oshp",
+              "def": "Pay to Script Hash (P2SH) addresses present a much more general validation scheme that can encode an arbitrary script. These start with \"3\" and are common for multi-signature setups.",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "owpkp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "owpkp-label",
+              "quiet": true,
+              "label": "SegWit v0 Pubkey Hash"
+            },
+            {
+              "type": "number",
+              "slug": "owpkp",
+              "def": "Pay to Witness Pubkey Hash (P2WPKH) addresses are version 0 segregated witness (SegWit) programs and behave similarly to P2PKH. All version 0 SegWit addresses start with \"bc1q\"",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "owshp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "owshp-label",
+              "quiet": true,
+              "label": "SegWit v0 Script Hash"
+            },
+            {
+              "type": "number",
+              "slug": "owshp",
+              "def": "Pay to Witness Script Hash (P2WSH) addresses are version 0 segregated witness (SegWit) programs and behave similarly to P2SH. All version 0 SegWit addresses start with \"bc1q\"",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        },
+        {
+          "slug": "otrp-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "otrp-label",
+              "quiet": true,
+              "label": "Taproot"
+            },
+            {
+              "type": "number",
+              "slug": "otrp",
+              "def": "Taproot outputs pay to version 1 segregated witness (SegWit) programs conforming to BIP-340 and 341. All version 1 SegWit addresses start with \"bc1p\"",
+              "sep": true,
+              "unit": "%",
+              "places": 2
+            }
+          ]
+        }
+      ],
+      "slug": "output-vol",
+      "name": "Output Type Volume (90 Days)",
+      "order": 80,
+      "help": "Transaction outputs are encumbered with a script that must be satisfied in order to spend them later. Certain script forms have a standard representation called an address or invoice. Values reported here are the proportion of output value sent to each output type over the prior 90 days.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "omsc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "omsc-label",
+              "quiet": true,
+              "label": "Bare Multisig"
+            },
+            {
+              "type": "integer",
+              "slug": "omsc",
+              "def": "Bare multisig (P2MS) outputs declare the public keys and threshold required for signing within the output itself.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "onsc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "onsc-label",
+              "quiet": true,
+              "label": "Non-standard"
+            },
+            {
+              "type": "integer",
+              "slug": "onsc",
+              "def": "Non-standard outputs do not fit in the other categories.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "ondc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "ondc-label",
+              "quiet": true,
+              "label": "Nulldata (OP_RETURN)"
+            },
+            {
+              "type": "integer",
+              "slug": "ondc",
+              "def": "Nulldata outputs simply add data to the blockchain and are unspendable.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "opkc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "opkc-label",
+              "quiet": true,
+              "label": "Pubkey"
+            },
+            {
+              "type": "integer",
+              "slug": "opkc",
+              "def": "Pubkey (P2PK) outputs are a bare elliptic curve public key.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "opkhc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "opkhc-label",
+              "quiet": true,
+              "label": "Pubkey Hash"
+            },
+            {
+              "type": "integer",
+              "slug": "opkhc",
+              "def": "Pay to Pubkey Hash (P2PKH) addresses start with 1 and represent a single public key.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "oshc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "oshc-label",
+              "quiet": true,
+              "label": "Script Hash"
+            },
+            {
+              "type": "integer",
+              "slug": "oshc",
+              "def": "Pay to Script Hash (P2SH) addresses present a much more general validation scheme that can encode an arbitrary script. These start with \"3\" and are common for multi-signature setups.",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "owpkc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "owpkc-label",
+              "quiet": true,
+              "label": "SegWit v0 Pubkey Hash"
+            },
+            {
+              "type": "integer",
+              "slug": "owpkc",
+              "def": "Pay to Witness Pubkey Hash (P2WPKH) addresses are version 0 segregated witness (SegWit) programs and behave similarly to P2PKH. All version 0 SegWit addresses start with \"bc1q\"",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "owshc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "owshc-label",
+              "quiet": true,
+              "label": "SegWit v0 Script Hash"
+            },
+            {
+              "type": "integer",
+              "slug": "owshc",
+              "def": "Pay to Witness Script Hash (P2WSH) addresses are version 0 segregated witness (SegWit) programs and behave similarly to P2SH. All version 0 SegWit addresses start with \"bc1q\"",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "owunc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "owunc-label",
+              "quiet": true,
+              "label": "SegWit Unknown Version"
+            },
+            {
+              "type": "integer",
+              "slug": "owunc",
+              "def": "Unknown SegWit versions are outputs with witness programs with a non-zero script version (at time of writing). The proposed Taproot soft fork defines Version 1 scripts, which start with \"bc1p\"",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        },
+        {
+          "slug": "otrc-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "otrc-label",
+              "quiet": true,
+              "label": "Taproot"
+            },
+            {
+              "type": "integer",
+              "slug": "otrc",
+              "def": "Taproot outputs pay to version 1 segregated witness (SegWit) programs conforming to BIP-340 and 341. All version 1 SegWit addresses start with \"bc1p\"",
+              "sep": true,
+              "places": 0
+            }
+          ]
+        }
+      ],
+      "slug": "output-count",
+      "name": "Output Type Counts (90 Days)",
+      "order": 81,
+      "help": "Transaction outputs are encumbered with a script that must be satisfied in order to spend them later. Certain script forms have a standard representation called an address or invoice. Values reported here are the number of each output type seen over the prior 90 days.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "s90-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "s90-label",
+              "quiet": true,
+              "label": "90% Supply"
+            },
+            {
+              "type": "date",
+              "slug": "s90",
+              "def": "Estimated date when 90% of Bitcoin supply is issued"
+            }
+          ]
+        },
+        {
+          "slug": "s95-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "s95-label",
+              "quiet": true,
+              "label": "95% Supply"
+            },
+            {
+              "type": "date",
+              "slug": "s95",
+              "def": "Estimated date when 95% of Bitcoin supply is issued"
+            }
+          ]
+        },
+        {
+          "slug": "s99-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "s99-label",
+              "quiet": true,
+              "label": "99% Supply"
+            },
+            {
+              "type": "date",
+              "slug": "s99",
+              "def": "Estimated date when 99% of Bitcoin supply is issued"
+            }
+          ]
+        },
+        {
+          "slug": "s999-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "s999-label",
+              "quiet": true,
+              "label": "99.9% Supply"
+            },
+            {
+              "type": "date",
+              "slug": "s999",
+              "def": "Estimated date when 99.9% of Bitcoin supply is issued"
+            }
+          ]
+        },
+        {
+          "slug": "slb-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "slb-label",
+              "quiet": true,
+              "label": "Last Full Bitcoin"
+            },
+            {
+              "type": "date",
+              "slug": "slb",
+              "def": "Estimated date when the total remaining supply is less than one full Bitcoin"
+            }
+          ]
+        },
+        {
+          "slug": "slr-row",
+          "cells": [
+            {
+              "type": "label",
+              "slug": "slr-label",
+              "quiet": true,
+              "label": "All Coins Issued"
+            },
+            {
+              "type": "date",
+              "slug": "slr",
+              "def": "Estimated date when the final block subsidy is issued and monetary inflation ends"
+            }
+          ]
+        }
+      ],
+      "slug": "fut-sup",
+      "name": "Future Supply",
+      "order": 90,
+      "help": "Estimates of future money supply milestones, given the known ultimate supply of Bitcoin. Projections use the prior year block interval.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "hest-row",
+          "cells": [
+            {
+              "type": "table",
+              "slug": "hest",
+              "headers": [
+                "Block Time",
+                "Halving Estimate"
+              ],
+              "columns": [
+                {
+                  "type": "interval",
+                  "slug": "he-1",
+                  "classes": [
+                    "label"
+                  ]
+                },
+                {
+                  "type": "datetime",
+                  "slug": "he-2",
+                  "quiet": true
+                }
+              ],
+              "key": null
+            }
+          ]
+        }
+      ],
+      "slug": "halving-estimate",
+      "name": "Halving vs. Block Time",
+      "order": 95,
+      "help": "Estimated time of the Halving for a range of block intervals. Displayed times are in web browser's local time zone.",
+      "feature": false,
+      "headless": false
+    },
+    {
+      "rows": [
+        {
+          "slug": "nv-row",
+          "cells": [
+            {
+              "type": "table",
+              "slug": "nv",
+              "headers": [
+                "Version",
+                "Count",
+                "Pct."
+              ],
+              "columns": [
+                {
+                  "type": "label",
+                  "slug": "bn-1",
+                  "quiet": true,
+                  "label": "bn-1"
+                },
+                {
+                  "type": "integer",
+                  "slug": "bn-2",
+                  "sep": true,
+                  "places": 0
+                },
+                {
+                  "type": "number",
+                  "slug": "bn-3",
+                  "sep": true,
+                  "unit": "%",
+                  "places": 2
+                }
+              ],
+              "key": null
+            }
+          ]
+        }
+      ],
+      "slug": "user-agents",
+      "name": "Top Node Versions",
+      "order": 120,
+      "help": "Most common node user agents on the Bitcoin network. These are self-declared values, so there is no guarantee of accuracy. Data source: Btcnodes @ btcnodes.io",
+      "feature": false,
+      "headless": false
+    }
+  ],
+  "sta": {
+    "trb": 2285604.06198283,
+    "trv": 158872338348,
+    "trp": 11.39,
+    "nt": 13334,
+    "nn": 26980,
+    "nv": [
+      [
+        "Core 31.0.0",
+        5454,
+        20.21
+      ],
+      [
+        "Core 31.1.0",
+        2140,
+        7.93
+      ],
+      [
+        "Knots 20260508",
+        2135,
+        7.91
+      ],
+      [
+        "Core 29.3.0",
+        1765,
+        6.54
+      ],
+      [
+        "Knots 20260507",
+        1435,
+        5.32
+      ],
+      [
+        "Core 27.0.0",
+        1361,
+        5.04
+      ],
+      [
+        "Core 29.2.0",
+        1287,
+        4.77
+      ],
+      [
+        "Core 28.1.0",
+        1233,
+        4.57
+      ],
+      [
+        "Core 30.2.0",
+        1086,
+        4.03
+      ],
+      [
+        "Core 26.0.0",
+        955,
+        3.54
+      ],
+      [
+        "Core 29.0.0",
+        895,
+        3.32
+      ],
+      [
+        "Core 30.0.0",
+        881,
+        3.27
+      ],
+      [
+        "Core 27.1.0",
+        644,
+        2.39
+      ],
+      [
+        "Core 29.1.0",
+        475,
+        1.76
+      ],
+      [
+        "Core 28.0.0",
+        471,
+        1.75
+      ],
+      [
+        "Core 25.1.0",
+        461,
+        1.71
+      ],
+      [
+        "Knots 20260210",
+        459,
+        1.7
+      ],
+      [
+        "Core 25.0.0",
+        440,
+        1.63
+      ],
+      [
+        "Knots 20251110",
+        312,
+        1.16
+      ],
+      [
+        "Core 28.1.0 FutureBit",
+        270,
+        1
+      ],
+      [
+        "Knots 20250305",
+        255,
+        0.95
+      ]
+    ],
+    "ntp": 49.42,
+    "goz": 16.5,
+    "cvg": 4.62,
+    "a": {
+      "url": "https://bitcoin.clarkmoody.com/donate/",
+      "text": "Drop some sats in the Tip Jar",
+      "id": "23b680a1",
+      "title": null
+    },
+    "bfxout": 535.92991405,
+    "bfxin": 185.16775852,
+    "bfxch": 470,
+    "p": 69510,
+    "c": 1395236947255,
+    "wpuv": 393041180,
+    "sd": 1439,
+    "rv": 217219,
+    "ob": null,
+    "nbrv": 217441,
+    "nbov": 243966596,
+    "mfv": 0,
+    "lqpv": 0,
+    "lnusd": 261082950,
+    "athp": 126160,
+    "athdd": -44.9,
+    "athda": 317,
+    "athd": 1759777116,
+    "lnbtc": 3756.04876309,
+    "lntbtc": 2834.38794735,
+    "lntn": 6411,
+    "lntch": 27931,
+    "lntbtcp": 75.46,
+    "lnn": 12001,
+    "lnch": 36641,
+    "s": 20072463.63479491,
+    "r365": 602,
+    "h": 963261,
+    "tap_state": 5,
+    "ir": 0.82,
+    "ie": 0.82,
+    "r": 3.125,
+    "nbr": 3.12819553,
+    "nbo": 3509.80573054,
+    "r2016": 603,
+    "mrav": 406944389,
+    "hra": 905.7,
+    "mra": 6343.40488088,
+    "hb": 86739,
+    "db": 387,
+    "d": 127479855693691,
+    "cw": 96.3,
+    "vel": 14,
+    "utxos": 165831593,
+    "unsp": 230.11520509,
+    "txt": 1421495375,
+    "txr": 7.7,
+    "txc": 20106452,
+    "tfv": 0.29,
+    "tfr": 1,
+    "tfp": 0.0004,
+    "tap_s": "ACTIVE",
+    "tap_btg": 0,
+    "tap_act": -1,
+    "slr": 5379181306,
+    "slb": 4290531128,
+    "s999": 2468487226,
+    "s99": 2056863706,
+    "s95": -1,
+    "s90": -1,
+    "s2fr": 122,
+    "s2fp": 1364257,
+    "s2fe": 122,
+    "rem": 927306.2269000001,
+    "radj": 606,
+    "pc": 95.58,
+    "owunc": 2224408,
+    "owshp": 16.52,
+    "owshc": 2633918,
+    "owpkp": 54.61,
+    "owpkc": 75330003,
+    "ovd": 53124248646,
+    "otrp": 11.44,
+    "otrc": 7632916,
+    "oshp": 5.44,
+    "oshc": 4596357,
+    "opkhp": 12.05,
+    "opkhc": 6570937,
+    "opkc": 22,
+    "onsc": 3,
+    "ondc": 37321843,
+    "omsc": 43208,
+    "nds": 0.1,
+    "nbtx": 416,
+    "nbmf": 2,
+    "nbfp": 0.1,
+    "mry": 13820275400,
+    "mhrv": 31.93,
+    "mhr": 49779,
+    "maf": 1,
+    "lbt": 1787204418,
+    "ht": 1839421306,
+    "hrq": 921.7,
+    "hest": [
+      [
+        540,
+        1834043488
+      ],
+      [
+        560,
+        1835778268
+      ],
+      [
+        580,
+        1837513048
+      ],
+      [
+        600,
+        1839247828
+      ],
+      [
+        620,
+        1840982608
+      ],
+      [
+        640,
+        1842717388
+      ],
+      [
+        660,
+        1844452168
+      ]
+    ],
+    "he": 5,
+    "fp": 0.68,
+    "fb": 0.02153046,
+    "f6": 1,
+    "f2": 3,
+    "f144": 1,
+    "f1008": 1,
+    "dt": 1787437789,
+    "dg": 0,
+    "dest": -0.7,
+    "de": 478,
+    "dc": 1,
+    "cs": 869.3,
+    "crw": 1246,
+    "wpua": 5654.45518493,
+    "wpvm": 0.55169098,
+    "wpuc": 86890,
+    "wpsa": 729.55907257,
+    "wpjm": 0,
+    "mt": 428
+  },
+  "slug_defs": {
+    "p": "Market price of Bitcoin",
+    "sd": "Value of one US Dollar, expressed in Satoshis",
+    "c": "Product of market price times total mined supply",
+    "athp": "Highest Bitcoin price in history",
+    "athdd": "Percentage change relative to all-time high",
+    "athd": "Date when the all-time high occurred",
+    "athda": "Number of days since Bitcoin price was at all-time high",
+    "goz": "Market price of Bitcoin, priced in Gold ounces. Gold price from PAXG exchange rate.",
+    "cvg": "Market capitalization of Bitcoin as a percentage of gold's market cap",
+    "trb": "The amount of Bitcoin held in corporate treasuries.",
+    "trv": "The value of Bitcoin held in corporate treasuries.",
+    "trp": "The proportion of the total Bitcoin supply held in corporate treasuries.",
+    "s": "Total amount of Bitcoin in existence",
+    "pc": "Percentage of total potential money supply issued to date",
+    "unsp": "Number of provably unspendable coins, either via unclaimed rewards, null data outputs, BIP30 restrictions, or the Genesis Block.",
+    "rem": "Total potential future coin issuance.",
+    "h": "Number of blocks in the blockchain",
+    "utxos": "Number of unspent transaction outputs (UTXOs). Each Bitcoin transaction consumes some inputs and spends them to new outputs. Until outputs are spent, they count toward the UTXO set size.",
+    "r365": "Average time to produce a block over the prior year",
+    "cs": "Disk space required for the full blockchain",
+    "nds": "Disk space required for the null data outputs",
+    "nn": "Estimate of the total number of reachable Bitcoin nodes in the network",
+    "nt": "Number of Bitcoin nodes reachable over the Tor network",
+    "ntp": "Proportion of the Bitcoin nodes listening on the Tor network",
+    "lnbtc": "Bitcoin contained in public Lightning channels",
+    "lnusd": "Notional value of Lightning Network capacity",
+    "lnn": "Total number of nodes visible to the backing Lightning node",
+    "lnch": "Total number of channels visible to the backing Lightning node",
+    "lntbtc": "Capacity of channels with at least one node on Tor",
+    "lntbtcp": "Proportion of total capacity in Tor channels",
+    "lntn": "Number of Lightning nodes available on Tor",
+    "bfxin": "Bitcoin on the peer side of Bitfinex channels",
+    "bfxout": "Bitcoin on the exchange side of Bitfinex channels",
+    "bfxch": "Total number of channels visible to the Bitfinex Lightning node",
+    "txt": "Total number of transactions processed by the Bitcoin network",
+    "txr": "Average number of transactions per second over the last 30 days",
+    "txc": "Number of transactions confirmed in the last 30 days",
+    "hrq": "Estimated hash rate over the previous quarter",
+    "cw": "Base-2 logarithm of the total number of hashes performed to reach the current blockchain tip.",
+    "crw": "At the current hash rate, the number of days it would take to perform the total number of hashes spent on the entire blockchain.",
+    "mry": "Block subsidy plus fees, in dollar terms, over the prior 365 days.",
+    "hra": "Estimated hash rate over the previous 2016 blocks, or one difficulty adjustment period",
+    "d": "Required threshold for mining proof-of-work",
+    "de": "Each time the difficulty adjusts, it signals the beginning of a new difficulty epoch.",
+    "dc": "Amount of the last change in mining difficulty",
+    "r2016": "The block interval over the previous 2016 blocks. The network targets blocks every 10 minutes.",
+    "db": "Every 2016 blocks, the network adjusts the mining difficulty to moderate block issuance rate",
+    "dt": "Estimated date of the next difficulty adjustment",
+    "dest": "Predicted change in the network difficulty at the next adjustment. The network adjust difficulty to target a block time of ten minutes.",
+    "radj": "The average block interval since the last difficulty adjustment.",
+    "r": "New Bitcoin issued to the miner of each block",
+    "rv": "Dollar value of block subsidy",
+    "mhr": "Expected daily mining revenue per PHash/s of hash power, expressed in Satoshis.",
+    "mhrv": "Expected daily mining revenue per PHash/s of hash power, expressed in dollars.",
+    "fb": "Average transaction fees per block over the last 2016 blocks.",
+    "fp": "Transaction fees relative to the total block reward, last 2016 blocks.",
+    "he": "Each subsidy epoch is the time between halvings. The first epoch ended with the first halving.",
+    "hb": "Every 210,000 blocks, the block reward decreases by half",
+    "ht": "Estimated date of the next block reward halving",
+    "mt": "Number of pending transactions in the mempool",
+    "lbt": "How much time has elapsed since the last block was found",
+    "maf": "Minimum transaction fee required to enter the mempool",
+    "nbtx": "Number of transactions to be included in next block",
+    "nbo": "Total Bitcoin output amount for transactions in the next block",
+    "nbov": "Dollar value of total transaction output in the next block",
+    "nbr": "Total Bitcoin for the next block reward. Includes subsidy and fees.",
+    "nbrv": "Dollar value of total block reward in the next block",
+    "nbfp": "Next block fees as a fraction of the total block reward",
+    "nbmf": "Median fee rate predicted for next block",
+    "tfr": "Average fee rate over the last 2016 blocks, expressed in Satoshis per vByte",
+    "tfp": "Average transaction fee as a percentage of output sent, 2016 blocks",
+    "tfv": "Average transaction fee in dollars, over the last 2016 blocks",
+    "f2": "Fee required to confirm a transaction as soon as possible",
+    "f6": "Fee required to confirm a transaction within an hour",
+    "f144": "Fee required to confirm a transaction within a day",
+    "f1008": "Fee required to confirm a transaction within a week",
+    "wpua": "Amount of unspent Bitcoin in the Whirlpool system. This includes cycled and pre-mix coins.",
+    "wpuv": "Value of Whirlpool unspent outputs",
+    "wpuc": "Number of Whirlpool Bitcoin unspent outputs",
+    "wpvm": "Total volume entering Whirlpool over the prior month",
+    "wpsa": "Amount of Whirlpool-cycled Bitcoin spent over the prior month. This does not include outputs joining another cycle.",
+    "wpjm": "Number of coinjoin cycles in the prior month",
+    "ir": "Money supply increase over prior 365 days",
+    "ie": "Estimated one-year future inflation",
+    "vel": "Velocity is the turnover of the money supply over the prior year, defined as the sum of all transaction outputs divided by the supply.",
+    "ovd": "The average daily value of all outputs processed over the most recent difficulty adjustment period (2016 blocks).",
+    "s2fr": "Prior year existing money stock divided by new supply",
+    "s2fp": "Price predicted by S2F model",
+    "s2fe": "Existing money stock divided by estimated supply increase",
+    "opkhp": "Pay to Pubkey Hash (P2PKH) addresses start with 1 and represent a single public key.",
+    "oshp": "Pay to Script Hash (P2SH) addresses present a much more general validation scheme that can encode an arbitrary script. These start with \"3\" and are common for multi-signature setups.",
+    "owpkp": "Pay to Witness Pubkey Hash (P2WPKH) addresses are version 0 segregated witness (SegWit) programs and behave similarly to P2PKH. All version 0 SegWit addresses start with \"bc1q\"",
+    "owshp": "Pay to Witness Script Hash (P2WSH) addresses are version 0 segregated witness (SegWit) programs and behave similarly to P2SH. All version 0 SegWit addresses start with \"bc1q\"",
+    "otrp": "Taproot outputs pay to version 1 segregated witness (SegWit) programs conforming to BIP-340 and 341. All version 1 SegWit addresses start with \"bc1p\"",
+    "omsc": "Bare multisig (P2MS) outputs declare the public keys and threshold required for signing within the output itself.",
+    "onsc": "Non-standard outputs do not fit in the other categories.",
+    "ondc": "Nulldata outputs simply add data to the blockchain and are unspendable.",
+    "opkc": "Pubkey (P2PK) outputs are a bare elliptic curve public key.",
+    "opkhc": "Pay to Pubkey Hash (P2PKH) addresses start with 1 and represent a single public key.",
+    "oshc": "Pay to Script Hash (P2SH) addresses present a much more general validation scheme that can encode an arbitrary script. These start with \"3\" and are common for multi-signature setups.",
+    "owpkc": "Pay to Witness Pubkey Hash (P2WPKH) addresses are version 0 segregated witness (SegWit) programs and behave similarly to P2PKH. All version 0 SegWit addresses start with \"bc1q\"",
+    "owshc": "Pay to Witness Script Hash (P2WSH) addresses are version 0 segregated witness (SegWit) programs and behave similarly to P2SH. All version 0 SegWit addresses start with \"bc1q\"",
+    "owunc": "Unknown SegWit versions are outputs with witness programs with a non-zero script version (at time of writing). The proposed Taproot soft fork defines Version 1 scripts, which start with \"bc1p\"",
+    "otrc": "Taproot outputs pay to version 1 segregated witness (SegWit) programs conforming to BIP-340 and 341. All version 1 SegWit addresses start with \"bc1p\"",
+    "s90": "Estimated date when 90% of Bitcoin supply is issued",
+    "s95": "Estimated date when 95% of Bitcoin supply is issued",
+    "s99": "Estimated date when 99% of Bitcoin supply is issued",
+    "s999": "Estimated date when 99.9% of Bitcoin supply is issued",
+    "slb": "Estimated date when the total remaining supply is less than one full Bitcoin",
+    "slr": "Estimated date when the final block subsidy is issued and monetary inflation ends"
+  }
+}

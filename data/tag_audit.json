@@ -1,215 +1,10 @@
 {
-  "generated_at": "2026-08-20T04:56:09.916411+00:00",
+  "generated_at": "2026-08-20T05:42:14.358684+00:00",
   "summary": {
-    "SAMPLED": 237,
-    "OK": 35,
-    "PLACEHOLDER": 1
+    "OK": 61,
+    "SAMPLED": 7
   },
   "tags": [
-    {
-      "tag": "binance.BTCUSDT.ask",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "-",
-        "-",
-        "-",
-        "-",
-        "-",
-        "-",
-        "-"
-      ],
-      "display": "-------",
-      "panels_fmt": "[-][-][-][-][-][-][-]",
-      "number": null,
-      "label": "Binance BTCUSDT Ask"
-    },
-    {
-      "tag": "binance.BTCUSDT.bid",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "-",
-        "-",
-        "-",
-        "-",
-        "-",
-        "-",
-        "-"
-      ],
-      "display": "-------",
-      "panels_fmt": "[-][-][-][-][-][-][-]",
-      "number": null,
-      "label": "Binance BTCUSDT Bid"
-    },
-    {
-      "tag": "bitstamp.BTC-EUR.vwap",
-      "groups": [
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "price/Fiat Price",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/EUR",
-        "\u20ac",
-        "5",
-        "8",
-        "2",
-        "9",
-        "2"
-      ],
-      "display": "BTC/EUR\u20ac58292",
-      "panels_fmt": "[/BTC/EUR][\u20ac][5][8][2][9][2]",
-      "number": 58292.24,
-      "label": "Bitstamp BTC-EUR Vwap"
-    },
-    {
-      "tag": "bitstamp.BTC-GBP.vwap",
-      "groups": [
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "price/Fiat Price",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/GBP",
-        "\u00a3",
-        "4",
-        "9",
-        "7",
-        "7",
-        "8"
-      ],
-      "display": "BTC/GBP\u00a349778",
-      "panels_fmt": "[/BTC/GBP][\u00a3][4][9][7][7][8]",
-      "number": 49778.03,
-      "label": "Bitstamp BTC-GBP Vwap"
-    },
-    {
-      "tag": "bitstamp.BTC-USD.last",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/USD",
-        "$",
-        "6",
-        "9",
-        "1",
-        "8",
-        "8"
-      ],
-      "display": "BTC/USD$69188",
-      "panels_fmt": "[/BTC/USD][$][6][9][1][8][8]",
-      "number": 69188.01,
-      "label": "Bitstamp BTC-USD Last"
-    },
-    {
-      "tag": "bitstamp.BTC-USD.vwap",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        },
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/USD",
-        "$",
-        "6",
-        "7",
-        "7",
-        "7",
-        "2"
-      ],
-      "display": "BTC/USD$67772",
-      "panels_fmt": "[/BTC/USD][$][6][7][7][7][2]",
-      "number": 67772.66,
-      "label": "Bitstamp BTC-USD Vwap"
-    },
-    {
-      "tag": "bylls.buy.price",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/CAD",
-        "$",
-        "9",
-        "7",
-        "6",
-        "5",
-        "6"
-      ],
-      "display": "BTC/CAD$97656",
-      "panels_fmt": "[/BTC/CAD][$][9][7][6][5][6]",
-      "number": 97656.25,
-      "label": "Bylls Buy Price"
-    },
-    {
-      "tag": "bylls.sell.price",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/CAD",
-        "$",
-        "9",
-        "4",
-        "0",
-        "6",
-        "3"
-      ],
-      "display": "BTC/CAD$94063",
-      "panels_fmt": "[/BTC/CAD][$][9][4][0][6][3]",
-      "number": 94063.23,
-      "label": "Bylls Sell Price"
-    },
     {
       "tag": "cm.bitnodes.bitcoin_tor_nodes",
       "groups": [
@@ -219,20 +14,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
         " ",
         "1",
         "3",
-        "2",
-        "7",
-        "5"
+        "3",
+        "3",
+        "4"
       ],
-      "display": "13275",
-      "panels_fmt": "[ ][ ][1][3][2][7][5]",
-      "number": 13275.0,
+      "display": "13334",
+      "panels_fmt": "[ ][ ][1][3][3][3][4]",
+      "number": 13334.0,
       "label": "Number of Bitcoin nodes reachable over the Tor network"
     },
     {
@@ -244,7 +39,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -252,12 +47,12 @@
         "2",
         "6",
         "9",
-        "0",
-        "1"
+        "8",
+        "0"
       ],
-      "display": "26901",
-      "panels_fmt": "[ ][ ][2][6][9][0][1]",
-      "number": 26901.0,
+      "display": "26980",
+      "panels_fmt": "[ ][ ][2][6][9][8][0]",
+      "number": 26980.0,
       "label": "Estimate of the total number of reachable Bitcoin nodes in the network"
     },
     {
@@ -281,12 +76,12 @@
         "6",
         "3",
         "2",
-        "5",
-        "7"
+        "6",
+        "1"
       ],
-      "display": "963257",
-      "panels_fmt": "[ ][9][6][3][2][5][7]",
-      "number": 963257.0,
+      "display": "963261",
+      "panels_fmt": "[ ][9][6][3][2][6][1]",
+      "number": 963261.0,
       "label": "Number of blocks in the blockchain"
     },
     {
@@ -302,20 +97,20 @@
         }
       ],
       "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
-        " ",
-        " ",
-        " ",
         "1",
         "6",
         "5",
+        ".",
+        "8",
+        "3",
         "/MIL"
       ],
-      "display": "165MIL",
-      "panels_fmt": "[ ][ ][ ][1][6][5][/MIL]",
-      "number": 165832273.0,
+      "display": "165.83MIL",
+      "panels_fmt": "[1][6][5][.][8][3][/MIL]",
+      "number": 165831593.0,
       "label": "Number of unspent transaction outputs (UTXOs)"
     },
     {
@@ -327,20 +122,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/OZ/1BTC",
         " ",
         " ",
         "1",
-        "6.",
-        "4",
+        "16.",
+        "5",
         "/OZ"
       ],
-      "display": "OZ/1BTC16.4OZ",
-      "panels_fmt": "[/OZ/1BTC][ ][ ][1][6.][4][/OZ]",
-      "number": 16.4,
+      "display": "OZ/1BTC116.5OZ",
+      "panels_fmt": "[/OZ/1BTC][ ][ ][1][16.][5][/OZ]",
+      "number": 16.5,
       "label": "Market price of Bitcoin, priced in Gold ounces"
     },
     {
@@ -352,20 +147,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
         " ",
         " ",
         "4.",
-        "5",
+        "6",
         "9",
         "/%"
       ],
-      "display": "4.59%",
-      "panels_fmt": "[ ][ ][ ][4.][5][9][/%]",
-      "number": 4.59,
+      "display": "4.69%",
+      "panels_fmt": "[ ][ ][ ][4.][6][9][/%]",
+      "number": 4.62,
       "label": "Market capitalization of Bitcoin as a percentage of gold's market cap"
     },
     {
@@ -377,20 +172,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
         "5",
-        "3.",
-        "0",
+        "53.",
+        "1",
         "7",
         "7",
         "/BIL"
       ],
-      "display": "USD53.077BIL",
-      "panels_fmt": "[/USD][5][3.][0][7][7][/BIL]",
-      "number": 53077026329.0,
+      "display": "USD553.177BIL",
+      "panels_fmt": "[/USD][5][53.][1][7][7][/BIL]",
+      "number": 53124248646.0,
       "label": "The average daily value of all outputs processed over the most recent difficulty adjustment period (2016 blocks)"
     },
     {
@@ -402,7 +197,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/SATS/BYTE",
@@ -427,7 +222,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/SATS/BYTE",
@@ -452,7 +247,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/SATS/BYTE",
@@ -477,7 +272,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/SATS/BYTE",
@@ -502,20 +297,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
-        " ",
-        " ",
-        "2",
-        "5",
-        "9",
+        "6",
+        "1",
+        ".",
+        "0",
+        "8",
         "/MIL"
       ],
-      "display": "USD259MIL",
-      "panels_fmt": "[/USD][ ][ ][2][5][9][/MIL]",
-      "number": 259918523.0,
+      "display": "USD61.08MIL",
+      "panels_fmt": "[/USD][6][1][.][0][8][/MIL]",
+      "number": 261082950.0,
       "label": "Notional value of Lightning Network capacity"
     },
     {
@@ -527,20 +322,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
         " ",
         " ",
         "7",
-        "5.",
-        "4",
+        "75.",
+        "5",
         "/%"
       ],
-      "display": "75.4%",
-      "panels_fmt": "[ ][ ][ ][7][5.][4][/%]",
-      "number": 75.4,
+      "display": "775.5%",
+      "panels_fmt": "[ ][ ][ ][7][75.][5][/%]",
+      "number": 75.46,
       "label": "Proportion of total capacity in Tor channels"
     },
     {
@@ -552,20 +347,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
-        " ",
         "2",
         "8",
         "3",
+        "4",
         "5",
-        "/.23"
+        "/.39"
       ],
-      "display": "BTC2835.23",
-      "panels_fmt": "[/BTC][ ][2][8][3][5][/.23]",
-      "number": 2835.23448578,
+      "display": "BTC28345.39",
+      "panels_fmt": "[/BTC][2][8][3][4][5][/.39]",
+      "number": 2834.38794735,
       "label": "Capacity of channels with at least one node on Tor"
     },
     {
@@ -577,7 +372,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -585,12 +380,12 @@
         " ",
         "6",
         "4",
-        "0",
-        "8"
+        "1",
+        "1"
       ],
-      "display": "6408",
-      "panels_fmt": "[ ][ ][ ][6][4][0][8]",
-      "number": 6408.0,
+      "display": "6411",
+      "panels_fmt": "[ ][ ][ ][6][4][1][1]",
+      "number": 6411.0,
       "label": "Number of Lightning nodes available on Tor"
     },
     {
@@ -602,20 +397,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
-        " ",
         "3",
         "7",
+        "5",
         "6",
         "0",
-        "/.39"
+        "/.05"
       ],
-      "display": "BTC3760.39",
-      "panels_fmt": "[/BTC][ ][3][7][6][0][/.39]",
-      "number": 3760.39530152,
+      "display": "BTC37560.05",
+      "panels_fmt": "[/BTC][3][7][5][6][0][/.05]",
+      "number": 3756.04876309,
       "label": "Bitcoin contained in public Lightning channels"
     },
     {
@@ -627,7 +422,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -636,11 +431,11 @@
         "6",
         "6",
         "4",
-        "7"
+        "1"
       ],
-      "display": "36647",
-      "panels_fmt": "[ ][ ][3][6][6][4][7]",
-      "number": 36647.0,
+      "display": "36641",
+      "panels_fmt": "[ ][ ][3][6][6][4][1]",
+      "number": 36641.0,
       "label": "Total number of channels visible to the backing Lightning node"
     },
     {
@@ -652,7 +447,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -777,20 +572,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
         " ",
         "1.",
-        "3",
+        "4",
         "8",
         "7",
         "/TRL"
       ],
-      "display": "USD1.387TRL",
-      "panels_fmt": "[/USD][ ][1.][3][8][7][/TRL]",
-      "number": 1387406310437.0,
+      "display": "USD1.487TRL",
+      "panels_fmt": "[/USD][ ][1.][4][8][7][/TRL]",
+      "number": 1395236947255.0,
       "label": "Product of market price times total mined supply"
     },
     {
@@ -817,13 +612,13 @@
         "$",
         "6",
         "9",
-        "4",
-        "9",
-        "1"
+        "5",
+        "1",
+        "0"
       ],
-      "display": "BTC/USD$69491",
-      "panels_fmt": "[/BTC/USD][$][6][9][4][9][1]",
-      "number": 69491.0,
+      "display": "BTC/USD$69510",
+      "panels_fmt": "[/BTC/USD][$][6][9][5][1][0]",
+      "number": 69510.0,
       "label": "Market price of Bitcoin"
     },
     {
@@ -835,20 +630,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC/USD",
-        "0.",
-        "0",
-        "6",
-        "9",
-        "1",
-        "/MIL"
+        "$",
+        " ",
+        " ",
+        " ",
+        " ",
+        "0"
       ],
-      "display": "BTC/USD0.0691MIL",
-      "panels_fmt": "[/BTC/USD][0.][0][6][9][1][/MIL]",
-      "number": null,
+      "display": "BTC/USD$0",
+      "panels_fmt": "[/BTC/USD][$][ ][ ][ ][ ][0]",
+      "number": 0.06951,
       "label": "Bitcoin price in millions of $"
     },
     {
@@ -980,7 +775,7 @@
         }
       ],
       "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1009,20 +804,20 @@
         }
       ],
       "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
         " ",
         " ",
-        "2",
-        "0",
-        "5",
+        " ",
+        "4",
+        "6",
         "3"
       ],
-      "display": "2053",
-      "panels_fmt": "[ ][ ][ ][2][0][5][3]",
-      "number": 2053.0,
+      "display": "463",
+      "panels_fmt": "[ ][ ][ ][ ][4][6][3]",
+      "number": 463.0,
       "label": "Number of pending transactions in the mempool"
     },
     {
@@ -1034,7 +829,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1059,19 +854,19 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
-        " ",
-        " ",
-        " ",
         "1",
         "2",
         "7",
+        ".",
+        "4",
+        "8",
         "/TRL"
       ],
-      "display": "127TRL",
-      "panels_fmt": "[ ][ ][ ][1][2][7][/TRL]",
+      "display": "127.48TRL",
+      "panels_fmt": "[1][2][7][.][4][8][/TRL]",
       "number": 127479855693691.0,
       "label": "Required threshold for mining proof-of-work"
     },
@@ -1084,7 +879,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1109,20 +904,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/EH/SECS",
         " ",
-        " ",
-        " ",
         "9",
         "0",
-        "5"
+        "5",
+        ".",
+        "7"
       ],
-      "display": "EH/SECS905",
-      "panels_fmt": "[/EH/SECS][ ][ ][ ][9][0][5]",
-      "number": 905.9,
+      "display": "EH/SECS905.7",
+      "panels_fmt": "[/EH/SECS][ ][9][0][5][.][7]",
+      "number": 905.7,
       "label": "Estimated hash rate over the previous 2016 blocks, or one difficulty adjustment period"
     },
     {
@@ -1134,7 +929,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1159,7 +954,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
@@ -1172,7 +967,7 @@
       ],
       "display": "BTC0.02153",
       "panels_fmt": "[/BTC][0.][0][2][1][5][3]",
-      "number": 0.0215322,
+      "number": 0.02153046,
       "label": "Average transaction fees per block over the last 2016 blocks"
     },
     {
@@ -1184,7 +979,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1192,11 +987,11 @@
         " ",
         " ",
         "0.",
-        "6",
+        "7",
         "8"
       ],
-      "display": "0.68",
-      "panels_fmt": "[ ][ ][ ][ ][0.][6][8]",
+      "display": "0.78",
+      "panels_fmt": "[ ][ ][ ][ ][0.][7][8]",
       "number": 0.68,
       "label": "Transaction fees relative to the total block reward, last 2016 blocks"
     },
@@ -1209,7 +1004,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
@@ -1234,20 +1029,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
         "2",
         "1",
-        "6",
-        "0",
-        "0",
-        "0"
+        "7",
+        "2",
+        "1",
+        "9"
       ],
-      "display": "USD216000",
-      "panels_fmt": "[/USD][2][1][6][0][0][0]",
-      "number": 216000.0,
+      "display": "USD217219",
+      "panels_fmt": "[/USD][2][1][7][2][1][9]",
+      "number": 217219.0,
       "label": "Dollar value of block subsidy"
     },
     {
@@ -1259,7 +1054,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/SATS",
@@ -1267,12 +1062,12 @@
         "4",
         "9",
         "7",
-        "6",
-        "8"
+        "7",
+        "9"
       ],
-      "display": "SATS49768",
-      "panels_fmt": "[/SATS][ ][4][9][7][6][8]",
-      "number": 49768.0,
+      "display": "SATS49779",
+      "panels_fmt": "[/SATS][ ][4][9][7][7][9]",
+      "number": 49779.0,
       "label": "Expected daily mining revenue per PHash/s of hash power, expressed in Satoshis"
     },
     {
@@ -1284,20 +1079,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
         " ",
         " ",
         "3",
-        "1.",
+        "31.",
         "9",
         "1"
       ],
-      "display": "USD31.91",
-      "panels_fmt": "[/USD][ ][ ][3][1.][9][1]",
-      "number": 31.91,
+      "display": "USD331.91",
+      "panels_fmt": "[/USD][ ][ ][3][31.][9][1]",
+      "number": 31.93,
       "label": "Expected daily mining revenue per PHash/s of hash power, expressed in dollars"
     },
     {
@@ -1318,11 +1113,11 @@
         " ",
         " ",
         " ",
-        "1"
+        "2"
       ],
-      "display": "SAT/VB1",
-      "panels_fmt": "[/SAT/VB][ ][ ][ ][ ][ ][1]",
-      "number": 1.0,
+      "display": "SAT/VB2",
+      "panels_fmt": "[/SAT/VB][ ][ ][ ][ ][ ][2]",
+      "number": 2.0,
       "label": "Median fee rate predicted for next block"
     },
     {
@@ -1334,20 +1129,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
-        " ",
-        "7",
-        "4",
-        "9",
+        "3",
+        "6",
+        "0",
+        "1",
         "8",
-        "/.15"
+        "/.41"
       ],
-      "display": "BTC7498.15",
-      "panels_fmt": "[/BTC][ ][7][4][9][8][/.15]",
-      "number": 7498.15279204,
+      "display": "BTC36018.41",
+      "panels_fmt": "[/BTC][3][6][0][1][8][/.41]",
+      "number": 3601.40504861,
       "label": "Total Bitcoin output amount for transactions in the next block"
     },
     {
@@ -1359,20 +1154,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
-        " ",
-        " ",
         "5",
-        "1",
-        "8",
+        "0",
+        ".",
+        "3",
+        "3",
         "/MIL"
       ],
-      "display": "USD518MIL",
-      "panels_fmt": "[/USD][ ][ ][5][1][8][/MIL]",
-      "number": 518272321.0,
+      "display": "USD50.33MIL",
+      "panels_fmt": "[/USD][5][0][.][3][3][/MIL]",
+      "number": 250333665.0,
       "label": "Dollar value of total transaction output in the next block"
     },
     {
@@ -1384,7 +1179,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
@@ -1397,7 +1192,7 @@
       ],
       "display": "BTC3.14011",
       "panels_fmt": "[/BTC][3.][1][4][0][1][1]",
-      "number": 3.14011018,
+      "number": 3.12843521,
       "label": "Total Bitcoin for the next block reward"
     },
     {
@@ -1409,20 +1204,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
         "2",
         "1",
         "7",
-        "0",
         "4",
-        "4"
+        "5",
+        "8"
       ],
-      "display": "USD217044",
-      "panels_fmt": "[/USD][2][1][7][0][4][4]",
-      "number": 217044.0,
+      "display": "USD217458",
+      "panels_fmt": "[/USD][2][1][7][4][5][8]",
+      "number": 217458.0,
       "label": "Dollar value of total block reward in the next block"
     },
     {
@@ -1434,20 +1229,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
         " ",
         " ",
-        "2",
-        "0",
-        "1",
-        "9"
+        " ",
+        "4",
+        "4",
+        "4"
       ],
-      "display": "2019",
-      "panels_fmt": "[ ][ ][ ][2][0][1][9]",
-      "number": 2019.0,
+      "display": "444",
+      "panels_fmt": "[ ][ ][ ][ ][4][4][4]",
+      "number": 444.0,
       "label": "Number of transactions to be included in next block"
     },
     {
@@ -1463,7 +1258,7 @@
         }
       ],
       "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1472,11 +1267,11 @@
         " ",
         "6",
         "0",
-        "5"
+        "6"
       ],
-      "display": "605",
-      "panels_fmt": "[ ][ ][ ][ ][6][0][5]",
-      "number": 605.0,
+      "display": "606",
+      "panels_fmt": "[ ][ ][ ][ ][6][0][6]",
+      "number": 606.0,
       "label": "The average block interval since the last difficulty adjustment"
     },
     {
@@ -1492,7 +1287,7 @@
         }
       ],
       "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1500,12 +1295,12 @@
         " ",
         " ",
         "3",
-        "9",
-        "8"
+        "8",
+        "7"
       ],
-      "display": "398",
-      "panels_fmt": "[ ][ ][ ][ ][3][9][8]",
-      "number": 398.0,
+      "display": "387",
+      "panels_fmt": "[ ][ ][ ][ ][3][8][7]",
+      "number": 387.0,
       "label": "Every 2016 blocks, the network adjusts the mining difficulty to moderate block issuance rate"
     },
     {
@@ -1521,7 +1316,7 @@
         }
       ],
       "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1530,10 +1325,10 @@
         " ",
         "-",
         "0.",
-        "7"
+        "-7"
       ],
-      "display": "-0.7",
-      "panels_fmt": "[ ][ ][ ][ ][-][0.][7]",
+      "display": "-0.-7",
+      "panels_fmt": "[ ][ ][ ][ ][-][0.][-7]",
       "number": -0.7,
       "label": "Predicted change in the network difficulty at the next adjustment"
     },
@@ -1550,19 +1345,19 @@
         }
       ],
       "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
         " ",
         "/2/DAYS",
-        "/18/HRS",
-        "/27/MIN",
-        "/43/SEC",
+        "/16/HRS",
+        "/47/MIN",
+        "/34/SEC",
         "/TO/GO"
       ],
-      "display": "2/DAYS18/HRS27/MIN43/SECTO/GO",
-      "panels_fmt": "[ ][ ][/2/DAYS][/18/HRS][/27/MIN][/43/SEC][/TO/GO]",
+      "display": "2/DAYS16/HRS47/MIN34/SECTO/GO",
+      "panels_fmt": "[ ][ ][/2/DAYS][/16/HRS][/47/MIN][/34/SEC][/TO/GO]",
       "number": null,
       "label": "Estimated date of the next difficulty adjustment"
     },
@@ -1575,20 +1370,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
         "1",
-        "3.",
+        "13.",
         "8",
         "2",
         "4",
         "/BIL"
       ],
-      "display": "USD13.824BIL",
-      "panels_fmt": "[/USD][1][3.][8][2][4][/BIL]",
-      "number": 13823587624.0,
+      "display": "USD113.824BIL",
+      "panels_fmt": "[/USD][1][13.][8][2][4][/BIL]",
+      "number": 13820275400.0,
       "label": "Block subsidy plus fees, in dollar terms, over the prior 365 days"
     },
     {
@@ -1600,19 +1395,19 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/EH/SECS",
         " ",
-        " ",
-        " ",
         "9",
         "2",
-        "1"
+        "1",
+        ".",
+        "7"
       ],
-      "display": "EH/SECS921",
-      "panels_fmt": "[/EH/SECS][ ][ ][ ][9][2][1]",
+      "display": "EH/SECS921.7",
+      "panels_fmt": "[/EH/SECS][ ][9][2][1][.][7]",
       "number": 921.7,
       "label": "Estimated hash rate over the previous quarter"
     },
@@ -1625,20 +1420,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
         "2",
-        "0.",
-        "0",
+        "20.",
+        "1",
         "7",
         "2",
         "/MIL"
       ],
-      "display": "BTC20.072MIL",
-      "panels_fmt": "[/BTC][2][0.][0][7][2][/MIL]",
-      "number": 20072429.25979491,
+      "display": "BTC220.172MIL",
+      "panels_fmt": "[/BTC][2][20.][1][7][2][/MIL]",
+      "number": 20072463.63479491,
       "label": "Total amount of Bitcoin in existence"
     },
     {
@@ -1650,19 +1445,19 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
         " ",
         "9",
-        "5.",
-        "5",
+        "95.",
+        "6",
         "8",
         "/%"
       ],
-      "display": "95.58%",
-      "panels_fmt": "[ ][ ][9][5.][5][8][/%]",
+      "display": "995.68%",
+      "panels_fmt": "[ ][ ][9][95.][6][8][/%]",
       "number": 95.58,
       "label": "Percentage of total potential money supply issued to date"
     },
@@ -1675,19 +1470,19 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
         " ",
         "2.",
-        "2",
+        "3",
         "8",
         "6",
         "/MIL"
       ],
-      "display": "BTC2.286MIL",
-      "panels_fmt": "[/BTC][ ][2.][2][8][6][/MIL]",
+      "display": "BTC2.386MIL",
+      "panels_fmt": "[/BTC][ ][2.][3][8][6][/MIL]",
       "number": 2285604.06198283,
       "label": "The amount of Bitcoin held in corporate treasuries"
     },
@@ -1700,19 +1495,19 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
         " ",
         " ",
         "1",
-        "1.",
-        "3",
+        "11.",
+        "4",
         "9"
       ],
-      "display": "11.39",
-      "panels_fmt": "[ ][ ][ ][1][1.][3][9]",
+      "display": "111.49",
+      "panels_fmt": "[ ][ ][ ][1][11.][4][9]",
       "number": 11.39,
       "label": "The proportion of the total Bitcoin supply held in corporate treasuries"
     },
@@ -1725,20 +1520,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
-        " ",
-        " ",
-        "1",
         "5",
+        "8",
+        ".",
+        "8",
         "7",
         "/BIL"
       ],
-      "display": "USD157BIL",
-      "panels_fmt": "[/USD][ ][ ][1][5][7][/BIL]",
-      "number": 157980952764.0,
+      "display": "USD58.87BIL",
+      "panels_fmt": "[/USD][5][8][.][8][7][/BIL]",
+      "number": 158872338348.0,
       "label": "The value of Bitcoin held in corporate treasuries"
     },
     {
@@ -1750,7 +1545,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1763,7 +1558,7 @@
       ],
       "display": "0%",
       "panels_fmt": "[ ][ ][ ][ ][ ][0][/%]",
-      "number": 0.0,
+      "number": 0.0004,
       "label": "Average transaction fee as a percentage of output sent, 2016 blocks"
     },
     {
@@ -1775,7 +1570,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/SAT/VB",
@@ -1800,7 +1595,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
@@ -1808,11 +1603,11 @@
         " ",
         " ",
         "0.",
-        "2",
+        "3",
         "9"
       ],
-      "display": "USD0.29",
-      "panels_fmt": "[/USD][ ][ ][ ][0.][2][9]",
+      "display": "USD0.39",
+      "panels_fmt": "[/USD][ ][ ][ ][0.][3][9]",
       "number": 0.29,
       "label": "Average transaction fee in dollars, over the last 2016 blocks"
     },
@@ -1825,7 +1620,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1850,20 +1645,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
-        " ",
-        " ",
-        " ",
         "7",
         "2",
-        "9"
+        "9",
+        ".",
+        "5",
+        "6"
       ],
-      "display": "BTC729",
-      "panels_fmt": "[/BTC][ ][ ][ ][7][2][9]",
-      "number": 729.54907257,
+      "display": "BTC729.56",
+      "panels_fmt": "[/BTC][7][2][9][.][5][6]",
+      "number": 729.55907257,
       "label": "Amount of Whirlpool-cycled Bitcoin spent over the prior month"
     },
     {
@@ -1875,19 +1670,19 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
         "0.",
-        "5",
+        "6",
         "5",
         "1",
         "6",
         "9"
       ],
-      "display": "BTC0.55169",
-      "panels_fmt": "[/BTC][0.][5][5][1][6][9]",
+      "display": "BTC0.65169",
+      "panels_fmt": "[/BTC][0.][6][5][1][6][9]",
       "number": 0.55169098,
       "label": "Total volume entering Whirlpool over the prior month"
     },
@@ -1900,20 +1695,20 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/BTC",
-        " ",
         "5",
         "6",
         "5",
         "4",
+        "4",
         "/.46"
       ],
-      "display": "BTC5654.46",
-      "panels_fmt": "[/BTC][ ][5][6][5][4][/.46]",
-      "number": 5654.46518493,
+      "display": "BTC56544.46",
+      "panels_fmt": "[/BTC][5][6][5][4][4][/.46]",
+      "number": 5654.45518493,
       "label": "Amount of unspent Bitcoin in the Whirlpool system"
     },
     {
@@ -1925,7 +1720,7 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         " ",
@@ -1934,11 +1729,11 @@
         "6",
         "8",
         "9",
-        "1"
+        "0"
       ],
-      "display": "86891",
-      "panels_fmt": "[ ][ ][8][6][8][9][1]",
-      "number": 86891.0,
+      "display": "86890",
+      "panels_fmt": "[ ][ ][8][6][8][9][0]",
+      "number": 86890.0,
       "label": "Number of Whirlpool Bitcoin unspent outputs"
     },
     {
@@ -1950,4958 +1745,21 @@
         }
       ],
       "group": "cm/Clark Moody",
-      "status": "SAMPLED",
+      "status": "OK",
       "is_error": false,
       "panels": [
         "/USD",
-        " ",
-        " ",
-        "3",
         "9",
+        "3",
+        ".",
         "0",
+        "4",
         "/MIL"
       ],
-      "display": "USD390MIL",
-      "panels_fmt": "[/USD][ ][ ][3][9][0][/MIL]",
-      "number": 390836634.0,
+      "display": "USD93.04MIL",
+      "panels_fmt": "[/USD][9][3][.][0][4][/MIL]",
+      "number": 393041180.0,
       "label": "Value of Whirlpool unspent outputs"
-    },
-    {
-      "tag": "coinbase.BTC-EUR.spot",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        },
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/EUR",
-        "\u20ac",
-        "5",
-        "9",
-        "2",
-        "5",
-        "5"
-      ],
-      "display": "BTC/EUR\u20ac59255",
-      "panels_fmt": "[/BTC/EUR][\u20ac][5][9][2][5][5]",
-      "number": 59255.875,
-      "label": "Coinbase BTC-EUR Spot"
-    },
-    {
-      "tag": "coinbase.BTC-GBP.spot",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        },
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/GBP",
-        "\u00a3",
-        "5",
-        "0",
-        "8",
-        "2",
-        "7"
-      ],
-      "display": "BTC/GBP\u00a350827",
-      "panels_fmt": "[/BTC/GBP][\u00a3][5][0][8][2][7]",
-      "number": 50827.06,
-      "label": "Coinbase BTC-GBP Spot"
-    },
-    {
-      "tag": "coinbase.BTC-USD.spot",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        },
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "common/Common",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/BTC/USD",
-        "$",
-        "6",
-        "9",
-        "4",
-        "9",
-        "1"
-      ],
-      "display": "BTC/USD$69491",
-      "panels_fmt": "[/BTC/USD][$][6][9][4][9][1]",
-      "number": 69491.0,
-      "label": "Coinbase BTC-USD Spot"
-    },
-    {
-      "tag": "coinbase.ETH-EUR.spot",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/ETH/EUR",
-        "\u20ac",
-        "1",
-        "9",
-        "2",
-        "9",
-        "/.42"
-      ],
-      "display": "ETH/EUR\u20ac1929.42",
-      "panels_fmt": "[/ETH/EUR][\u20ac][1][9][2][9][/.42]",
-      "number": 1929.425,
-      "label": "Coinbase ETH-EUR Spot"
-    },
-    {
-      "tag": "coinbase.ETH-GBP.spot",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/ETH/GBP",
-        "\u00a3",
-        "1",
-        "6",
-        "5",
-        "4",
-        "/.93"
-      ],
-      "display": "ETH/GBP\u00a31654.93",
-      "panels_fmt": "[/ETH/GBP][\u00a3][1][6][5][4][/.93]",
-      "number": 1654.935,
-      "label": "Coinbase ETH-GBP Spot"
-    },
-    {
-      "tag": "coinbase.ETH-USD.spot",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/ETH/USD",
-        "$",
-        "2",
-        "2",
-        "5",
-        "2",
-        "/.97"
-      ],
-      "display": "ETH/USD$2252.97",
-      "panels_fmt": "[/ETH/USD][$][2][2][5][2][/.97]",
-      "number": 2252.975,
-      "label": "Coinbase ETH-USD Spot"
-    },
-    {
-      "tag": "coincap.crypto.BTC.vwap24_hr",
-      "groups": [
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "price/Fiat Price",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/USD",
-        "$",
-        "6",
-        "7",
-        "6",
-        "0",
-        "6"
-      ],
-      "display": "BTC/USD$67606",
-      "panels_fmt": "[/BTC/USD][$][6][7][6][0][6]",
-      "number": 67606.20285258866,
-      "label": "Coincap.io Crypto BTC Vwap24 Hr"
-    },
-    {
-      "tag": "coincap.crypto.XRP.price_usd",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/XRP/USD",
-        "$",
-        "1.",
-        "0",
-        "9",
-        "4",
-        "5"
-      ],
-      "display": "XRP/USD$1.0945",
-      "panels_fmt": "[/XRP/USD][$][1.][0][9][4][5]",
-      "number": 1.0945,
-      "label": "Coincap.io Crypto XRP Price Usd"
-    },
-    {
-      "tag": "datetime.local.date",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "A",
-        "u",
-        "g",
-        " ",
-        "2",
-        "0",
-        "/DATE/2026"
-      ],
-      "display": "Aug20DATE/2026",
-      "panels_fmt": "[A][u][g][ ][2][0][/DATE/2026]",
-      "number": null,
-      "label": "Local Date"
-    },
-    {
-      "tag": "datetime.world.a",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/4am/HERE",
-        "/4am/UTC",
-        "/1pm/JST",
-        "/11pm/CST",
-        "/7am/MSK",
-        "/6am/CEST",
-        "/5am/BST"
-      ],
-      "display": "4am/HERE4am/UTC1pm/JST11pm/CST7am/MSK6am/CEST5am/BST",
-      "panels_fmt": "[/4am/HERE][/4am/UTC][/1pm/JST][/11pm/CST][/7am/MSK][/6am/CEST][/5am/BST]",
-      "number": null,
-      "label": "World Time (Group A)"
-    },
-    {
-      "tag": "datetime.world.b",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/3am/HERE",
-        "/3am/UTC",
-        "/4am/BST",
-        "/11pm/EDT",
-        "/10pm/CDT",
-        "/8pm/MST",
-        "/8pm/PDT"
-      ],
-      "display": "3am/HERE3am/UTC4am/BST11pm/EDT10pm/CDT8pm/MST8pm/PDT",
-      "panels_fmt": "[/3am/HERE][/3am/UTC][/4am/BST][/11pm/EDT][/10pm/CDT][/8pm/MST][/8pm/PDT]",
-      "number": null,
-      "label": "World Time (Group B)"
-    },
-    {
-      "tag": "electrum.BTC.block_height",
-      "groups": [
-        {
-          "short": "blockchain",
-          "label": "Blockchain"
-        }
-      ],
-      "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "9",
-        "6",
-        "3",
-        "2",
-        "5",
-        "0"
-      ],
-      "display": "963250",
-      "panels_fmt": "[ ][9][6][3][2][5][0]",
-      "number": 963250.0,
-      "label": "Electrum Block Height"
-    },
-    {
-      "tag": "electrum.BTC.difficulty",
-      "groups": [
-        {
-          "short": "blockchain",
-          "label": "Blockchain"
-        }
-      ],
-      "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "3",
-        "8",
-        "6",
-        "/MIL"
-      ],
-      "display": "386MIL",
-      "panels_fmt": "[ ][ ][ ][3][8][6][/MIL]",
-      "number": 386020669.0,
-      "label": "Electrum Difficulty"
-    },
-    {
-      "tag": "electrum.BTC.last_block_time",
-      "groups": [
-        {
-          "short": "blockchain",
-          "label": "Blockchain"
-        }
-      ],
-      "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        "9",
-        "m",
-        "i",
-        "n",
-        "/AGO"
-      ],
-      "display": "9minAGO",
-      "panels_fmt": "[ ][ ][9][m][i][n][/AGO]",
-      "number": null,
-      "label": "Electrum Last Block Time"
-    },
-    {
-      "tag": "electrum.BTC.merkle_root",
-      "groups": [
-        {
-          "short": "blockchain",
-          "label": "Blockchain"
-        }
-      ],
-      "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "c",
-        "1",
-        "2",
-        "9",
-        "0",
-        "3",
-        "0"
-      ],
-      "display": "c129030",
-      "panels_fmt": "[c][1][2][9][0][3][0]",
-      "number": null,
-      "label": "Electrum Merkle Root"
-    },
-    {
-      "tag": "electrum.BTC.nonce",
-      "groups": [
-        {
-          "short": "blockchain",
-          "label": "Blockchain"
-        }
-      ],
-      "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        "3.",
-        "8",
-        "3",
-        "2",
-        "/BIL"
-      ],
-      "display": "3.832BIL",
-      "panels_fmt": "[ ][ ][3.][8][3][2][/BIL]",
-      "number": 3832250458.0,
-      "label": "Electrum Nonce"
-    },
-    {
-      "tag": "electrum.BTC.prev_block_hash",
-      "groups": [
-        {
-          "short": "blockchain",
-          "label": "Blockchain"
-        }
-      ],
-      "group": "blockchain/Blockchain",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "c",
-        "c",
-        "0",
-        "a",
-        "7",
-        "3",
-        "b"
-      ],
-      "display": "cc0a73b",
-      "panels_fmt": "[c][c][0][a][7][3][b]",
-      "number": null,
-      "label": "Electrum Prev Block Hash"
-    },
-    {
-      "tag": "halvening.expected",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "PLACEHOLDER",
-      "is_error": false,
-      "panels": [
-        "/?/YRS",
-        "/?/MTH",
-        "/?/WKS",
-        "/?/DAYS",
-        "/?/HRS",
-        "/?/MIN",
-        "/TO/GO"
-      ],
-      "display": "?/YRS?/MTH?/WKS?/DAYS?/HRS?/MINTO/GO",
-      "panels_fmt": "[/?/YRS][/?/MTH][/?/WKS][/?/DAYS][/?/HRS][/?/MIN][/TO/GO]",
-      "number": null,
-      "label": "Upcoming Halvening Expected"
-    },
-    {
-      "tag": "halvening.expected.date",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "A",
-        "p",
-        "r",
-        " ",
-        "1",
-        "3",
-        "/NEXT/2028"
-      ],
-      "display": "Apr13NEXT/2028",
-      "panels_fmt": "[A][p][r][ ][1][3][/NEXT/2028]",
-      "number": null,
-      "label": "Upcoming Halvening Expected Date"
-    },
-    {
-      "tag": "halvening.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "1.",
-        "0",
-        "5",
-        "/MIL"
-      ],
-      "display": "1.05MIL",
-      "panels_fmt": "[ ][ ][ ][1.][0][5][/MIL]",
-      "number": 1050000.0,
-      "label": "Upcoming Halvening Next"
-    },
-    {
-      "tag": "halvening.prev",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "8",
-        "4",
-        "0",
-        "0",
-        "0",
-        "0"
-      ],
-      "display": "840000",
-      "panels_fmt": "[ ][8][4][0][0][0][0]",
-      "number": 840000.0,
-      "label": "Upcoming Halvening Prev"
-    },
-    {
-      "tag": "halvening.until",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        "8",
-        "6",
-        "7",
-        "5",
-        "0"
-      ],
-      "display": "86750",
-      "panels_fmt": "[ ][ ][8][6][7][5][0]",
-      "number": 86750.0,
-      "label": "Upcoming Halvening Until"
-    },
-    {
-      "tag": "holidays.bitcoin_independence_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "A",
-        "u",
-        "g",
-        " ",
-        "1",
-        "/WAS/2017"
-      ],
-      "display": "Aug1WAS/2017",
-      "panels_fmt": "[ ][A][u][g][ ][1][/WAS/2017]",
-      "number": null,
-      "label": "Bitcoin Independence Day"
-    },
-    {
-      "tag": "holidays.bitcoin_independence_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "/11/MTH",
-        "/1/WKS",
-        "/5/DAYS",
-        "/TO/GO"
-      ],
-      "display": "11/MTH1/WKS5/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][/11/MTH][/1/WKS][/5/DAYS][/TO/GO]",
-      "number": null,
-      "label": "Bitcoin Independence Day"
-    },
-    {
-      "tag": "holidays.bitcoin_independence_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "A",
-        "u",
-        "g",
-        " ",
-        "1",
-        "/NEXT/2027"
-      ],
-      "display": "Aug1NEXT/2027",
-      "panels_fmt": "[ ][A][u][g][ ][1][/NEXT/2027]",
-      "number": null,
-      "label": "Bitcoin Independence Day"
-    },
-    {
-      "tag": "holidays.bitcoin_pizza_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "M",
-        "a",
-        "y",
-        " ",
-        "2",
-        "2",
-        "/WAS/2010"
-      ],
-      "display": "May22WAS/2010",
-      "panels_fmt": "[M][a][y][ ][2][2][/WAS/2010]",
-      "number": null,
-      "label": "Bitcoin Pizza Day"
-    },
-    {
-      "tag": "holidays.bitcoin_pizza_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        "/9/MTH",
-        "/2/DAYS",
-        "/TO/GO"
-      ],
-      "display": "9/MTH2/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][ ][/9/MTH][/2/DAYS][/TO/GO]",
-      "number": null,
-      "label": "Bitcoin Pizza Day"
-    },
-    {
-      "tag": "holidays.bitcoin_pizza_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "M",
-        "a",
-        "y",
-        " ",
-        "2",
-        "2",
-        "/NEXT/2027"
-      ],
-      "display": "May22NEXT/2027",
-      "panels_fmt": "[M][a][y][ ][2][2][/NEXT/2027]",
-      "number": null,
-      "label": "Bitcoin Pizza Day"
-    },
-    {
-      "tag": "holidays.bitcoin_whitepaper",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "O",
-        "c",
-        "t",
-        " ",
-        "3",
-        "1",
-        "/WAS/2008"
-      ],
-      "display": "Oct31WAS/2008",
-      "panels_fmt": "[O][c][t][ ][3][1][/WAS/2008]",
-      "number": null,
-      "label": "Bitcoin Whitepaper"
-    },
-    {
-      "tag": "holidays.bitcoin_whitepaper.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "/2/MTH",
-        "/1/WKS",
-        "/4/DAYS",
-        "/TO/GO"
-      ],
-      "display": "2/MTH1/WKS4/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][/2/MTH][/1/WKS][/4/DAYS][/TO/GO]",
-      "number": null,
-      "label": "Bitcoin Whitepaper"
-    },
-    {
-      "tag": "holidays.bitcoin_whitepaper.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "O",
-        "c",
-        "t",
-        " ",
-        "3",
-        "1",
-        "/NEXT/2026"
-      ],
-      "display": "Oct31NEXT/2026",
-      "panels_fmt": "[O][c][t][ ][3][1][/NEXT/2026]",
-      "number": null,
-      "label": "Bitcoin Whitepaper"
-    },
-    {
-      "tag": "holidays.bitconneeeeeect",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "N",
-        "o",
-        "v",
-        " ",
-        "1",
-        "5",
-        "/WAS/2016"
-      ],
-      "display": "Nov15WAS/2016",
-      "panels_fmt": "[N][o][v][ ][1][5][/WAS/2016]",
-      "number": null,
-      "label": "Bitconneeeeeect"
-    },
-    {
-      "tag": "holidays.bitconneeeeeect.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "/2/MTH",
-        "/3/WKS",
-        "/5/DAYS",
-        "/TO/GO"
-      ],
-      "display": "2/MTH3/WKS5/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][/2/MTH][/3/WKS][/5/DAYS][/TO/GO]",
-      "number": null,
-      "label": "Bitconneeeeeect"
-    },
-    {
-      "tag": "holidays.bitconneeeeeect.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "N",
-        "o",
-        "v",
-        " ",
-        "1",
-        "5",
-        "/NEXT/2026"
-      ],
-      "display": "Nov15NEXT/2026",
-      "panels_fmt": "[N][o][v][ ][1][5][/NEXT/2026]",
-      "number": null,
-      "label": "Bitconneeeeeect"
-    },
-    {
-      "tag": "holidays.death_of_mtgox",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "F",
-        "e",
-        "b",
-        " ",
-        "2",
-        "4",
-        "/WAS/2014"
-      ],
-      "display": "Feb24WAS/2014",
-      "panels_fmt": "[F][e][b][ ][2][4][/WAS/2014]",
-      "number": null,
-      "label": "Death Of Mtgox"
-    },
-    {
-      "tag": "holidays.death_of_mtgox.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        "/6/MTH",
-        "/4/DAYS",
-        "/TO/GO"
-      ],
-      "display": "6/MTH4/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][ ][/6/MTH][/4/DAYS][/TO/GO]",
-      "number": null,
-      "label": "Death Of Mtgox"
-    },
-    {
-      "tag": "holidays.death_of_mtgox.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "F",
-        "e",
-        "b",
-        " ",
-        "2",
-        "4",
-        "/NEXT/2027"
-      ],
-      "display": "Feb24NEXT/2027",
-      "panels_fmt": "[F][e][b][ ][2][4][/NEXT/2027]",
-      "number": null,
-      "label": "Death Of Mtgox"
-    },
-    {
-      "tag": "holidays.first_transaction_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "J",
-        "a",
-        "n",
-        " ",
-        "1",
-        "2",
-        "/WAS/2009"
-      ],
-      "display": "Jan12WAS/2009",
-      "panels_fmt": "[J][a][n][ ][1][2][/WAS/2009]",
-      "number": null,
-      "label": "First Transaction Day"
-    },
-    {
-      "tag": "holidays.first_transaction_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "/4/MTH",
-        "/3/WKS",
-        "/2/DAYS",
-        "/TO/GO"
-      ],
-      "display": "4/MTH3/WKS2/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][/4/MTH][/3/WKS][/2/DAYS][/TO/GO]",
-      "number": null,
-      "label": "First Transaction Day"
-    },
-    {
-      "tag": "holidays.first_transaction_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "J",
-        "a",
-        "n",
-        " ",
-        "1",
-        "2",
-        "/NEXT/2027"
-      ],
-      "display": "Jan12NEXT/2027",
-      "panels_fmt": "[J][a][n][ ][1][2][/NEXT/2027]",
-      "number": null,
-      "label": "First Transaction Day"
-    },
-    {
-      "tag": "holidays.first_transaction_time",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/17/YRS",
-        "/7/MTH",
-        "/1/WKS",
-        "/1/DAYS",
-        "/25/MIN",
-        "/24/SEC",
-        "/AGO"
-      ],
-      "display": "17/YRS7/MTH1/WKS1/DAYS25/MIN24/SECAGO",
-      "panels_fmt": "[/17/YRS][/7/MTH][/1/WKS][/1/DAYS][/25/MIN][/24/SEC][/AGO]",
-      "number": null,
-      "label": "First Transaction Time"
-    },
-    {
-      "tag": "holidays.genesis_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "J",
-        "a",
-        "n",
-        " ",
-        "3",
-        "/WAS/2009"
-      ],
-      "display": "Jan3WAS/2009",
-      "panels_fmt": "[ ][J][a][n][ ][3][/WAS/2009]",
-      "number": null,
-      "label": "Genesis Day"
-    },
-    {
-      "tag": "holidays.genesis_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        "/4/MTH",
-        "/2/WKS",
-        "/TO/GO"
-      ],
-      "display": "4/MTH2/WKSTO/GO",
-      "panels_fmt": "[ ][ ][ ][ ][/4/MTH][/2/WKS][/TO/GO]",
-      "number": null,
-      "label": "Genesis Day"
-    },
-    {
-      "tag": "holidays.genesis_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "J",
-        "a",
-        "n",
-        " ",
-        "3",
-        "/NEXT/2027"
-      ],
-      "display": "Jan3NEXT/2027",
-      "panels_fmt": "[ ][J][a][n][ ][3][/NEXT/2027]",
-      "number": null,
-      "label": "Genesis Day"
-    },
-    {
-      "tag": "holidays.genesis_time",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/17/YRS",
-        "/7/MTH",
-        "/2/WKS",
-        "/2/DAYS",
-        "/9/HRS",
-        "/40/MIN",
-        "/AGO"
-      ],
-      "display": "17/YRS7/MTH2/WKS2/DAYS9/HRS40/MINAGO",
-      "panels_fmt": "[/17/YRS][/7/MTH][/2/WKS][/2/DAYS][/9/HRS][/40/MIN][/AGO]",
-      "number": null,
-      "label": "Genesis Time"
-    },
-    {
-      "tag": "holidays.gold_parity_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "M",
-        "a",
-        "r",
-        " ",
-        "3",
-        "/WAS/2017"
-      ],
-      "display": "Mar3WAS/2017",
-      "panels_fmt": "[ ][M][a][r][ ][3][/WAS/2017]",
-      "number": null,
-      "label": "Gold Parity Day"
-    },
-    {
-      "tag": "holidays.gold_parity_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "/6/MTH",
-        "/1/WKS",
-        "/4/DAYS",
-        "/TO/GO"
-      ],
-      "display": "6/MTH1/WKS4/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][/6/MTH][/1/WKS][/4/DAYS][/TO/GO]",
-      "number": null,
-      "label": "Gold Parity Day"
-    },
-    {
-      "tag": "holidays.gold_parity_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "M",
-        "a",
-        "r",
-        " ",
-        "3",
-        "/NEXT/2027"
-      ],
-      "display": "Mar3NEXT/2027",
-      "panels_fmt": "[ ][M][a][r][ ][3][/NEXT/2027]",
-      "number": null,
-      "label": "Gold Parity Day"
-    },
-    {
-      "tag": "holidays.hals_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "A",
-        "u",
-        "g",
-        " ",
-        "2",
-        "8",
-        "/WAS/2014"
-      ],
-      "display": "Aug28WAS/2014",
-      "panels_fmt": "[A][u][g][ ][2][8][/WAS/2014]",
-      "number": null,
-      "label": "Hals Day"
-    },
-    {
-      "tag": "holidays.hals_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        "/1/WKS",
-        "/1/DAYS",
-        "/TO/GO"
-      ],
-      "display": "1/WKS1/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][ ][/1/WKS][/1/DAYS][/TO/GO]",
-      "number": null,
-      "label": "Hals Day"
-    },
-    {
-      "tag": "holidays.hals_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "A",
-        "u",
-        "g",
-        " ",
-        "2",
-        "8",
-        "/NEXT/2026"
-      ],
-      "display": "Aug28NEXT/2026",
-      "panels_fmt": "[A][u][g][ ][2][8][/NEXT/2026]",
-      "number": null,
-      "label": "Hals Day"
-    },
-    {
-      "tag": "holidays.hodl_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "D",
-        "e",
-        "c",
-        " ",
-        "1",
-        "8",
-        "/WAS/2013"
-      ],
-      "display": "Dec18WAS/2013",
-      "panels_fmt": "[D][e][c][ ][1][8][/WAS/2013]",
-      "number": null,
-      "label": "Hodl Day"
-    },
-    {
-      "tag": "holidays.hodl_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        "/3/MTH",
-        "/4/WKS",
-        "/TO/GO"
-      ],
-      "display": "3/MTH4/WKSTO/GO",
-      "panels_fmt": "[ ][ ][ ][ ][/3/MTH][/4/WKS][/TO/GO]",
-      "number": null,
-      "label": "Hodl Day"
-    },
-    {
-      "tag": "holidays.hodl_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "D",
-        "e",
-        "c",
-        " ",
-        "1",
-        "8",
-        "/NEXT/2026"
-      ],
-      "display": "Dec18NEXT/2026",
-      "panels_fmt": "[D][e][c][ ][1][8][/NEXT/2026]",
-      "number": null,
-      "label": "Hodl Day"
-    },
-    {
-      "tag": "holidays.lightning_pay_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "J",
-        "a",
-        "n",
-        " ",
-        "8",
-        "/WAS/2017"
-      ],
-      "display": "Jan8WAS/2017",
-      "panels_fmt": "[ ][J][a][n][ ][8][/WAS/2017]",
-      "number": null,
-      "label": "Lightning Pay Day"
-    },
-    {
-      "tag": "holidays.lightning_pay_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "/4/MTH",
-        "/2/WKS",
-        "/5/DAYS",
-        "/TO/GO"
-      ],
-      "display": "4/MTH2/WKS5/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][/4/MTH][/2/WKS][/5/DAYS][/TO/GO]",
-      "number": null,
-      "label": "Lightning Pay Day"
-    },
-    {
-      "tag": "holidays.lightning_pay_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "J",
-        "a",
-        "n",
-        " ",
-        "8",
-        "/NEXT/2027"
-      ],
-      "display": "Jan8NEXT/2027",
-      "panels_fmt": "[ ][J][a][n][ ][8][/NEXT/2027]",
-      "number": null,
-      "label": "Lightning Pay Day"
-    },
-    {
-      "tag": "holidays.no2x_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "N",
-        "o",
-        "v",
-        " ",
-        "7",
-        "/WAS/2017"
-      ],
-      "display": "Nov7WAS/2017",
-      "panels_fmt": "[ ][N][o][v][ ][7][/WAS/2017]",
-      "number": null,
-      "label": "No2X Day"
-    },
-    {
-      "tag": "holidays.no2x_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "/2/MTH",
-        "/2/WKS",
-        "/4/DAYS",
-        "/TO/GO"
-      ],
-      "display": "2/MTH2/WKS4/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][/2/MTH][/2/WKS][/4/DAYS][/TO/GO]",
-      "number": null,
-      "label": "No2X Day"
-    },
-    {
-      "tag": "holidays.no2x_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "N",
-        "o",
-        "v",
-        " ",
-        "7",
-        "/NEXT/2026"
-      ],
-      "display": "Nov7NEXT/2026",
-      "panels_fmt": "[ ][N][o][v][ ][7][/NEXT/2026]",
-      "number": null,
-      "label": "No2X Day"
-    },
-    {
-      "tag": "holidays.proof_of_keys",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "J",
-        "a",
-        "n",
-        " ",
-        "3",
-        "/WAS/2009"
-      ],
-      "display": "Jan3WAS/2009",
-      "panels_fmt": "[ ][J][a][n][ ][3][/WAS/2009]",
-      "number": null,
-      "label": "Proof Of Keys"
-    },
-    {
-      "tag": "holidays.proof_of_keys.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        "/4/MTH",
-        "/2/WKS",
-        "/TO/GO"
-      ],
-      "display": "4/MTH2/WKSTO/GO",
-      "panels_fmt": "[ ][ ][ ][ ][/4/MTH][/2/WKS][/TO/GO]",
-      "number": null,
-      "label": "Proof Of Keys"
-    },
-    {
-      "tag": "holidays.proof_of_keys.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "J",
-        "a",
-        "n",
-        " ",
-        "3",
-        "/NEXT/2027"
-      ],
-      "display": "Jan3NEXT/2027",
-      "panels_fmt": "[ ][J][a][n][ ][3][/NEXT/2027]",
-      "number": null,
-      "label": "Proof Of Keys"
-    },
-    {
-      "tag": "holidays.segwit_lockin_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "A",
-        "u",
-        "g",
-        " ",
-        "8",
-        "/WAS/2017"
-      ],
-      "display": "Aug8WAS/2017",
-      "panels_fmt": "[ ][A][u][g][ ][8][/WAS/2017]",
-      "number": null,
-      "label": "Segwit Lockin Day"
-    },
-    {
-      "tag": "holidays.segwit_lockin_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "/11/MTH",
-        "/2/WKS",
-        "/5/DAYS",
-        "/TO/GO"
-      ],
-      "display": "11/MTH2/WKS5/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][/11/MTH][/2/WKS][/5/DAYS][/TO/GO]",
-      "number": null,
-      "label": "Segwit Lockin Day"
-    },
-    {
-      "tag": "holidays.segwit_lockin_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        "A",
-        "u",
-        "g",
-        " ",
-        "8",
-        "/NEXT/2027"
-      ],
-      "display": "Aug8NEXT/2027",
-      "panels_fmt": "[ ][A][u][g][ ][8][/NEXT/2027]",
-      "number": null,
-      "label": "Segwit Lockin Day"
-    },
-    {
-      "tag": "holidays.silk_road_day",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "J",
-        "a",
-        "n",
-        " ",
-        "2",
-        "7",
-        "/WAS/2011"
-      ],
-      "display": "Jan27WAS/2011",
-      "panels_fmt": "[J][a][n][ ][2][7][/WAS/2011]",
-      "number": null,
-      "label": "Silk Road Day"
-    },
-    {
-      "tag": "holidays.silk_road_day.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        "/5/MTH",
-        "/1/WKS",
-        "/TO/GO"
-      ],
-      "display": "5/MTH1/WKSTO/GO",
-      "panels_fmt": "[ ][ ][ ][ ][/5/MTH][/1/WKS][/TO/GO]",
-      "number": null,
-      "label": "Silk Road Day"
-    },
-    {
-      "tag": "holidays.silk_road_day.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "J",
-        "a",
-        "n",
-        " ",
-        "2",
-        "7",
-        "/NEXT/2027"
-      ],
-      "display": "Jan27NEXT/2027",
-      "panels_fmt": "[J][a][n][ ][2][7][/NEXT/2027]",
-      "number": null,
-      "label": "Silk Road Day"
-    },
-    {
-      "tag": "holidays.this_is_gentlemen",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "N",
-        "o",
-        "v",
-        " ",
-        "1",
-        "1",
-        "/WAS/2017"
-      ],
-      "display": "Nov11WAS/2017",
-      "panels_fmt": "[N][o][v][ ][1][1][/WAS/2017]",
-      "number": null,
-      "label": "This Is Gentlemen"
-    },
-    {
-      "tag": "holidays.this_is_gentlemen.countdown",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "/2/MTH",
-        "/3/WKS",
-        "/1/DAYS",
-        "/TO/GO"
-      ],
-      "display": "2/MTH3/WKS1/DAYSTO/GO",
-      "panels_fmt": "[ ][ ][ ][/2/MTH][/3/WKS][/1/DAYS][/TO/GO]",
-      "number": null,
-      "label": "This Is Gentlemen"
-    },
-    {
-      "tag": "holidays.this_is_gentlemen.next",
-      "groups": [
-        {
-          "short": "datetime",
-          "label": "Date/Time"
-        }
-      ],
-      "group": "datetime/Date/Time",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "N",
-        "o",
-        "v",
-        " ",
-        "1",
-        "1",
-        "/NEXT/2026"
-      ],
-      "display": "Nov11NEXT/2026",
-      "panels_fmt": "[N][o][v][ ][1][1][/NEXT/2026]",
-      "number": null,
-      "label": "This Is Gentlemen"
-    },
-    {
-      "tag": "kraken.BTC-CAD.volume_wap.last24",
-      "groups": [
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "price/Fiat Price",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/CAD",
-        "$",
-        "9",
-        "3",
-        "7",
-        "1",
-        "7"
-      ],
-      "display": "BTC/CAD$93717",
-      "panels_fmt": "[/BTC/CAD][$][9][3][7][1][7]",
-      "number": 93717.03233,
-      "label": "Kraken BTC-CAD Volume Wap Last24"
-    },
-    {
-      "tag": "kraken.BTC-CAD.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/CAD",
-        "$",
-        "9",
-        "5",
-        "7",
-        "1",
-        "4"
-      ],
-      "display": "BTC/CAD$95714",
-      "panels_fmt": "[/BTC/CAD][$][9][5][7][1][4]",
-      "number": 95714.24039,
-      "label": "Kraken BTC-CAD Volume Wap Today"
-    },
-    {
-      "tag": "kraken.BTC-EUR.volume_wap.last24",
-      "groups": [
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "price/Fiat Price",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/EUR",
-        "\u20ac",
-        "5",
-        "7",
-        "9",
-        "8",
-        "6"
-      ],
-      "display": "BTC/EUR\u20ac57986",
-      "panels_fmt": "[/BTC/EUR][\u20ac][5][7][9][8][6]",
-      "number": 57986.46004,
-      "label": "Kraken BTC-EUR Volume Wap Last24"
-    },
-    {
-      "tag": "kraken.BTC-EUR.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/EUR",
-        "\u20ac",
-        "5",
-        "9",
-        "4",
-        "0",
-        "2"
-      ],
-      "display": "BTC/EUR\u20ac59402",
-      "panels_fmt": "[/BTC/EUR][\u20ac][5][9][4][0][2]",
-      "number": 59402.98255,
-      "label": "Kraken BTC-EUR Volume Wap Today"
-    },
-    {
-      "tag": "kraken.BTC-GBP.volume_wap.last24",
-      "groups": [
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "price/Fiat Price",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/GBP",
-        "\u00a3",
-        "5",
-        "0",
-        "0",
-        "3",
-        "6"
-      ],
-      "display": "BTC/GBP\u00a350036",
-      "panels_fmt": "[/BTC/GBP][\u00a3][5][0][0][3][6]",
-      "number": 50036.01138,
-      "label": "Kraken BTC-GBP Volume Wap Last24"
-    },
-    {
-      "tag": "kraken.BTC-GBP.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/GBP",
-        "\u00a3",
-        "5",
-        "1",
-        "0",
-        "8",
-        "0"
-      ],
-      "display": "BTC/GBP\u00a351080",
-      "panels_fmt": "[/BTC/GBP][\u00a3][5][1][0][8][0]",
-      "number": 51080.02738,
-      "label": "Kraken BTC-GBP Volume Wap Today"
-    },
-    {
-      "tag": "kraken.BTC-JPY.volume_wap.last24",
-      "groups": [
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "price/Fiat Price",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/JPY",
-        "1",
-        "0.",
-        "4",
-        "1",
-        "9",
-        "/MIL"
-      ],
-      "display": "BTC/JPY10.419MIL",
-      "panels_fmt": "[/BTC/JPY][1][0.][4][1][9][/MIL]",
-      "number": 10419471.111,
-      "label": "Kraken BTC-JPY Volume Wap Last24"
-    },
-    {
-      "tag": "kraken.BTC-JPY.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/JPY",
-        "1",
-        "0.",
-        "4",
-        "1",
-        "9",
-        "/MIL"
-      ],
-      "display": "BTC/JPY10.419MIL",
-      "panels_fmt": "[/BTC/JPY][1][0.][4][1][9][/MIL]",
-      "number": 10419059.209,
-      "label": "Kraken BTC-JPY Volume Wap Today"
-    },
-    {
-      "tag": "kraken.BTC-USD.volume_wap.last24",
-      "groups": [
-        {
-          "short": "price",
-          "label": "Fiat Price"
-        }
-      ],
-      "group": "price/Fiat Price",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/USD",
-        "$",
-        "6",
-        "7",
-        "9",
-        "8",
-        "3"
-      ],
-      "display": "BTC/USD$67983",
-      "panels_fmt": "[/BTC/USD][$][6][7][9][8][3]",
-      "number": 67983.01888,
-      "label": "Kraken BTC-USD Volume Wap Last24"
-    },
-    {
-      "tag": "kraken.BTC-USD.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/USD",
-        "$",
-        "6",
-        "9",
-        "4",
-        "2",
-        "5"
-      ],
-      "display": "BTC/USD$69425",
-      "panels_fmt": "[/BTC/USD][$][6][9][4][2][5]",
-      "number": 69425.73927,
-      "label": "Kraken BTC-USD Volume Wap Today"
-    },
-    {
-      "tag": "kraken.ETH-BTC.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/ETH/BTC",
-        "0.",
-        "0",
-        "3",
-        "2",
-        "5",
-        "1"
-      ],
-      "display": "ETH/BTC0.03251",
-      "panels_fmt": "[/ETH/BTC][0.][0][3][2][5][1]",
-      "number": 0.032512,
-      "label": "Kraken ETH-BTC Volume Wap Today"
-    },
-    {
-      "tag": "kraken.ETH-CAD.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/ETH/CAD",
-        "$",
-        "3",
-        "1",
-        "1",
-        "2",
-        "/.74"
-      ],
-      "display": "ETH/CAD$3112.74",
-      "panels_fmt": "[/ETH/CAD][$][3][1][1][2][/.74]",
-      "number": 3112.74403,
-      "label": "Kraken ETH-CAD Volume Wap Today"
-    },
-    {
-      "tag": "kraken.ETH-EUR.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/ETH/EUR",
-        "\u20ac",
-        "1",
-        "9",
-        "2",
-        "9",
-        "/.99"
-      ],
-      "display": "ETH/EUR\u20ac1929.99",
-      "panels_fmt": "[/ETH/EUR][\u20ac][1][9][2][9][/.99]",
-      "number": 1929.99894,
-      "label": "Kraken ETH-EUR Volume Wap Today"
-    },
-    {
-      "tag": "kraken.ETH-GBP.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/ETH/GBP",
-        "\u00a3",
-        "1",
-        "6",
-        "5",
-        "5",
-        "/.75"
-      ],
-      "display": "ETH/GBP\u00a31655.75",
-      "panels_fmt": "[/ETH/GBP][\u00a3][1][6][5][5][/.75]",
-      "number": 1655.75829,
-      "label": "Kraken ETH-GBP Volume Wap Today"
-    },
-    {
-      "tag": "kraken.ETH-JPY.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/ETH/JPY",
-        "3",
-        "3",
-        "4",
-        "9",
-        "8",
-        "7"
-      ],
-      "display": "ETH/JPY334987",
-      "panels_fmt": "[/ETH/JPY][3][3][4][9][8][7]",
-      "number": 334987.22332,
-      "label": "Kraken ETH-JPY Volume Wap Today"
-    },
-    {
-      "tag": "kraken.ETH-USD.volume_wap.today",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/ETH/USD",
-        "$",
-        "2",
-        "2",
-        "5",
-        "4",
-        "/.22"
-      ],
-      "display": "ETH/USD$2254.22",
-      "panels_fmt": "[/ETH/USD][$][2][2][5][4][/.22]",
-      "number": 2254.22085,
-      "label": "Kraken ETH-USD Volume Wap Today"
-    },
-    {
-      "tag": "memes.moscow_time",
-      "groups": [
-        {
-          "short": "common",
-          "label": "Common"
-        }
-      ],
-      "group": "common/Common",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/MSCW/TIME",
-        " ",
-        " ",
-        "0",
-        "7",
-        "5",
-        "6"
-      ],
-      "display": "MSCW/TIME0756",
-      "panels_fmt": "[/MSCW/TIME][ ][ ][0][7][5][6]",
-      "number": null,
-      "label": "Moscow Time"
-    },
-    {
-      "tag": "static.all-bs",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "=bitcoin",
-        "=bitcoin",
-        "=bitcoin",
-        "=bitcoin",
-        "=bitcoin",
-        "=bitcoin",
-        "=bitcoin"
-      ],
-      "display": "=bitcoin=bitcoin=bitcoin=bitcoin=bitcoin=bitcoin=bitcoin",
-      "panels_fmt": "[=bitcoin][=bitcoin][=bitcoin][=bitcoin][=bitcoin][=bitcoin][=bitcoin]",
-      "number": null,
-      "label": "Static: All-Bs"
-    },
-    {
-      "tag": "static.b-best",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "=bitcoin",
-        ">",
-        "$",
-        "\u20ac",
-        "\u00a3",
-        "\u00a5",
-        "\u20a9"
-      ],
-      "display": "=bitcoin>$\u20ac\u00a3\u00a5\u20a9",
-      "panels_fmt": "[=bitcoin][>][$][\u20ac][\u00a3][\u00a5][\u20a9]",
-      "number": null,
-      "label": "Static: B-Best"
-    },
-    {
-      "tag": "static.bitcoin",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "=bitcoin",
-        "i",
-        "t",
-        "c",
-        "o",
-        "i",
-        "n"
-      ],
-      "display": "=bitcoinitcoin",
-      "panels_fmt": "[=bitcoin][i][t][c][o][i][n]",
-      "number": null,
-      "label": "Static: Bitcoin"
-    },
-    {
-      "tag": "static.sell.AED",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "A",
-        "E",
-        "D",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLAEDBUY=bitcoin",
-      "panels_fmt": "[/SELL][A][E][D][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.AUD",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "A",
-        "U",
-        "D",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLAUDBUY=bitcoin",
-      "panels_fmt": "[/SELL][A][U][D][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.BRL",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "B",
-        "R",
-        "L",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLBRLBUY=bitcoin",
-      "panels_fmt": "[/SELL][B][R][L][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.CAD",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "C",
-        "A",
-        "D",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLCADBUY=bitcoin",
-      "panels_fmt": "[/SELL][C][A][D][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.CHF",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "C",
-        "H",
-        "F",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLCHFBUY=bitcoin",
-      "panels_fmt": "[/SELL][C][H][F][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.CNY",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "C",
-        "N",
-        "Y",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLCNYBUY=bitcoin",
-      "panels_fmt": "[/SELL][C][N][Y][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.EUR",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "E",
-        "U",
-        "R",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLEURBUY=bitcoin",
-      "panels_fmt": "[/SELL][E][U][R][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.GBP",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "G",
-        "B",
-        "P",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLGBPBUY=bitcoin",
-      "panels_fmt": "[/SELL][G][B][P][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.HKD",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "H",
-        "K",
-        "D",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLHKDBUY=bitcoin",
-      "panels_fmt": "[/SELL][H][K][D][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.IDR",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "I",
-        "D",
-        "R",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLIDRBUY=bitcoin",
-      "panels_fmt": "[/SELL][I][D][R][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.ILS",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "I",
-        "L",
-        "S",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLILSBUY=bitcoin",
-      "panels_fmt": "[/SELL][I][L][S][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.INR",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "I",
-        "N",
-        "R",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLINRBUY=bitcoin",
-      "panels_fmt": "[/SELL][I][N][R][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.JPY",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "J",
-        "P",
-        "Y",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLJPYBUY=bitcoin",
-      "panels_fmt": "[/SELL][J][P][Y][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.KRW",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "K",
-        "R",
-        "W",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLKRWBUY=bitcoin",
-      "panels_fmt": "[/SELL][K][R][W][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.MXN",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "M",
-        "X",
-        "N",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLMXNBUY=bitcoin",
-      "panels_fmt": "[/SELL][M][X][N][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.MYR",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "M",
-        "Y",
-        "R",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLMYRBUY=bitcoin",
-      "panels_fmt": "[/SELL][M][Y][R][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.PLN",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "P",
-        "L",
-        "N",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLPLNBUY=bitcoin",
-      "panels_fmt": "[/SELL][P][L][N][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.RUB",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "R",
-        "U",
-        "B",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLRUBBUY=bitcoin",
-      "panels_fmt": "[/SELL][R][U][B][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.SAR",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "S",
-        "A",
-        "R",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLSARBUY=bitcoin",
-      "panels_fmt": "[/SELL][S][A][R][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.SEK",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "S",
-        "E",
-        "K",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLSEKBUY=bitcoin",
-      "panels_fmt": "[/SELL][S][E][K][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.SGD",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "S",
-        "G",
-        "D",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLSGDBUY=bitcoin",
-      "panels_fmt": "[/SELL][S][G][D][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.THB",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "T",
-        "H",
-        "B",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLTHBBUY=bitcoin",
-      "panels_fmt": "[/SELL][T][H][B][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.TRY",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "T",
-        "R",
-        "Y",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLTRYBUY=bitcoin",
-      "panels_fmt": "[/SELL][T][R][Y][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.TWD",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "T",
-        "W",
-        "D",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLTWDBUY=bitcoin",
-      "panels_fmt": "[/SELL][T][W][D][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "static.sell.USD",
-      "groups": [
-        {
-          "short": "static",
-          "label": "Static"
-        }
-      ],
-      "group": "static/Static",
-      "status": "OK",
-      "is_error": false,
-      "panels": [
-        "/SELL",
-        "U",
-        "S",
-        "D",
-        " ",
-        "/BUY",
-        "=bitcoin"
-      ],
-      "display": "SELLUSDBUY=bitcoin",
-      "panels_fmt": "[/SELL][U][S][D][ ][/BUY][=bitcoin]",
-      "number": null,
-      "label": "Static: Sell"
-    },
-    {
-      "tag": "treas.defi.num_entities",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        " ",
-        "1",
-        "7"
-      ],
-      "display": "17",
-      "panels_fmt": "[ ][ ][ ][ ][ ][1][7]",
-      "number": 17.0,
-      "label": "Number of tracked DeFi"
-    },
-    {
-      "tag": "treas.defi.total_btc",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        "3",
-        "6",
-        "9",
-        "2",
-        "9",
-        "0"
-      ],
-      "display": "BTC369290",
-      "panels_fmt": "[/BTC][3][6][9][2][9][0]",
-      "number": 369290.81,
-      "label": "Total BTC held by all tracked DeFi"
-    },
-    {
-      "tag": "treas.fund.BitwiseBitcoinETF.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "2.",
-        "6",
-        "6",
-        "4",
-        "/BIL"
-      ],
-      "display": "USD2.664BIL",
-      "panels_fmt": "[/USD][ ][2.][6][6][4][/BIL]",
-      "number": 2663968289.0,
-      "label": "Bitwise Bitcoin ETF - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.fund.BitwiseBitcoinETF.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BITB/BTC",
-        "=bitcoin",
-        "3",
-        "8",
-        "5",
-        "0",
-        "0"
-      ],
-      "display": "BITB/BTC=bitcoin38500",
-      "panels_fmt": "[/BITB/BTC][=bitcoin][3][8][5][0][0]",
-      "number": 38500.88,
-      "label": "Bitwise Bitcoin ETF - BTC held"
-    },
-    {
-      "tag": "treas.fund.BitwiseBitcoinETF.share_price",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BITB/USD",
-        " ",
-        "$",
-        "3",
-        "7.",
-        "3",
-        "5"
-      ],
-      "display": "BITB/USD$37.35",
-      "panels_fmt": "[/BITB/USD][ ][$][3][7.][3][5]",
-      "number": 37.35,
-      "label": "Bitwise Bitcoin ETF - Share price"
-    },
-    {
-      "tag": "treas.fund.FidelityWiseOriginBitcoinFund.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        "1",
-        "2.",
-        "8",
-        "5",
-        "6",
-        "/BIL"
-      ],
-      "display": "USD12.856BIL",
-      "panels_fmt": "[/USD][1][2.][8][5][6][/BIL]",
-      "number": 12855792237.0,
-      "label": "Fidelity Wise Origin Bitcoin Fund - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.fund.FidelityWiseOriginBitcoinFund.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/FBTC/BTC",
-        "1",
-        "8",
-        "5",
-        "7",
-        "9",
-        "7"
-      ],
-      "display": "FBTC/BTC185797",
-      "panels_fmt": "[/FBTC/BTC][1][8][5][7][9][7]",
-      "number": 185797.75,
-      "label": "Fidelity Wise Origin Bitcoin Fund - BTC held"
-    },
-    {
-      "tag": "treas.fund.FidelityWiseOriginBitcoinFund.share_price",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/FBTC/USD",
-        " ",
-        "$",
-        "6",
-        "0.",
-        "5",
-        "6"
-      ],
-      "display": "FBTC/USD$60.56",
-      "panels_fmt": "[/FBTC/USD][ ][$][6][0.][5][6]",
-      "number": 60.56,
-      "label": "Fidelity Wise Origin Bitcoin Fund - Share price"
-    },
-    {
-      "tag": "treas.fund.GrayscaleBitcoinMiniTrust.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "3.",
-        "6",
-        "6",
-        "7",
-        "/BIL"
-      ],
-      "display": "USD3.667BIL",
-      "panels_fmt": "[/USD][ ][3.][6][6][7][/BIL]",
-      "number": 3667351893.0,
-      "label": "Grayscale Bitcoin Mini Trust - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.fund.GrayscaleBitcoinMiniTrust.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/BTC",
-        "=bitcoin",
-        "5",
-        "3",
-        "0",
-        "0",
-        "2"
-      ],
-      "display": "BTC/BTC=bitcoin53002",
-      "panels_fmt": "[/BTC/BTC][=bitcoin][5][3][0][0][2]",
-      "number": 53002.2357,
-      "label": "Grayscale Bitcoin Mini Trust - BTC held"
-    },
-    {
-      "tag": "treas.fund.GrayscaleBitcoinMiniTrust.share_price",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC/USD",
-        " ",
-        "$",
-        "3",
-        "0.",
-        "6",
-        "2"
-      ],
-      "display": "BTC/USD$30.62",
-      "panels_fmt": "[/BTC/USD][ ][$][3][0.][6][2]",
-      "number": 30.62,
-      "label": "Grayscale Bitcoin Mini Trust - Share price"
-    },
-    {
-      "tag": "treas.fund.GrayscaleBitcoinTrust.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "1",
-        "0.",
-        "4",
-        "3",
-        "/BIL"
-      ],
-      "display": "USD10.43BIL",
-      "panels_fmt": "[/USD][ ][1][0.][4][3][/BIL]",
-      "number": 10430320893.0,
-      "label": "Grayscale Bitcoin Trust - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.fund.GrayscaleBitcoinTrust.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/GBTC/BTC",
-        "1",
-        "5",
-        "0",
-        "7",
-        "4",
-        "3"
-      ],
-      "display": "GBTC/BTC150743",
-      "panels_fmt": "[/GBTC/BTC][1][5][0][7][4][3]",
-      "number": 150743.7362,
-      "label": "Grayscale Bitcoin Trust - BTC held"
-    },
-    {
-      "tag": "treas.fund.GrayscaleBitcoinTrust.hodl_mc_share",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "0.",
-        "2",
-        "8",
-        "/%"
-      ],
-      "display": "0.28%",
-      "panels_fmt": "[ ][ ][ ][0.][2][8][/%]",
-      "number": 0.28,
-      "label": "Grayscale Bitcoin Trust - BTC holding as % of market cap"
-    },
-    {
-      "tag": "treas.fund.GrayscaleBitcoinTrust.market_cap",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        "3",
-        "6.",
-        "8",
-        "3",
-        "4",
-        "/BIL"
-      ],
-      "display": "USD36.834BIL",
-      "panels_fmt": "[/USD][3][6.][8][3][4][/BIL]",
-      "number": 36834083149.0,
-      "label": "Grayscale Bitcoin Trust - Market cap in USD"
-    },
-    {
-      "tag": "treas.fund.GrayscaleBitcoinTrust.share_price",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/GBTC/USD",
-        " ",
-        " ",
-        "$",
-        "5",
-        "3.",
-        "2"
-      ],
-      "display": "GBTC/USD$53.2",
-      "panels_fmt": "[/GBTC/USD][ ][ ][$][5][3.][2]",
-      "number": 53.2,
-      "label": "Grayscale Bitcoin Trust - Share price"
-    },
-    {
-      "tag": "treas.fund.iSharesBitcoinTrust.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        "5",
-        "1.",
-        "7",
-        "1",
-        "8",
-        "/BIL"
-      ],
-      "display": "USD51.718BIL",
-      "panels_fmt": "[/USD][5][1.][7][1][8][/BIL]",
-      "number": 51717928572.0,
-      "label": "iShares Bitcoin Trust - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.fund.iSharesBitcoinTrust.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/IBIT/BTC",
-        "7",
-        "4",
-        "7",
-        "4",
-        "5",
-        "1"
-      ],
-      "display": "IBIT/BTC747451",
-      "panels_fmt": "[/IBIT/BTC][7][4][7][4][5][1]",
-      "number": 747451.0,
-      "label": "iShares Bitcoin Trust - BTC held"
-    },
-    {
-      "tag": "treas.fund.iSharesBitcoinTrust.share_price",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/IBIT/USD",
-        " ",
-        " ",
-        "$",
-        "3",
-        "9.",
-        "3"
-      ],
-      "display": "IBIT/USD$39.3",
-      "panels_fmt": "[/IBIT/USD][ ][ ][$][3][9.][3]",
-      "number": 39.3,
-      "label": "iShares Bitcoin Trust - Share price"
-    },
-    {
-      "tag": "treas.fund.num_entities",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        " ",
-        "4",
-        "6"
-      ],
-      "display": "46",
-      "panels_fmt": "[ ][ ][ ][ ][ ][4][6]",
-      "number": 46.0,
-      "label": "Number of tracked ETFs / funds"
-    },
-    {
-      "tag": "treas.fund.total_btc",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        "1.",
-        "4",
-        "4",
-        "4",
-        "/MIL"
-      ],
-      "display": "BTC1.444MIL",
-      "panels_fmt": "[/BTC][ ][1.][4][4][4][/MIL]",
-      "number": 1444471.57804982,
-      "label": "Total BTC held by all tracked ETFs / funds"
-    },
-    {
-      "tag": "treas.gov.China.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        "1",
-        "3.",
-        "1",
-        "4",
-        "7",
-        "/BIL"
-      ],
-      "display": "USD13.147BIL",
-      "panels_fmt": "[/USD][1][3.][1][4][7][/BIL]",
-      "number": 13146556000.0,
-      "label": "China - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.gov.China.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        "1",
-        "9",
-        "0",
-        "0",
-        "0",
-        "0"
-      ],
-      "display": "BTC190000",
-      "panels_fmt": "[/BTC][1][9][0][0][0][0]",
-      "number": 190000.0,
-      "label": "China - BTC held"
-    },
-    {
-      "tag": "treas.gov.ElSalvador.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        " ",
-        "5",
-        "3",
-        "6",
-        "/MIL"
-      ],
-      "display": "USD536MIL",
-      "panels_fmt": "[/USD][ ][ ][5][3][6][/MIL]",
-      "number": 536102715.0,
-      "label": "El Salvador - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.gov.ElSalvador.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        " ",
-        "7",
-        "7",
-        "4",
-        "8"
-      ],
-      "display": "BTC7748",
-      "panels_fmt": "[/BTC][ ][ ][7][7][4][8]",
-      "number": 7748.0,
-      "label": "El Salvador - BTC held"
-    },
-    {
-      "tag": "treas.gov.Ukraine_holdingsofpublicofficials.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "3.",
-        "2",
-        "0",
-        "7",
-        "/BIL"
-      ],
-      "display": "USD3.207BIL",
-      "panels_fmt": "[/USD][ ][3.][2][0][7][/BIL]",
-      "number": 3207136932.0,
-      "label": "Ukraine (holdings of public officials) - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.gov.Ukraine_holdingsofpublicofficials.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        "4",
-        "6",
-        "3",
-        "5",
-        "1"
-      ],
-      "display": "BTC46351",
-      "panels_fmt": "[/BTC][ ][4][6][3][5][1]",
-      "number": 46351.0,
-      "label": "Ukraine (holdings of public officials) - BTC held"
-    },
-    {
-      "tag": "treas.gov.UnitedKingdom.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "4.",
-        "2",
-        "3",
-        "8",
-        "/BIL"
-      ],
-      "display": "USD4.238BIL",
-      "panels_fmt": "[/USD][ ][4.][2][3][8][/BIL]",
-      "number": 4237688538.0,
-      "label": "United Kingdom - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.gov.UnitedKingdom.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        "6",
-        "1",
-        "2",
-        "4",
-        "5"
-      ],
-      "display": "BTC61245",
-      "panels_fmt": "[/BTC][ ][6][1][2][4][5]",
-      "number": 61245.0,
-      "label": "United Kingdom - BTC held"
-    },
-    {
-      "tag": "treas.gov.UnitedStates.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        "2",
-        "2.",
-        "7",
-        "2",
-        "1",
-        "/BIL"
-      ],
-      "display": "USD22.721BIL",
-      "panels_fmt": "[/USD][2][2.][7][2][1][/BIL]",
-      "number": 22720846773.0,
-      "label": "United States - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.gov.UnitedStates.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        "3",
-        "2",
-        "8",
-        "3",
-        "7",
-        "2"
-      ],
-      "display": "BTC328372",
-      "panels_fmt": "[/BTC][3][2][8][3][7][2]",
-      "number": 328372.0,
-      "label": "United States - BTC held"
-    },
-    {
-      "tag": "treas.gov.num_entities",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        " ",
-        "1",
-        "5"
-      ],
-      "display": "15",
-      "panels_fmt": "[ ][ ][ ][ ][ ][1][5]",
-      "number": 15.0,
-      "label": "Number of tracked governments"
-    },
-    {
-      "tag": "treas.gov.total_btc",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        "6",
-        "4",
-        "9",
-        "9",
-        "9",
-        "6"
-      ],
-      "display": "BTC649996",
-      "panels_fmt": "[/BTC][6][4][9][9][9][6]",
-      "number": 649996.16470407,
-      "label": "Total BTC held by all tracked governments"
-    },
-    {
-      "tag": "treas.prv.Blockone.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        "1",
-        "1.",
-        "3",
-        "4",
-        "8",
-        "/BIL"
-      ],
-      "display": "USD11.348BIL",
-      "panels_fmt": "[/USD][1][1.][3][4][8][/BIL]",
-      "number": 11347553600.0,
-      "label": "Block.one - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.prv.Blockone.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        "1",
-        "6",
-        "4",
-        "0",
-        "0",
-        "0"
-      ],
-      "display": "BTC164000",
-      "panels_fmt": "[/BTC][1][6][4][0][0][0]",
-      "number": 164000.0,
-      "label": "Block.one - BTC held"
-    },
-    {
-      "tag": "treas.prv.CardoneCapital.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        " ",
-        "1",
-        "8",
-        "6",
-        "/MIL"
-      ],
-      "display": "USD186MIL",
-      "panels_fmt": "[/USD][ ][ ][1][8][6][/MIL]",
-      "number": 186819480.0,
-      "label": "Cardone Capital - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.prv.CardoneCapital.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        " ",
-        "2",
-        "7",
-        "0",
-        "0"
-      ],
-      "display": "BTC2700",
-      "panels_fmt": "[/BTC][ ][ ][2][7][0][0]",
-      "number": 2700.0,
-      "label": "Cardone Capital - BTC held"
-    },
-    {
-      "tag": "treas.prv.StoneRidgeHoldingsGroup.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        " ",
-        "6",
-        "9",
-        "1",
-        "/MIL"
-      ],
-      "display": "USD691MIL",
-      "panels_fmt": "[/USD][ ][ ][6][9][1][/MIL]",
-      "number": 691924000.0,
-      "label": "Stone Ridge Holdings Group - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.prv.StoneRidgeHoldingsGroup.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        "1",
-        "0",
-        "0",
-        "0",
-        "0"
-      ],
-      "display": "BTC10000",
-      "panels_fmt": "[/BTC][ ][1][0][0][0][0]",
-      "number": 10000.0,
-      "label": "Stone Ridge Holdings Group - BTC held"
-    },
-    {
-      "tag": "treas.prv.TetherHoldingsLimited.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "6.",
-        "7",
-        "2",
-        "1",
-        "/BIL"
-      ],
-      "display": "USD6.721BIL",
-      "panels_fmt": "[/USD][ ][6.][7][2][1][/BIL]",
-      "number": 6721418928.0,
-      "label": "Tether Holdings Limited - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.prv.TetherHoldingsLimited.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        "9",
-        "7",
-        "1",
-        "4",
-        "1"
-      ],
-      "display": "BTC97141",
-      "panels_fmt": "[/BTC][ ][9][7][1][4][1]",
-      "number": 97141.0,
-      "label": "Tether Holdings Limited - BTC held"
-    },
-    {
-      "tag": "treas.prv.TheTezosFoundation.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        " ",
-        "2",
-        "0",
-        "0",
-        "/MIL"
-      ],
-      "display": "USD200MIL",
-      "panels_fmt": "[/USD][ ][ ][2][0][0][/MIL]",
-      "number": 200865537.0,
-      "label": "The Tezos Foundation - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.prv.TheTezosFoundation.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        " ",
-        "2",
-        "9",
-        "0",
-        "3"
-      ],
-      "display": "BTC2903",
-      "panels_fmt": "[/BTC][ ][ ][2][9][0][3]",
-      "number": 2903.0,
-      "label": "The Tezos Foundation - BTC held"
-    },
-    {
-      "tag": "treas.prv.num_entities",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        " ",
-        "7",
-        "5"
-      ],
-      "display": "75",
-      "panels_fmt": "[ ][ ][ ][ ][ ][7][5]",
-      "number": 75.0,
-      "label": "Number of tracked private companies"
-    },
-    {
-      "tag": "treas.prv.total_btc",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        "2",
-        "8",
-        "4",
-        "4",
-        "5",
-        "2"
-      ],
-      "display": "BTC284452",
-      "panels_fmt": "[/BTC][2][8][4][4][5][2]",
-      "number": 284452.95888194,
-      "label": "Total BTC held by all tracked private companies"
-    },
-    {
-      "tag": "treas.pub.BitcoinStandardTreasuryCompany.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "2.",
-        "0",
-        "7",
-        "7",
-        "/BIL"
-      ],
-      "display": "USD2.077BIL",
-      "panels_fmt": "[/USD][ ][2.][0][7][7][/BIL]",
-      "number": 2077225040.0,
-      "label": "Bitcoin Standard Treasury Company - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.pub.BitcoinStandardTreasuryCompany.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        "3",
-        "0",
-        "0",
-        "2",
-        "1"
-      ],
-      "display": "BTC30021",
-      "panels_fmt": "[/BTC][ ][3][0][0][2][1]",
-      "number": 30021.0,
-      "label": "Bitcoin Standard Treasury Company - BTC held"
-    },
-    {
-      "tag": "treas.pub.MARAHoldingsInc.btc_per_share",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/MARA/BTC",
-        " ",
-        "9",
-        "3",
-        "9",
-        "6",
-        "/SATS"
-      ],
-      "display": "MARA/BTC9396SATS",
-      "panels_fmt": "[/MARA/BTC][ ][9][3][9][6][/SATS]",
-      "number": 9.396962671448643e-05,
-      "label": "MARA Holdings, Inc. - BTC per share"
-    },
-    {
-      "tag": "treas.pub.MARAHoldingsInc.cost_basis",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "1.",
-        "9",
-        "4",
-        "5",
-        "/BIL"
-      ],
-      "display": "USD1.945BIL",
-      "panels_fmt": "[/USD][ ][1.][9][4][5][/BIL]",
-      "number": 1944717000.0,
-      "label": "MARA Holdings, Inc. - USD cost of all BTC held"
-    },
-    {
-      "tag": "treas.pub.MARAHoldingsInc.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "2.",
-        "4",
-        "6",
-        "2",
-        "/BIL"
-      ],
-      "display": "USD2.462BIL",
-      "panels_fmt": "[/USD][ ][2.][4][6][2][/BIL]",
-      "number": 2461658015.0,
-      "label": "MARA Holdings, Inc. - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.pub.MARAHoldingsInc.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/MARA/BTC",
-        "=bitcoin",
-        "3",
-        "5",
-        "5",
-        "7",
-        "7"
-      ],
-      "display": "MARA/BTC=bitcoin35577",
-      "panels_fmt": "[/MARA/BTC][=bitcoin][3][5][5][7][7]",
-      "number": 35577.0,
-      "label": "MARA Holdings, Inc. - BTC held"
-    },
-    {
-      "tag": "treas.pub.MARAHoldingsInc.hodl_mc_share",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "0.",
-        "6",
-        "6",
-        "/%"
-      ],
-      "display": "0.66%",
-      "panels_fmt": "[ ][ ][ ][0.][6][6][/%]",
-      "number": 0.66,
-      "label": "MARA Holdings, Inc. - BTC holding as % of market cap"
-    },
-    {
-      "tag": "treas.pub.MARAHoldingsInc.market_cap",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "3.",
-        "7",
-        "1",
-        "6",
-        "/BIL"
-      ],
-      "display": "USD3.716BIL",
-      "panels_fmt": "[/USD][ ][3.][7][1][6][/BIL]",
-      "number": 3715969374.0,
-      "label": "MARA Holdings, Inc. - Market cap in USD"
-    },
-    {
-      "tag": "treas.pub.MARAHoldingsInc.ngu",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/NGU",
-        " ",
-        "2",
-        "6.",
-        "5",
-        "8",
-        "/%"
-      ],
-      "display": "NGU26.58%",
-      "panels_fmt": "[/NGU][ ][2][6.][5][8][/%]",
-      "number": 26.58,
-      "label": "MARA Holdings, Inc. - Profit on BTC value vs cost"
-    },
-    {
-      "tag": "treas.pub.MARAHoldingsInc.share_price",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/MARA/USD",
-        " ",
-        " ",
-        "$",
-        "9.",
-        "8",
-        "2"
-      ],
-      "display": "MARA/USD$9.82",
-      "panels_fmt": "[/MARA/USD][ ][ ][$][9.][8][2]",
-      "number": 9.82,
-      "label": "MARA Holdings, Inc. - Share price"
-    },
-    {
-      "tag": "treas.pub.MetaplanetInc.btc_per_share",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        " ",
-        " ",
-        " ",
-        "4",
-        "/EXP/-05"
-      ],
-      "display": "BTC4EXP/-05",
-      "panels_fmt": "[/BTC][ ][ ][ ][ ][4][/EXP/-05]",
-      "number": 3.7687087686827383e-05,
-      "label": "Metaplanet Inc. - BTC per share"
-    },
-    {
-      "tag": "treas.pub.MetaplanetInc.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "2.",
-        "9",
-        "7",
-        "5",
-        "/BIL"
-      ],
-      "display": "USD2.975BIL",
-      "panels_fmt": "[/USD][ ][2.][9][7][5][/BIL]",
-      "number": 2975273200.0,
-      "label": "Metaplanet Inc. - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.pub.MetaplanetInc.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        "4",
-        "3",
-        "0",
-        "0",
-        "0"
-      ],
-      "display": "BTC43000",
-      "panels_fmt": "[/BTC][ ][4][3][0][0][0]",
-      "number": 43000.0,
-      "label": "Metaplanet Inc. - MPJPY BTC held"
-    },
-    {
-      "tag": "treas.pub.MetaplanetInc.hodl_mc_share",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "1.",
-        "6",
-        "7",
-        "/%"
-      ],
-      "display": "1.67%",
-      "panels_fmt": "[ ][ ][ ][1.][6][7][/%]",
-      "number": 1.67,
-      "label": "Metaplanet Inc. - BTC holding as % of market cap"
-    },
-    {
-      "tag": "treas.pub.MetaplanetInc.market_cap",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        " ",
-        "1.",
-        "7",
-        "8",
-        "/BIL"
-      ],
-      "display": "USD1.78BIL",
-      "panels_fmt": "[/USD][ ][ ][1.][7][8][/BIL]",
-      "number": 1779919970.0,
-      "label": "Metaplanet Inc. - Market cap in USD"
-    },
-    {
-      "tag": "treas.pub.MetaplanetInc.share_price",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        " ",
-        " ",
-        "1.",
-        "5",
-        "6"
-      ],
-      "display": "USD1.56",
-      "panels_fmt": "[/USD][ ][ ][ ][1.][5][6]",
-      "number": 1.56,
-      "label": "Metaplanet Inc. MPJPY - Share price"
-    },
-    {
-      "tag": "treas.pub.Strategy.btc_per_share",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/MSTR/BTC",
-        "0.",
-        "0",
-        "0",
-        "2",
-        "1",
-        "9"
-      ],
-      "display": "MSTR/BTC0.00219",
-      "panels_fmt": "[/MSTR/BTC][0.][0][0][2][1][9]",
-      "number": 0.002185266655746145,
-      "label": "Strategy - BTC per share"
-    },
-    {
-      "tag": "treas.pub.Strategy.cost_basis",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "6",
-        "3.",
-        "3",
-        "6",
-        "/BIL"
-      ],
-      "display": "USD63.36BIL",
-      "panels_fmt": "[/USD][ ][6][3.][3][6][/BIL]",
-      "number": 63360000000.0,
-      "label": "Strategy - USD cost of all BTC held"
-    },
-    {
-      "tag": "treas.pub.Strategy.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        "5",
-        "8.",
-        "1",
-        "5",
-        "3",
-        "/BIL"
-      ],
-      "display": "USD58.153BIL",
-      "panels_fmt": "[/USD][5][8.][1][5][3][/BIL]",
-      "number": 58152545003.0,
-      "label": "Strategy - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.pub.Strategy.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/MSTR/BTC",
-        "8",
-        "4",
-        "0",
-        "4",
-        "4",
-        "7"
-      ],
-      "display": "MSTR/BTC840447",
-      "panels_fmt": "[/MSTR/BTC][8][4][0][4][4][7]",
-      "number": 840447.0,
-      "label": "Strategy - BTC held"
-    },
-    {
-      "tag": "treas.pub.Strategy.hodl_mc_share",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        "1.",
-        "4",
-        "/%"
-      ],
-      "display": "1.4%",
-      "panels_fmt": "[ ][ ][ ][ ][1.][4][/%]",
-      "number": 1.4,
-      "label": "Strategy - BTC holding as % of market cap"
-    },
-    {
-      "tag": "treas.pub.Strategy.market_cap",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        "4",
-        "1.",
-        "5",
-        "4",
-        "6",
-        "/BIL"
-      ],
-      "display": "USD41.546BIL",
-      "panels_fmt": "[/USD][4][1.][5][4][6][/BIL]",
-      "number": 41546090925.0,
-      "label": "Strategy - Market cap in USD"
-    },
-    {
-      "tag": "treas.pub.Strategy.ngu",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/NGU",
-        " ",
-        "-",
-        "8.",
-        "2",
-        "2",
-        "/%"
-      ],
-      "display": "NGU-8.22%",
-      "panels_fmt": "[/NGU][ ][-][8.][2][2][/%]",
-      "number": -8.22,
-      "label": "Strategy - Profit on BTC value vs cost"
-    },
-    {
-      "tag": "treas.pub.Strategy.share_price",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/MSTR/USD",
-        " ",
-        " ",
-        "$",
-        "1",
-        "0",
-        "8"
-      ],
-      "display": "MSTR/USD$108",
-      "panels_fmt": "[/MSTR/USD][ ][ ][$][1][0][8]",
-      "number": 108.02,
-      "label": "Strategy - Share price"
-    },
-    {
-      "tag": "treas.pub.TwentyOneCapital.btc_per_share",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/XXI/BTC",
-        "1",
-        "2",
-        "5",
-        "5",
-        "6",
-        "/SATS"
-      ],
-      "display": "XXI/BTC12556SATS",
-      "panels_fmt": "[/XXI/BTC][1][2][5][5][6][/SATS]",
-      "number": 0.00012556407997938457,
-      "label": "Twenty One Capital - BTC per share"
-    },
-    {
-      "tag": "treas.pub.TwentyOneCapital.cost_basis",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "3.",
-        "6",
-        "9",
-        "3",
-        "/BIL"
-      ],
-      "display": "USD3.693BIL",
-      "panels_fmt": "[/USD][ ][3.][6][9][3][/BIL]",
-      "number": 3692815061.0,
-      "label": "Twenty One Capital - USD cost of all BTC held"
-    },
-    {
-      "tag": "treas.pub.TwentyOneCapital.current_value",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "3.",
-        "0",
-        "1",
-        "1",
-        "/BIL"
-      ],
-      "display": "USD3.011BIL",
-      "panels_fmt": "[/USD][ ][3.][0][1][1][/BIL]",
-      "number": 3010838094.0,
-      "label": "Twenty One Capital - Current USD value of BTC held"
-    },
-    {
-      "tag": "treas.pub.TwentyOneCapital.hodl",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/XXI/BTC",
-        "=bitcoin",
-        "4",
-        "3",
-        "5",
-        "1",
-        "4"
-      ],
-      "display": "XXI/BTC=bitcoin43514",
-      "panels_fmt": "[/XXI/BTC][=bitcoin][4][3][5][1][4]",
-      "number": 43514.0,
-      "label": "Twenty One Capital - BTC held"
-    },
-    {
-      "tag": "treas.pub.TwentyOneCapital.hodl_mc_share",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        "1.",
-        "5",
-        "4",
-        "/%"
-      ],
-      "display": "1.54%",
-      "panels_fmt": "[ ][ ][ ][1.][5][4][/%]",
-      "number": 1.54,
-      "label": "Twenty One Capital - BTC holding as % of market cap"
-    },
-    {
-      "tag": "treas.pub.TwentyOneCapital.market_cap",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/USD",
-        " ",
-        "1.",
-        "9",
-        "5",
-        "8",
-        "/BIL"
-      ],
-      "display": "USD1.958BIL",
-      "panels_fmt": "[/USD][ ][1.][9][5][8][/BIL]",
-      "number": 1957997064.0,
-      "label": "Twenty One Capital - Market cap in USD"
-    },
-    {
-      "tag": "treas.pub.TwentyOneCapital.ngu",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/NGU",
-        "-",
-        "1",
-        "8.",
-        "4",
-        "7",
-        "/%"
-      ],
-      "display": "NGU-18.47%",
-      "panels_fmt": "[/NGU][-][1][8.][4][7][/%]",
-      "number": -18.47,
-      "label": "Twenty One Capital - Profit on BTC value vs cost"
-    },
-    {
-      "tag": "treas.pub.TwentyOneCapital.share_price",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/XXI/USD",
-        " ",
-        " ",
-        "$",
-        "5.",
-        "6",
-        "5"
-      ],
-      "display": "XXI/USD$5.65",
-      "panels_fmt": "[/XXI/USD][ ][ ][$][5.][6][5]",
-      "number": 5.65,
-      "label": "Twenty One Capital - Share price"
-    },
-    {
-      "tag": "treas.pub.num_entities",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        " ",
-        " ",
-        " ",
-        " ",
-        "2",
-        "1",
-        "1"
-      ],
-      "display": "211",
-      "panels_fmt": "[ ][ ][ ][ ][2][1][1]",
-      "number": 211.0,
-      "label": "Number of tracked public companies"
-    },
-    {
-      "tag": "treas.pub.total_btc",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        "1.",
-        "2",
-        "6",
-        "2",
-        "/MIL"
-      ],
-      "display": "BTC1.262MIL",
-      "panels_fmt": "[/BTC][ ][1.][2][6][2][/MIL]",
-      "number": 1261945.6855627,
-      "label": "Total BTC held by all tracked public companies"
-    },
-    {
-      "tag": "treas.total_btc",
-      "groups": [
-        {
-          "short": "treas",
-          "label": "BitcoinTreasuries.net"
-        }
-      ],
-      "group": "treas/BitcoinTreasuries.net",
-      "status": "SAMPLED",
-      "is_error": false,
-      "panels": [
-        "/BTC",
-        " ",
-        "4.",
-        "1",
-        "2",
-        "4",
-        "/MIL"
-      ],
-      "display": "BTC4.124MIL",
-      "panels_fmt": "[/BTC][ ][4.][1][2][4][/MIL]",
-      "number": 4124378.98939853,
-      "label": "Total BTC held by all tracked entities"
     }
   ]
 }

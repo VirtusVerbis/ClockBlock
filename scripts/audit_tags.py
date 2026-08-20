@@ -61,7 +61,7 @@ def main() -> None:
     summary: Counter[str] = Counter()
     for tag in tags:
         value = render_tag_value(tag, snap)
-        status = classify_result(tag, value)
+        status = classify_result(tag, value, snap=snap)
         summary[status.value] += 1
         if args.status and status.value != args.status:
             continue

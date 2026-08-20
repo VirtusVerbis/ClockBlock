@@ -167,5 +167,10 @@ class ClientSession:
         tag_name = str(tag)
         value = render_tag_value(tag_name, data_cache.snapshot, tz_name=self.timezone)
         if settings.display_log:
-            log_display_value(client_uuid=self.client_uuid, tag=tag_name, value=value)
+            log_display_value(
+                client_uuid=self.client_uuid,
+                tag=tag_name,
+                value=value,
+                snap=data_cache.snapshot,
+            )
         await write_frame(self.writer, {"reqid": reqid, "tag_value": value})
