@@ -92,6 +92,35 @@ python scripts\audit_tags.py --status UNIMPLEMENTED
 | `BLOCKCLOCK_DISPLAY_LOG` | `true` | Log each tag value sent to the clock |
 | `BLOCKCLOCK_COLOR_LOG` | `true` | ANSI colors in display log lines |
 
-## Protocol reference
+## Acknowledgements
 
-Reverse-engineered spec: [dsbaars gist](https://gist.github.com/dsbaars/33ace96982773b5dc79d46551f64d467)
+clockblock is an independent project and is not affiliated with Coinkite. It exists so BLOCKCLOCK mini owners can keep using their clocks if Coinkite's cloud backend goes offline.
+
+### Hardware & protocol
+
+| Source | Role |
+|---|---|
+| [BLOCKCLOCK mini](https://blockclockmini.com/) (Coinkite) | The device this server replaces the cloud backend for. |
+| [Coinkite pull backend](https://blockclockmini.com/) (`na.blockclockmini.com:21021`) | Original cloud service. Catalog metadata and static tag samples in `data/` were captured from this backend with `scripts/crawl_coinkite.py`. |
+| [dsbaars — Block Clock backend protocol gist](https://gist.github.com/dsbaars/33ace96982773b5dc79d46551f64d467) | Reverse-engineered TCP/CBOR wire spec: framing (`0xBC`), handshake/auth, command set, and `tag_value` shape. Includes `BACKEND_PROTOCOL.md`, `DISPLAY_MODES.md`, and `poc_query_backend.py`. |
+
+### Clock documentation (reference)
+
+| Source | Role |
+|---|---|
+| [Block Clock Push API](https://blockclockmini.com/api) | Coinkite's documented **local HTTP** API for pushing values directly to the clock on your LAN. Complementary to the pull backend clockblock implements; not required to run this server. |
+
+### Live data APIs
+
+| Source | Role |
+|---|---|
+| [CoinGecko API](https://www.coingecko.com/en/api) | Bitcoin/USD spot price (`cm.markets.price`, `coinbase.BTC-USD.spot`). |
+| [mempool.space API](https://mempool.space/docs/api) | Bitcoin block height (`cm.blockchain.block_height`) and recommended feerates (`cm.nextblock.median_fee`). |
+
+### Python libraries
+
+[cbor2](https://pypi.org/project/cbor2/) (CBOR framing), [ecdsa](https://pypi.org/project/ecdsa/) (handshake verification), [colorama](https://pypi.org/project/colorama/) (terminal colors), [tzdata](https://pypi.org/project/tzdata/) (timezone data for `datetime.world.a` and `memes.moscow_time`).
+
+### Related community project
+
+[BlockPilot](https://github.com/w3bbd3v/blockpilot) — open-source dashboard that drives the clock via the **Push API** rather than implementing the TCP pull backend. Useful context when comparing push vs. pull architectures; not a dependency of clockblock.
