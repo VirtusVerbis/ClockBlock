@@ -17,6 +17,7 @@ DEFAULT_GROUPS: list[list[str]] = [
     ["binance", "Binance", "Binance exchange data"],
     ["treas", "Treasuries", "Public company BTC holdings"],
     ["halvening", "Halvening", "Bitcoin halving countdown"],
+    ["static", "Static", "Static displays and signs"],
 ]
 
 COMMON_TAGS: list[str] = [
@@ -70,6 +71,12 @@ DEFAULT_GROUP_TAGS: dict[str, list[str]] = {
     ],
     "halvening": [
         "halvening.expected",
+    ],
+    "static": [
+        "static.bitcoin",
+        "static.all-bs",
+        "static.honey-bs",
+        "static.b-best",
     ],
 }
 

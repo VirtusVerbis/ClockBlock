@@ -2,10 +2,10 @@
   "crawled_at": "2026-08-20T03:56:29.642540+00:00",
   "source_host": "na.blockclockmini.com:21021",
   "summary": {
-    "total": 273,
-    "ok": 264,
+    "total": 274,
+    "ok": 265,
     "error": 9,
-    "static": 28,
+    "static": 29,
     "live": 236,
     "failed": 0
   },
@@ -4617,6 +4617,33 @@
         "omit_line": null
       },
       "crawled_at": "2026-08-20T03:56:15.089355+00:00"
+    },
+    "static.honey-bs": {
+      "inferred_kind": "static",
+      "group": "static",
+      "display": "=bitcoin=honey=bitcoin=honey=bitcoin=honey=bitcoin",
+      "panels_fmt": "[=bitcoin][=honey][=bitcoin][=honey][=bitcoin][=honey][=bitcoin]",
+      "tag_value": {
+        "tag": "static.honey-bs",
+        "label": "Static: Honey Bs",
+        "contents": [
+          "=bitcoin",
+          "=honey",
+          "=bitcoin",
+          "=honey",
+          "=bitcoin",
+          "=honey",
+          "=bitcoin"
+        ],
+        "tl_text": null,
+        "br_text": null,
+        "is_error": false,
+        "number": null,
+        "string": null,
+        "pair": null,
+        "omit_line": null
+      },
+      "crawled_at": "2026-08-20T08:14:00.000000+00:00"
     },
     "static.b-best": {
       "inferred_kind": "static",
