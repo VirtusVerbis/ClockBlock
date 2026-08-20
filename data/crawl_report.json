@@ -1,0 +1,19 @@
+{
+  "connection_ok": true,
+  "connection_lost": false,
+  "lost_at_phase": "values",
+  "lost_at_item": "treas.total_btc",
+  "lost_at_index": 273,
+  "lost_at_total": 273,
+  "error": null,
+  "expected_groups": 7,
+  "completed_groups": 7,
+  "expected_tags": 273,
+  "completed_values": 273,
+  "value_errors": 9,
+  "value_failed": 0,
+  "failed_groups": [],
+  "failed_tags": [],
+  "crawled_at": "2026-08-20T03:56:29.642540+00:00",
+  "source_host": "na.blockclockmini.com:21021"
+}

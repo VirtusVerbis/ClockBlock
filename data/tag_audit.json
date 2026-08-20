@@ -1,0 +1,708 @@
+{
+  "generated_at": "2026-08-20T04:02:43.045068+00:00",
+  "summary": {
+    "OK": 28
+  },
+  "tags": [
+    {
+      "tag": "static.all-bs",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "=bitcoin",
+        "=bitcoin",
+        "=bitcoin",
+        "=bitcoin",
+        "=bitcoin",
+        "=bitcoin",
+        "=bitcoin"
+      ],
+      "display": "=bitcoin=bitcoin=bitcoin=bitcoin=bitcoin=bitcoin=bitcoin",
+      "panels_fmt": "[=bitcoin][=bitcoin][=bitcoin][=bitcoin][=bitcoin][=bitcoin][=bitcoin]",
+      "number": null,
+      "label": "Static: All-Bs"
+    },
+    {
+      "tag": "static.b-best",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "=bitcoin",
+        ">",
+        "$",
+        "\u20ac",
+        "\u00a3",
+        "\u00a5",
+        "\u20a9"
+      ],
+      "display": "=bitcoin>$\u20ac\u00a3\u00a5\u20a9",
+      "panels_fmt": "[=bitcoin][>][$][\u20ac][\u00a3][\u00a5][\u20a9]",
+      "number": null,
+      "label": "Static: B-Best"
+    },
+    {
+      "tag": "static.bitcoin",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "=bitcoin",
+        "i",
+        "t",
+        "c",
+        "o",
+        "i",
+        "n"
+      ],
+      "display": "=bitcoinitcoin",
+      "panels_fmt": "[=bitcoin][i][t][c][o][i][n]",
+      "number": null,
+      "label": "Static: Bitcoin"
+    },
+    {
+      "tag": "static.sell.AED",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "A",
+        "E",
+        "D",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLAEDBUY=bitcoin",
+      "panels_fmt": "[/SELL][A][E][D][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.AUD",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "A",
+        "U",
+        "D",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLAUDBUY=bitcoin",
+      "panels_fmt": "[/SELL][A][U][D][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.BRL",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "B",
+        "R",
+        "L",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLBRLBUY=bitcoin",
+      "panels_fmt": "[/SELL][B][R][L][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.CAD",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "C",
+        "A",
+        "D",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLCADBUY=bitcoin",
+      "panels_fmt": "[/SELL][C][A][D][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.CHF",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "C",
+        "H",
+        "F",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLCHFBUY=bitcoin",
+      "panels_fmt": "[/SELL][C][H][F][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.CNY",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "C",
+        "N",
+        "Y",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLCNYBUY=bitcoin",
+      "panels_fmt": "[/SELL][C][N][Y][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.EUR",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "E",
+        "U",
+        "R",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLEURBUY=bitcoin",
+      "panels_fmt": "[/SELL][E][U][R][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.GBP",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "G",
+        "B",
+        "P",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLGBPBUY=bitcoin",
+      "panels_fmt": "[/SELL][G][B][P][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.HKD",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "H",
+        "K",
+        "D",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLHKDBUY=bitcoin",
+      "panels_fmt": "[/SELL][H][K][D][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.IDR",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "I",
+        "D",
+        "R",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLIDRBUY=bitcoin",
+      "panels_fmt": "[/SELL][I][D][R][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.ILS",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "I",
+        "L",
+        "S",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLILSBUY=bitcoin",
+      "panels_fmt": "[/SELL][I][L][S][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.INR",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "I",
+        "N",
+        "R",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLINRBUY=bitcoin",
+      "panels_fmt": "[/SELL][I][N][R][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.JPY",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "J",
+        "P",
+        "Y",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLJPYBUY=bitcoin",
+      "panels_fmt": "[/SELL][J][P][Y][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.KRW",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "K",
+        "R",
+        "W",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLKRWBUY=bitcoin",
+      "panels_fmt": "[/SELL][K][R][W][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.MXN",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "M",
+        "X",
+        "N",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLMXNBUY=bitcoin",
+      "panels_fmt": "[/SELL][M][X][N][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.MYR",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "M",
+        "Y",
+        "R",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLMYRBUY=bitcoin",
+      "panels_fmt": "[/SELL][M][Y][R][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.PLN",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "P",
+        "L",
+        "N",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLPLNBUY=bitcoin",
+      "panels_fmt": "[/SELL][P][L][N][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.RUB",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "R",
+        "U",
+        "B",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLRUBBUY=bitcoin",
+      "panels_fmt": "[/SELL][R][U][B][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.SAR",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "S",
+        "A",
+        "R",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLSARBUY=bitcoin",
+      "panels_fmt": "[/SELL][S][A][R][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.SEK",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "S",
+        "E",
+        "K",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLSEKBUY=bitcoin",
+      "panels_fmt": "[/SELL][S][E][K][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.SGD",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "S",
+        "G",
+        "D",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLSGDBUY=bitcoin",
+      "panels_fmt": "[/SELL][S][G][D][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.THB",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "T",
+        "H",
+        "B",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLTHBBUY=bitcoin",
+      "panels_fmt": "[/SELL][T][H][B][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.TRY",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "T",
+        "R",
+        "Y",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLTRYBUY=bitcoin",
+      "panels_fmt": "[/SELL][T][R][Y][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.TWD",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "T",
+        "W",
+        "D",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLTWDBUY=bitcoin",
+      "panels_fmt": "[/SELL][T][W][D][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    },
+    {
+      "tag": "static.sell.USD",
+      "groups": [
+        {
+          "short": "static",
+          "label": "Static"
+        }
+      ],
+      "group": "static/Static",
+      "status": "OK",
+      "is_error": false,
+      "panels": [
+        "/SELL",
+        "U",
+        "S",
+        "D",
+        " ",
+        "/BUY",
+        "=bitcoin"
+      ],
+      "display": "SELLUSDBUY=bitcoin",
+      "panels_fmt": "[/SELL][U][S][D][ ][/BUY][=bitcoin]",
+      "number": null,
+      "label": "Static: Sell"
+    }
+  ]
+}
