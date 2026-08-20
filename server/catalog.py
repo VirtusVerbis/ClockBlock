@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 from typing import Any
 
+from server.limits import MAX_SEARCH_LEN, MIN_SEARCH_LEN, bounded_str
+
 # Group catalog: [short_name, label, description]
 DEFAULT_GROUPS: list[list[str]] = [
     ["common", "Common", "Most commonly used"],
@@ -73,6 +75,11 @@ DEFAULT_GROUP_TAGS: dict[str, list[str]] = {
 
 _SNAPSHOT_PATH = Path(__file__).resolve().parent.parent / "data" / "catalog_snapshot.json"
 
+_CatalogTuple = tuple[list[list[str]], dict[str, list[str]], list[str]]
+_cache_mtime: float | None = None
+_cache_catalog: _CatalogTuple | None = None
+_cache_known_tags: set[str] | None = None
+
 
 def _resolve_common_tags(group_tags: dict[str, list[str]], common_tags: Any) -> list[str]:
     if isinstance(common_tags, list) and common_tags:
@@ -83,7 +90,14 @@ def _resolve_common_tags(group_tags: dict[str, list[str]], common_tags: Any) -> 
     return list(COMMON_TAGS)
 
 
-def load_catalog() -> tuple[list[list[str]], dict[str, list[str]], list[str]]:
+def _build_known_tags(group_tags: dict[str, list[str]], common_tags: list[str]) -> set[str]:
+    tags = set(common_tags)
+    for items in group_tags.values():
+        tags.update(items)
+    return tags
+
+
+def _load_catalog_from_disk() -> _CatalogTuple:
     if not _SNAPSHOT_PATH.exists():
         return DEFAULT_GROUPS, DEFAULT_GROUP_TAGS, COMMON_TAGS
     data = json.loads(_SNAPSHOT_PATH.read_text(encoding="utf-8"))
@@ -93,17 +107,37 @@ def load_catalog() -> tuple[list[list[str]], dict[str, list[str]], list[str]]:
     return groups, group_tags, common_tags
 
 
+def load_catalog() -> _CatalogTuple:
+    global _cache_mtime, _cache_catalog, _cache_known_tags
+
+    try:
+        mtime = _SNAPSHOT_PATH.stat().st_mtime if _SNAPSHOT_PATH.exists() else None
+    except OSError:
+        mtime = None
+
+    if _cache_catalog is not None and mtime == _cache_mtime:
+        return _cache_catalog
+
+    catalog = _load_catalog_from_disk()
+    _cache_mtime = mtime
+    _cache_catalog = catalog
+    _cache_known_tags = _build_known_tags(catalog[1], catalog[2])
+    return catalog
+
+
 def all_known_tags() -> set[str]:
-    _, group_tags, common_tags = load_catalog()
-    tags = set(common_tags)
-    for items in group_tags.values():
-        tags.update(items)
-    return tags
+    global _cache_known_tags
+    load_catalog()
+    assert _cache_known_tags is not None
+    return set(_cache_known_tags)
 
 
 def search_tags(query: Any) -> list[str]:
-    text = str(query or "").strip()
-    if not text:
+    text = bounded_str(query, max_len=MAX_SEARCH_LEN)
+    if text is None:
+        return []
+    text = text.strip()
+    if len(text) < MIN_SEARCH_LEN:
         return []
 
     from server.static_samples import sample_label_for_tag

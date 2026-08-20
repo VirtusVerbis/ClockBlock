@@ -1,9 +1,16 @@
 from __future__ import annotations
 
+import logging
 import os
 from dataclasses import dataclass, field
+from urllib.parse import urlparse
 
 from server.cm_circuit import CmCircuitConfig
+
+log = logging.getLogger(__name__)
+
+_DEFAULT_CM_WS_URL = "wss://bitcoin.clarkmoody.com/dashboard/ws"
+_DEFAULT_CM_PAGE_URL = "https://bitcoin.clarkmoody.com/dashboard/"
 
 
 def _env_bool(name: str, default: bool) -> bool:
@@ -27,11 +34,25 @@ def _env_float(name: str, default: float) -> float:
     return float(value)
 
 
+def _validated_url(name: str, value: str | None, *, scheme: str, default: str) -> str:
+    candidate = (value or default).strip()
+    parsed = urlparse(candidate)
+    if parsed.scheme != scheme or not parsed.netloc:
+        log.warning(
+            "invalid %s=%r (expected %s://...); using default",
+            name,
+            candidate,
+            scheme,
+        )
+        return default
+    return candidate
+
+
 @dataclass(frozen=True)
 class CmSettings:
     enabled: bool = True
-    ws_url: str = "wss://bitcoin.clarkmoody.com/dashboard/ws"
-    page_url: str = "https://bitcoin.clarkmoody.com/dashboard/"
+    ws_url: str = _DEFAULT_CM_WS_URL
+    page_url: str = _DEFAULT_CM_PAGE_URL
     refresh_seconds: int = 120
     connect_timeout: float = 5.0
     message_timeout: float = 10.0
@@ -50,6 +71,10 @@ class Settings:
     log_level: str = "INFO"
     display_log: bool = True
     color_log: bool = True
+    max_connections: int = 16
+    handshake_timeout: float = 30.0
+    idle_timeout: float = 120.0
+    max_unauth_frames: int = 3
     cm: CmSettings = field(default_factory=CmSettings)
 
     # Firmware-baked client auth key (same on every device). Used to verify handshakes.
@@ -61,10 +86,17 @@ class Settings:
     def from_env(cls) -> "Settings":
         cm = CmSettings(
             enabled=_env_bool("BLOCKCLOCK_CM_ENABLED", True),
-            ws_url=os.getenv("BLOCKCLOCK_CM_WS_URL", "wss://bitcoin.clarkmoody.com/dashboard/ws"),
-            page_url=os.getenv(
+            ws_url=_validated_url(
+                "BLOCKCLOCK_CM_WS_URL",
+                os.getenv("BLOCKCLOCK_CM_WS_URL"),
+                scheme="wss",
+                default=_DEFAULT_CM_WS_URL,
+            ),
+            page_url=_validated_url(
                 "BLOCKCLOCK_CM_PAGE_URL",
-                "https://bitcoin.clarkmoody.com/dashboard/",
+                os.getenv("BLOCKCLOCK_CM_PAGE_URL"),
+                scheme="https",
+                default=_DEFAULT_CM_PAGE_URL,
             ),
             refresh_seconds=_env_int("BLOCKCLOCK_CM_REFRESH_SECONDS", 120),
             connect_timeout=_env_float("BLOCKCLOCK_CM_CONNECT_TIMEOUT", 5.0),
@@ -89,6 +121,10 @@ class Settings:
             log_level=os.getenv("BLOCKCLOCK_LOG_LEVEL", "INFO"),
             display_log=_env_bool("BLOCKCLOCK_DISPLAY_LOG", True),
             color_log=_env_bool("BLOCKCLOCK_COLOR_LOG", True),
+            max_connections=_env_int("BLOCKCLOCK_MAX_CONNECTIONS", 16),
+            handshake_timeout=_env_float("BLOCKCLOCK_HANDSHAKE_TIMEOUT", 30.0),
+            idle_timeout=_env_float("BLOCKCLOCK_IDLE_TIMEOUT", 120.0),
+            max_unauth_frames=_env_int("BLOCKCLOCK_MAX_UNAUTH_FRAMES", 3),
             cm=cm,
         )
 

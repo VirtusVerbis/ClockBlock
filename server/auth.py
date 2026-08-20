@@ -11,6 +11,10 @@ from server.config import settings
 
 _CHALLENGE_ALPHABET = string.ascii_uppercase + string.digits
 
+_VERIFYING_KEY: VerifyingKey = SigningKey.from_string(
+    bytes.fromhex(settings.backend_auth_key_hex), curve=SECP256k1
+).get_verifying_key()
+
 
 def generate_challenge(length: int = 32) -> bytes:
     return "".join(secrets.choice(_CHALLENGE_ALPHABET) for _ in range(length)).encode(
@@ -28,11 +32,7 @@ def verify_client_signature(uuid: str, challenge: bytes, signature: bytes) -> bo
     if len(signature) != 64:
         return False
     try:
-        sk = SigningKey.from_string(
-            bytes.fromhex(settings.backend_auth_key_hex), curve=SECP256k1
-        )
-        vk: VerifyingKey = sk.get_verifying_key()
-        vk.verify_digest(
+        _VERIFYING_KEY.verify_digest(
             signature, _auth_digest(uuid, challenge), sigdecode=sigdecode_string
         )
         return True

@@ -95,6 +95,13 @@ def _fmt_field(label: str, value: Any, colored: bool) -> str:
     return f"{label}{text}"
 
 
+def _sanitize_log_value(text: Any, *, max_len: int = 200) -> str:
+    value = str(text).replace("\r", " ").replace("\n", " ")
+    if len(value) > max_len:
+        return value[: max_len - 3] + "..."
+    return value
+
+
 def format_log_line(
     *,
     client_uuid: str | None,
@@ -105,12 +112,13 @@ def format_log_line(
     colored = _use_color()
     contents = value.get("contents") or []
     panels = format_panels(contents)
-    group = groups_for_tag(tag)
-    uuid = client_uuid or "unknown"
+    group = _sanitize_log_value(groups_for_tag(tag))
+    uuid = _sanitize_log_value(client_uuid or "unknown")
     number = value.get("number")
     number_text = "null" if number is None else str(number)
-    label = value.get("label") or tag
+    label = _sanitize_log_value(value.get("label") or tag)
     label_text = f'"{label}"'
+    tag_text = _sanitize_log_value(tag)
 
     if status in (TagStatus.OK, TagStatus.PLACEHOLDER, TagStatus.SAMPLED):
         prefix_body = format_compact_display(contents)
@@ -124,7 +132,7 @@ def format_log_line(
 
     fields = [
         _fmt_field("uuid=", uuid, colored),
-        _fmt_field("tag=", tag, colored),
+        _fmt_field("tag=", tag_text, colored),
         _fmt_field("group=", group, colored),
         _fmt_field("status=", status.value, colored),
         _fmt_field("panels=", panels, colored),

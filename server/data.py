@@ -1,11 +1,9 @@
 from __future__ import annotations
 
 import asyncio
-import json
 import logging
 import time
 import urllib.error
-import urllib.request
 from copy import deepcopy
 from dataclasses import dataclass, field
 from typing import Any
@@ -14,6 +12,7 @@ from server.cm_circuit import CmCircuitBreaker
 from server.cm_client import CmClientError, fetch_cm_snapshot
 from server.cm_format import build_cm_tag_values
 from server.config import settings
+from server.http_utils import fetch_json
 
 log = logging.getLogger(__name__)
 
@@ -170,9 +169,7 @@ class DataCache:
         )
 
     def _http_json(self, url: str, timeout: float = 10.0) -> Any:
-        req = urllib.request.Request(url, headers={"User-Agent": "clockblock/0.1"})
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return json.loads(resp.read().decode("utf-8"))
+        return fetch_json(url, timeout=timeout)
 
     def _fetch_coinbase_price(self, snap: MarketSnapshot) -> None:
         if settings.cm.enabled:

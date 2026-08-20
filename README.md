@@ -170,6 +170,19 @@ python scripts\audit_tags.py --status SAMPLED
 | `BLOCKCLOCK_LOG_LEVEL` | `INFO` | Log level |
 | `BLOCKCLOCK_DISPLAY_LOG` | `true` | Log each tag value sent to the clock |
 | `BLOCKCLOCK_COLOR_LOG` | `true` | ANSI colors in display log lines |
+| `BLOCKCLOCK_MAX_CONNECTIONS` | `16` | Max concurrent TCP client sessions |
+| `BLOCKCLOCK_HANDSHAKE_TIMEOUT` | `30` | Seconds allowed to complete auth after connect |
+| `BLOCKCLOCK_IDLE_TIMEOUT` | `120` | Seconds of idle read before disconnecting a client |
+| `BLOCKCLOCK_MAX_UNAUTH_FRAMES` | `3` | Max non-auth frames before disconnecting |
+
+## Security
+
+clockblock speaks the Coinkite pull protocol (cleartext TCP/CBOR on port **21021**). Treat that port as LAN-only:
+
+- **Firewall** port 21021 to trusted hosts (your clock / local network). Do not port-forward it to the internet.
+- The ECDSA handshake key is **firmware-shared** across all BLOCKCLOCK mini devices — it proves protocol compatibility, not per-device identity. Anyone who can reach the port and knows the public protocol can authenticate.
+- Connection limits, read timeouts, CBOR nesting limits, and input length caps reduce unauthenticated DoS risk, but they are not a substitute for network isolation.
+- Clark Moody / CoinGecko fetches use HTTPS/WSS with size caps; override URLs only with trusted `https://` / `wss://` endpoints.
 
 ## Acknowledgements
 

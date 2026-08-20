@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import asyncio
 import struct
 from typing import Any
 
@@ -7,6 +8,7 @@ import cbor2
 
 MAGIC = 0xBC
 MAX_MSG_RX = 262144
+MAX_CBOR_DEPTH = 32
 
 
 def pack_frame(msg: dict[str, Any]) -> bytes:
@@ -28,14 +30,26 @@ def unpack_header(header: bytes) -> int:
     return length
 
 
-async def read_frame(reader) -> dict[str, Any]:
-    header = await reader.readexactly(4)
-    length = unpack_header(header)
-    payload = await reader.readexactly(length)
-    msg = cbor2.loads(payload)
+def decode_cbor_map(payload: bytes) -> dict[str, Any]:
+    try:
+        msg = cbor2.loads(payload, max_depth=MAX_CBOR_DEPTH)
+    except (RecursionError, ValueError, cbor2.CBORDecodeError) as exc:
+        raise ValueError("invalid CBOR") from exc
     if not isinstance(msg, dict):
         raise ValueError("CBOR payload must be a map")
     return msg
+
+
+async def read_frame(reader, *, timeout: float | None = None) -> dict[str, Any]:
+    async def _readexactly(n: int) -> bytes:
+        if timeout is None:
+            return await reader.readexactly(n)
+        return await asyncio.wait_for(reader.readexactly(n), timeout=timeout)
+
+    header = await _readexactly(4)
+    length = unpack_header(header)
+    payload = await _readexactly(length)
+    return decode_cbor_map(payload)
 
 
 async def write_frame(writer, msg: dict[str, Any]) -> None:

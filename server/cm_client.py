@@ -5,9 +5,10 @@ import json
 import logging
 import re
 import urllib.error
-import urllib.request
 from dataclasses import dataclass
 from typing import Any
+
+from server.http_utils import fetch_text
 
 log = logging.getLogger(__name__)
 
@@ -28,9 +29,7 @@ class CmClientError(Exception):
 
 
 def _fetch_page(url: str, timeout: float) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "clockblock/0.1"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+    return fetch_text(url, timeout=timeout)
 
 
 def _extract_handshake(html: str) -> tuple[str | None, str | None]:
@@ -91,7 +90,7 @@ async def fetch_cm_snapshot(
                     None, _fetch_page, page_url, page_timeout
                 )
                 c_token, s_token = _extract_handshake(html)
-            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
                 log.debug("CM page handshake skipped: %s", exc)
 
         modules: list[dict[str, Any]] = []
