@@ -6,7 +6,19 @@ import unittest
 from server.cm_circuit import CmCircuitBreaker, CmCircuitConfig, CircuitState
 from server.cm_client import CmSnapshot
 from server.cm_format import build_cm_tag_values, format_tag_value_from_sample, normalize_label
-from server.static_samples import get_fallback_tag_value
+from server.static_samples import cm_fallback_samples, get_fallback_tag_value
+
+# Sample number field captured at a slightly different moment than panel contents.
+SKIP_DRIFT_TAGS = frozenset({
+    "cm.commodity_markets.bitcoin_vs_gold_market_cap",
+    "cm.lightning.total_capacity",
+    "cm.markets.market_capitalization",
+    "cm.mining_economics.avg_fees_vs_reward",
+    "cm.treasuries.held_in_corp_treasuries",
+    "cm.tx_fees.fee_value",
+    "cm.whirlpool.tx0_volume_30_days",
+    "cm.whirlpool.unspent_capacity",
+})
 
 
 class CmCircuitTests(unittest.TestCase):
@@ -118,6 +130,93 @@ class CmFormatTests(unittest.TestCase):
         values, _ = build_cm_tag_values(snapshot, previous=previous)
         self.assertIn("cm.whirlpool.unspent_value", values)
         self.assertIn("cm.markets.price", values)
+
+    def test_btc_decimal_format(self) -> None:
+        cases = [
+            ("cm.lightning.total_capacity", 3754.59876309, ["/BTC", " ", "3", "7", "5", "4", "/.60"]),
+            ("cm.lightning.tor_capacity", 2835.23448578, ["/BTC", " ", "2", "8", "3", "5", "/.23"]),
+            ("cm.nextblock.output", 7498.15279204, ["/BTC", " ", "7", "4", "9", "8", "/.15"]),
+            ("cm.whirlpool.unspent_capacity", 5654.46518493, ["/BTC", " ", "5", "6", "5", "4", "/.47"]),
+        ]
+        for tag, value, expected in cases:
+            sample = get_fallback_tag_value(tag)
+            assert sample is not None
+            result = format_tag_value_from_sample(tag, sample, value)
+            self.assertEqual(result["contents"], expected, tag)
+
+    def test_embedded_decimal_format(self) -> None:
+        cases = [
+            (
+                "cm.commodity_markets.bitcoin_priced_in_gold",
+                16.4,
+                ["/OZ/1BTC", " ", " ", "1", "6.", "4", "/OZ"],
+            ),
+            (
+                "cm.economics.daily_value_throughput",
+                53_077_026_329.0,
+                ["/USD", "5", "3.", "0", "7", "7", "/BIL"],
+            ),
+            (
+                "cm.supply.money_supply",
+                20_072_429.25979491,
+                ["/BTC", "2", "0.", "0", "7", "2", "/MIL"],
+            ),
+            (
+                "cm.retarget.estimated_difficulty_change",
+                -0.7,
+                [" ", " ", " ", " ", "-", "0.", "7"],
+            ),
+            (
+                "cm.mining_economics.daily_phash_value",
+                31.91,
+                ["/USD", " ", " ", "3", "1.", "9", "1"],
+            ),
+        ]
+        for tag, value, expected in cases:
+            sample = get_fallback_tag_value(tag)
+            assert sample is not None
+            result = format_tag_value_from_sample(tag, sample, value)
+            self.assertEqual(result["contents"], expected, tag)
+
+    def test_scaled_integer_suffix(self) -> None:
+        cases = [
+            ("cm.blockchain.utxo_set_size", 165_832_273.0, [" ", " ", " ", "1", "6", "5", "/MIL"]),
+            ("cm.mining.difficulty", 127_479_855_693_691.0, [" ", " ", " ", "1", "2", "7", "/TRL"]),
+            ("cm.lightning.capacity_value", 259_918_523.0, ["/USD", " ", " ", "2", "5", "9", "/MIL"]),
+        ]
+        for tag, value, expected in cases:
+            sample = get_fallback_tag_value(tag)
+            assert sample is not None
+            result = format_tag_value_from_sample(tag, sample, value)
+            self.assertEqual(result["contents"], expected, tag)
+
+    def test_integer_no_decimal_marker(self) -> None:
+        cases = [
+            ("cm.mining.hash_rate_2016_blocks", 905.9, ["/EH/SECS", " ", " ", " ", "9", "0", "5"]),
+            ("cm.security.hash_rate_90_days", 921.7, ["/EH/SECS", " ", " ", " ", "9", "2", "1"]),
+            (
+                "cm.whirlpool.spent_cycle_output_30_days",
+                729.54907257,
+                ["/BTC", " ", " ", " ", "7", "2", "9"],
+            ),
+        ]
+        for tag, value, expected in cases:
+            sample = get_fallback_tag_value(tag)
+            assert sample is not None
+            result = format_tag_value_from_sample(tag, sample, value)
+            self.assertEqual(result["contents"], expected, tag)
+
+    def test_cm_sample_round_trip(self) -> None:
+        for tag, sample in cm_fallback_samples().items():
+            number = sample.get("number")
+            if number is None or tag in SKIP_DRIFT_TAGS:
+                continue
+            result = format_tag_value_from_sample(tag, sample, float(number))
+            self.assertEqual(
+                result["contents"],
+                sample["contents"],
+                f"{tag}: {result['contents']} != {sample['contents']}",
+            )
 
 
 if __name__ == "__main__":

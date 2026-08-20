@@ -77,21 +77,75 @@ def _digit_slot_indices(contents: list[str]) -> list[int]:
     return indices
 
 
+def _has_decimal_marker(panels: list[str]) -> bool:
+    for panel in panels:
+        if re.fullmatch(r"\d+\.", panel):
+            return True
+        if panel.startswith("/."):
+            return True
+        if panel == ".":
+            return True
+    return False
+
+
+def _format_embedded_decimal(contents: list[str], display_value: float) -> list[str]:
+    panels = list(contents)
+    decimal_idx = next(i for i, p in enumerate(panels) if re.fullmatch(r"\d+\.", p))
+
+    negative = display_value < 0
+    abs_value = abs(display_value)
+
+    sign_idx = next((i for i in range(decimal_idx) if panels[i] == "-"), None)
+
+    pre_slots = [i for i in range(decimal_idx) if panels[i] in (" ",) or panels[i].isdigit()]
+    post_slots: list[int] = []
+    for i in range(decimal_idx + 1, len(panels)):
+        if panels[i].startswith("/"):
+            break
+        if panels[i] in (" ",) or panels[i].isdigit():
+            post_slots.append(i)
+
+    frac_digits = len(post_slots)
+    if frac_digits > 0:
+        rounded = round(abs_value, frac_digits)
+        text = f"{rounded:.{frac_digits}f}"
+        whole_str, frac_str = text.split(".")
+    else:
+        whole_str = str(int(round(abs_value)))
+        frac_str = ""
+
+    max_whole_digits = len(pre_slots) + 1
+    whole_str_padded = whole_str[-max_whole_digits:].rjust(max_whole_digits)
+    leading_part = whole_str_padded[:-1]
+    ones_digit = whole_str_padded[-1]
+
+    leading_chars = list(leading_part.rjust(len(pre_slots)))
+    for slot, ch in zip(pre_slots, leading_chars):
+        panels[slot] = ch
+    panels[decimal_idx] = f"{ones_digit}."
+
+    for slot, ch in zip(post_slots, frac_str):
+        panels[slot] = ch
+    for slot in post_slots[len(frac_str) :]:
+        panels[slot] = " "
+
+    if sign_idx is not None:
+        panels[sign_idx] = "-" if negative else " "
+
+    return panels
+
+
 def _fill_digit_slots(contents: list[str], value: float) -> list[str]:
     panels = list(contents)
     suffix = panels[-1] if panels and panels[-1].startswith("/") else ""
     display_value = _scaled_display_value(value, suffix)
 
-    # detect decimal panel pattern like "16." in sample
     decimal_idx = next((i for i, p in enumerate(panels) if re.fullmatch(r"\d+\.", p)), None)
     if decimal_idx is not None:
-        whole = int(display_value)
-        frac = display_value - whole
-        frac_digit = int(round(frac * 10))
-        panels[decimal_idx] = f"{whole}."
-        if decimal_idx + 1 < len(panels):
-            panels[decimal_idx + 1] = str(frac_digit)
-        return panels
+        return _format_embedded_decimal(panels, display_value)
+
+    if not _has_decimal_marker(panels):
+        display_value = int(display_value)
 
     slots = _digit_slot_indices(panels)
     if not slots:
@@ -139,22 +193,21 @@ def _format_time_ago(contents: list[str], last_block_ts: float) -> list[str]:
 def _format_btc_decimal(contents: list[str], value: float) -> list[str]:
     panels = list(contents)
     whole = int(value)
-    frac = value - whole
-    frac_text = f"{frac:.2f}".split(".")[1]
-    frac_slots = [i for i, p in enumerate(panels) if p.startswith("/.")]
-    whole_slots = [i for i, p in enumerate(panels) if p.isdigit() or p == " "]
+    frac_cents = int(round((value - whole) * 100))
+    if frac_cents >= 100:
+        whole += 1
+        frac_cents = 0
+
+    digit_slots = [i for i, p in enumerate(panels) if p.isdigit()]
     whole_text = str(whole)
-    whole_digits = list(whole_text.rjust(sum(1 for i in whole_slots if panels[i] != " ")))
-    wi = 0
-    for idx in whole_slots:
-        if panels[idx] == " " and wi < len(whole_digits):
-            panels[idx] = whole_digits[wi]
-            wi += 1
-        elif panels[idx].isdigit() and wi < len(whole_digits):
-            panels[idx] = whole_digits[wi]
-            wi += 1
-    if frac_slots:
-        panels[frac_slots[0]] = f"/.{frac_text}"
+    aligned = list(whole_text.rjust(len(digit_slots)))
+    for slot, ch in zip(digit_slots, aligned):
+        panels[slot] = ch
+
+    for i, p in enumerate(panels):
+        if p.startswith("/."):
+            panels[i] = f"/.{frac_cents:02d}"
+            break
     return panels
 
 

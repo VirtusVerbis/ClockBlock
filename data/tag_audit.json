@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-08-20T05:42:14.358684+00:00",
+  "generated_at": "2026-08-20T06:07:47.593845+00:00",
   "summary": {
     "OK": 61,
     "SAMPLED": 7
@@ -22,12 +22,12 @@
         "1",
         "3",
         "3",
-        "3",
-        "4"
+        "1",
+        "5"
       ],
-      "display": "13334",
-      "panels_fmt": "[ ][ ][1][3][3][3][4]",
-      "number": 13334.0,
+      "display": "13315",
+      "panels_fmt": "[ ][ ][1][3][3][1][5]",
+      "number": 13315.0,
       "label": "Number of Bitcoin nodes reachable over the Tor network"
     },
     {
@@ -48,11 +48,11 @@
         "6",
         "9",
         "8",
-        "0"
+        "3"
       ],
-      "display": "26980",
-      "panels_fmt": "[ ][ ][2][6][9][8][0]",
-      "number": 26980.0,
+      "display": "26983",
+      "panels_fmt": "[ ][ ][2][6][9][8][3]",
+      "number": 26983.0,
       "label": "Estimate of the total number of reachable Bitcoin nodes in the network"
     },
     {
@@ -77,11 +77,11 @@
         "3",
         "2",
         "6",
-        "1"
+        "3"
       ],
-      "display": "963261",
-      "panels_fmt": "[ ][9][6][3][2][6][1]",
-      "number": 963261.0,
+      "display": "963263",
+      "panels_fmt": "[ ][9][6][3][2][6][3]",
+      "number": 963263.0,
       "label": "Number of blocks in the blockchain"
     },
     {
@@ -100,17 +100,17 @@
       "status": "OK",
       "is_error": false,
       "panels": [
+        " ",
+        " ",
+        " ",
         "1",
         "6",
         "5",
-        ".",
-        "8",
-        "3",
         "/MIL"
       ],
-      "display": "165.83MIL",
-      "panels_fmt": "[1][6][5][.][8][3][/MIL]",
-      "number": 165831593.0,
+      "display": "165MIL",
+      "panels_fmt": "[ ][ ][ ][1][6][5][/MIL]",
+      "number": 165832782.0,
       "label": "Number of unspent transaction outputs (UTXOs)"
     },
     {
@@ -129,12 +129,12 @@
         " ",
         " ",
         "1",
-        "16.",
+        "6.",
         "5",
         "/OZ"
       ],
-      "display": "OZ/1BTC116.5OZ",
-      "panels_fmt": "[/OZ/1BTC][ ][ ][1][16.][5][/OZ]",
+      "display": "OZ/1BTC16.5OZ",
+      "panels_fmt": "[/OZ/1BTC][ ][ ][1][6.][5][/OZ]",
       "number": 16.5,
       "label": "Market price of Bitcoin, priced in Gold ounces"
     },
@@ -155,12 +155,12 @@
         " ",
         "4.",
         "6",
-        "9",
+        "1",
         "/%"
       ],
-      "display": "4.69%",
-      "panels_fmt": "[ ][ ][ ][4.][6][9][/%]",
-      "number": 4.62,
+      "display": "4.61%",
+      "panels_fmt": "[ ][ ][ ][4.][6][1][/%]",
+      "number": 4.61,
       "label": "Market capitalization of Bitcoin as a percentage of gold's market cap"
     },
     {
@@ -177,15 +177,15 @@
       "panels": [
         "/USD",
         "5",
-        "53.",
+        "3.",
         "1",
-        "7",
-        "7",
+        "6",
+        "3",
         "/BIL"
       ],
-      "display": "USD553.177BIL",
-      "panels_fmt": "[/USD][5][53.][1][7][7][/BIL]",
-      "number": 53124248646.0,
+      "display": "USD53.163BIL",
+      "panels_fmt": "[/USD][5][3.][1][6][3][/BIL]",
+      "number": 53162870100.0,
       "label": "The average daily value of all outputs processed over the most recent difficulty adjustment period (2016 blocks)"
     },
     {
@@ -256,11 +256,11 @@
         " ",
         " ",
         " ",
-        "3"
+        "2"
       ],
-      "display": "SATS/BYTE3",
-      "panels_fmt": "[/SATS/BYTE][ ][ ][ ][ ][ ][3]",
-      "number": 3.0,
+      "display": "SATS/BYTE2",
+      "panels_fmt": "[/SATS/BYTE][ ][ ][ ][ ][ ][2]",
+      "number": 2.0,
       "label": "Fee required to confirm a transaction as soon as possible"
     },
     {
@@ -301,16 +301,16 @@
       "is_error": false,
       "panels": [
         "/USD",
+        " ",
+        " ",
+        "2",
         "6",
-        "1",
-        ".",
         "0",
-        "8",
         "/MIL"
       ],
-      "display": "USD61.08MIL",
-      "panels_fmt": "[/USD][6][1][.][0][8][/MIL]",
-      "number": 261082950.0,
+      "display": "USD260MIL",
+      "panels_fmt": "[/USD][ ][ ][2][6][0][/MIL]",
+      "number": 260203704.0,
       "label": "Notional value of Lightning Network capacity"
     },
     {
@@ -329,13 +329,13 @@
         " ",
         " ",
         "7",
-        "75.",
+        "5.",
         "5",
         "/%"
       ],
-      "display": "775.5%",
-      "panels_fmt": "[ ][ ][ ][7][75.][5][/%]",
-      "number": 75.46,
+      "display": "75.5%",
+      "panels_fmt": "[ ][ ][ ][7][5.][5][/%]",
+      "number": 75.49,
       "label": "Proportion of total capacity in Tor channels"
     },
     {
@@ -351,16 +351,16 @@
       "is_error": false,
       "panels": [
         "/BTC",
+        " ",
         "2",
         "8",
         "3",
-        "4",
-        "5",
-        "/.39"
+        "2",
+        "/.38"
       ],
-      "display": "BTC28345.39",
-      "panels_fmt": "[/BTC][2][8][3][4][5][/.39]",
-      "number": 2834.38794735,
+      "display": "BTC2832.38",
+      "panels_fmt": "[/BTC][ ][2][8][3][2][/.38]",
+      "number": 2832.37529559,
       "label": "Capacity of channels with at least one node on Tor"
     },
     {
@@ -401,16 +401,16 @@
       "is_error": false,
       "panels": [
         "/BTC",
+        " ",
         "3",
         "7",
         "5",
-        "6",
-        "0",
-        "/.05"
+        "2",
+        "/.04"
       ],
-      "display": "BTC37560.05",
-      "panels_fmt": "[/BTC][3][7][5][6][0][/.05]",
-      "number": 3756.04876309,
+      "display": "BTC3752.04",
+      "panels_fmt": "[/BTC][ ][3][7][5][2][/.04]",
+      "number": 3752.03611133,
       "label": "Bitcoin contained in public Lightning channels"
     },
     {
@@ -430,12 +430,12 @@
         "3",
         "6",
         "6",
-        "4",
-        "1"
+        "3",
+        "8"
       ],
-      "display": "36641",
-      "panels_fmt": "[ ][ ][3][6][6][4][1]",
-      "number": 36641.0,
+      "display": "36638",
+      "panels_fmt": "[ ][ ][3][6][6][3][8]",
+      "number": 36638.0,
       "label": "Total number of channels visible to the backing Lightning node"
     },
     {
@@ -578,14 +578,14 @@
         "/USD",
         " ",
         "1.",
-        "4",
-        "8",
-        "7",
+        "3",
+        "9",
+        "2",
         "/TRL"
       ],
-      "display": "USD1.487TRL",
-      "panels_fmt": "[/USD][ ][1.][4][8][7][/TRL]",
-      "number": 1395236947255.0,
+      "display": "USD1.392TRL",
+      "panels_fmt": "[/USD][ ][1.][3][9][2][/TRL]",
+      "number": 1392025786511.0,
       "label": "Product of market price times total mined supply"
     },
     {
@@ -612,13 +612,13 @@
         "$",
         "6",
         "9",
+        "3",
         "5",
-        "1",
         "0"
       ],
-      "display": "BTC/USD$69510",
-      "panels_fmt": "[/BTC/USD][$][6][9][5][1][0]",
-      "number": 69510.0,
+      "display": "BTC/USD$69350",
+      "panels_fmt": "[/BTC/USD][$][6][9][3][5][0]",
+      "number": 69350.0,
       "label": "Market price of Bitcoin"
     },
     {
@@ -643,7 +643,7 @@
       ],
       "display": "BTC/USD$0",
       "panels_fmt": "[/BTC/USD][$][ ][ ][ ][ ][0]",
-      "number": 0.06951,
+      "number": 0.06935,
       "label": "Bitcoin price in millions of $"
     },
     {
@@ -667,12 +667,12 @@
         " ",
         "1",
         "4",
-        "3",
-        "9"
+        "4",
+        "2"
       ],
-      "display": "SATS/1USD1439",
-      "panels_fmt": "[/SATS/1USD][ ][ ][1][4][3][9]",
-      "number": 1439.0,
+      "display": "SATS/1USD1442",
+      "panels_fmt": "[/SATS/1USD][ ][ ][1][4][4][2]",
+      "number": 1442.0,
       "label": "Value of one US Dollar, expressed in Satoshis"
     },
     {
@@ -779,15 +779,15 @@
       "is_error": false,
       "panels": [
         " ",
-        "1",
+        "3",
         "2",
         "m",
         "i",
         "n",
         "/AGO"
       ],
-      "display": "12minAGO",
-      "panels_fmt": "[ ][1][2][m][i][n][/AGO]",
+      "display": "32minAGO",
+      "panels_fmt": "[ ][3][2][m][i][n][/AGO]",
       "number": null,
       "label": "How much time has elapsed since the last block was found"
     },
@@ -811,13 +811,13 @@
         " ",
         " ",
         " ",
-        "4",
-        "6",
-        "3"
+        "7",
+        "1",
+        "1"
       ],
-      "display": "463",
-      "panels_fmt": "[ ][ ][ ][ ][4][6][3]",
-      "number": 463.0,
+      "display": "711",
+      "panels_fmt": "[ ][ ][ ][ ][7][1][1]",
+      "number": 711.0,
       "label": "Number of pending transactions in the mempool"
     },
     {
@@ -857,16 +857,16 @@
       "status": "OK",
       "is_error": false,
       "panels": [
+        " ",
+        " ",
+        " ",
         "1",
         "2",
         "7",
-        ".",
-        "4",
-        "8",
         "/TRL"
       ],
-      "display": "127.48TRL",
-      "panels_fmt": "[1][2][7][.][4][8][/TRL]",
+      "display": "127TRL",
+      "panels_fmt": "[ ][ ][ ][1][2][7][/TRL]",
       "number": 127479855693691.0,
       "label": "Required threshold for mining proof-of-work"
     },
@@ -909,15 +909,15 @@
       "panels": [
         "/EH/SECS",
         " ",
+        " ",
+        " ",
         "9",
         "0",
-        "5",
-        ".",
         "7"
       ],
-      "display": "EH/SECS905.7",
-      "panels_fmt": "[/EH/SECS][ ][9][0][5][.][7]",
-      "number": 905.7,
+      "display": "EH/SECS907",
+      "panels_fmt": "[/EH/SECS][ ][ ][ ][9][0][7]",
+      "number": 907.1,
       "label": "Estimated hash rate over the previous 2016 blocks, or one difficulty adjustment period"
     },
     {
@@ -963,11 +963,11 @@
         "2",
         "1",
         "5",
-        "3"
+        "1"
       ],
-      "display": "BTC0.02153",
-      "panels_fmt": "[/BTC][0.][0][2][1][5][3]",
-      "number": 0.02153046,
+      "display": "BTC0.02151",
+      "panels_fmt": "[/BTC][0.][0][2][1][5][1]",
+      "number": 0.02151461,
       "label": "Average transaction fees per block over the last 2016 blocks"
     },
     {
@@ -987,11 +987,11 @@
         " ",
         " ",
         "0.",
-        "7",
+        "6",
         "8"
       ],
-      "display": "0.78",
-      "panels_fmt": "[ ][ ][ ][ ][0.][7][8]",
+      "display": "0.68",
+      "panels_fmt": "[ ][ ][ ][ ][0.][6][8]",
       "number": 0.68,
       "label": "Transaction fees relative to the total block reward, last 2016 blocks"
     },
@@ -1035,14 +1035,14 @@
         "/USD",
         "2",
         "1",
+        "6",
         "7",
-        "2",
         "1",
         "9"
       ],
-      "display": "USD217219",
-      "panels_fmt": "[/USD][2][1][7][2][1][9]",
-      "number": 217219.0,
+      "display": "USD216719",
+      "panels_fmt": "[/USD][2][1][6][7][1][9]",
+      "number": 216719.0,
       "label": "Dollar value of block subsidy"
     },
     {
@@ -1062,12 +1062,12 @@
         "4",
         "9",
         "7",
-        "7",
-        "9"
+        "0",
+        "2"
       ],
-      "display": "SATS49779",
-      "panels_fmt": "[/SATS][ ][4][9][7][7][9]",
-      "number": 49779.0,
+      "display": "SATS49702",
+      "panels_fmt": "[/SATS][ ][4][9][7][0][2]",
+      "number": 49702.0,
       "label": "Expected daily mining revenue per PHash/s of hash power, expressed in Satoshis"
     },
     {
@@ -1086,13 +1086,13 @@
         " ",
         " ",
         "3",
-        "31.",
+        "1.",
         "9",
-        "1"
+        "0"
       ],
-      "display": "USD331.91",
-      "panels_fmt": "[/USD][ ][ ][3][31.][9][1]",
-      "number": 31.93,
+      "display": "USD31.90",
+      "panels_fmt": "[/USD][ ][ ][3][1.][9][0]",
+      "number": 31.9,
       "label": "Expected daily mining revenue per PHash/s of hash power, expressed in dollars"
     },
     {
@@ -1113,11 +1113,11 @@
         " ",
         " ",
         " ",
-        "2"
+        "3"
       ],
-      "display": "SAT/VB2",
-      "panels_fmt": "[/SAT/VB][ ][ ][ ][ ][ ][2]",
-      "number": 2.0,
+      "display": "SAT/VB3",
+      "panels_fmt": "[/SAT/VB][ ][ ][ ][ ][ ][3]",
+      "number": 3.0,
       "label": "Median fee rate predicted for next block"
     },
     {
@@ -1133,16 +1133,16 @@
       "is_error": false,
       "panels": [
         "/BTC",
-        "3",
-        "6",
-        "0",
+        " ",
         "1",
-        "8",
-        "/.41"
+        "7",
+        "6",
+        "5",
+        "/.25"
       ],
-      "display": "BTC36018.41",
-      "panels_fmt": "[/BTC][3][6][0][1][8][/.41]",
-      "number": 3601.40504861,
+      "display": "BTC1765.25",
+      "panels_fmt": "[/BTC][ ][1][7][6][5][/.25]",
+      "number": 1765.25372361,
       "label": "Total Bitcoin output amount for transactions in the next block"
     },
     {
@@ -1158,16 +1158,16 @@
       "is_error": false,
       "panels": [
         "/USD",
-        "5",
-        "0",
-        ".",
-        "3",
-        "3",
+        " ",
+        " ",
+        "1",
+        "2",
+        "2",
         "/MIL"
       ],
-      "display": "USD50.33MIL",
-      "panels_fmt": "[/USD][5][0][.][3][3][/MIL]",
-      "number": 250333665.0,
+      "display": "USD122MIL",
+      "panels_fmt": "[/USD][ ][ ][1][2][2][/MIL]",
+      "number": 122420346.0,
       "label": "Dollar value of total transaction output in the next block"
     },
     {
@@ -1185,14 +1185,14 @@
         "/BTC",
         "3.",
         "1",
-        "4",
+        "3",
         "0",
-        "1",
-        "1"
+        "3",
+        "2"
       ],
-      "display": "BTC3.14011",
-      "panels_fmt": "[/BTC][3.][1][4][0][1][1]",
-      "number": 3.12843521,
+      "display": "BTC3.13032",
+      "panels_fmt": "[/BTC][3.][1][3][0][3][2]",
+      "number": 3.1303167,
       "label": "Total Bitcoin for the next block reward"
     },
     {
@@ -1211,13 +1211,13 @@
         "2",
         "1",
         "7",
-        "4",
-        "5",
-        "8"
+        "0",
+        "8",
+        "7"
       ],
-      "display": "USD217458",
-      "panels_fmt": "[/USD][2][1][7][4][5][8]",
-      "number": 217458.0,
+      "display": "USD217087",
+      "panels_fmt": "[/USD][2][1][7][0][8][7]",
+      "number": 217087.0,
       "label": "Dollar value of total block reward in the next block"
     },
     {
@@ -1236,13 +1236,13 @@
         " ",
         " ",
         " ",
-        "4",
-        "4",
-        "4"
+        "6",
+        "7",
+        "6"
       ],
-      "display": "444",
-      "panels_fmt": "[ ][ ][ ][ ][4][4][4]",
-      "number": 444.0,
+      "display": "676",
+      "panels_fmt": "[ ][ ][ ][ ][6][7][6]",
+      "number": 676.0,
       "label": "Number of transactions to be included in next block"
     },
     {
@@ -1296,11 +1296,11 @@
         " ",
         "3",
         "8",
-        "7"
+        "5"
       ],
-      "display": "387",
-      "panels_fmt": "[ ][ ][ ][ ][3][8][7]",
-      "number": 387.0,
+      "display": "385",
+      "panels_fmt": "[ ][ ][ ][ ][3][8][5]",
+      "number": 385.0,
       "label": "Every 2016 blocks, the network adjusts the mining difficulty to moderate block issuance rate"
     },
     {
@@ -1325,10 +1325,10 @@
         " ",
         "-",
         "0.",
-        "-7"
+        "7"
       ],
-      "display": "-0.-7",
-      "panels_fmt": "[ ][ ][ ][ ][-][0.][-7]",
+      "display": "-0.7",
+      "panels_fmt": "[ ][ ][ ][ ][-][0.][7]",
       "number": -0.7,
       "label": "Predicted change in the network difficulty at the next adjustment"
     },
@@ -1352,12 +1352,12 @@
         " ",
         "/2/DAYS",
         "/16/HRS",
-        "/47/MIN",
-        "/34/SEC",
+        "/26/MIN",
+        "/21/SEC",
         "/TO/GO"
       ],
-      "display": "2/DAYS16/HRS47/MIN34/SECTO/GO",
-      "panels_fmt": "[ ][ ][/2/DAYS][/16/HRS][/47/MIN][/34/SEC][/TO/GO]",
+      "display": "2/DAYS16/HRS26/MIN21/SECTO/GO",
+      "panels_fmt": "[ ][ ][/2/DAYS][/16/HRS][/26/MIN][/21/SEC][/TO/GO]",
       "number": null,
       "label": "Estimated date of the next difficulty adjustment"
     },
@@ -1375,15 +1375,15 @@
       "panels": [
         "/USD",
         "1",
-        "13.",
+        "3.",
         "8",
         "2",
-        "4",
+        "0",
         "/BIL"
       ],
-      "display": "USD113.824BIL",
-      "panels_fmt": "[/USD][1][13.][8][2][4][/BIL]",
-      "number": 13820275400.0,
+      "display": "USD13.820BIL",
+      "panels_fmt": "[/USD][1][3.][8][2][0][/BIL]",
+      "number": 13819859763.0,
       "label": "Block subsidy plus fees, in dollar terms, over the prior 365 days"
     },
     {
@@ -1400,14 +1400,14 @@
       "panels": [
         "/EH/SECS",
         " ",
+        " ",
+        " ",
         "9",
         "2",
-        "1",
-        ".",
-        "7"
+        "1"
       ],
-      "display": "EH/SECS921.7",
-      "panels_fmt": "[/EH/SECS][ ][9][2][1][.][7]",
+      "display": "EH/SECS921",
+      "panels_fmt": "[/EH/SECS][ ][ ][ ][9][2][1]",
       "number": 921.7,
       "label": "Estimated hash rate over the previous quarter"
     },
@@ -1425,15 +1425,15 @@
       "panels": [
         "/BTC",
         "2",
-        "20.",
-        "1",
+        "0.",
+        "0",
         "7",
         "2",
         "/MIL"
       ],
-      "display": "BTC220.172MIL",
-      "panels_fmt": "[/BTC][2][20.][1][7][2][/MIL]",
-      "number": 20072463.63479491,
+      "display": "BTC20.072MIL",
+      "panels_fmt": "[/BTC][2][0.][0][7][2][/MIL]",
+      "number": 20072469.88479491,
       "label": "Total amount of Bitcoin in existence"
     },
     {
@@ -1451,13 +1451,13 @@
         " ",
         " ",
         "9",
-        "95.",
-        "6",
+        "5.",
+        "5",
         "8",
         "/%"
       ],
-      "display": "995.68%",
-      "panels_fmt": "[ ][ ][9][95.][6][8][/%]",
+      "display": "95.58%",
+      "panels_fmt": "[ ][ ][9][5.][5][8][/%]",
       "number": 95.58,
       "label": "Percentage of total potential money supply issued to date"
     },
@@ -1476,13 +1476,13 @@
         "/BTC",
         " ",
         "2.",
-        "3",
+        "2",
         "8",
         "6",
         "/MIL"
       ],
-      "display": "BTC2.386MIL",
-      "panels_fmt": "[/BTC][ ][2.][3][8][6][/MIL]",
+      "display": "BTC2.286MIL",
+      "panels_fmt": "[/BTC][ ][2.][2][8][6][/MIL]",
       "number": 2285604.06198283,
       "label": "The amount of Bitcoin held in corporate treasuries"
     },
@@ -1502,12 +1502,12 @@
         " ",
         " ",
         "1",
-        "11.",
-        "4",
+        "1.",
+        "3",
         "9"
       ],
-      "display": "111.49",
-      "panels_fmt": "[ ][ ][ ][1][11.][4][9]",
+      "display": "11.39",
+      "panels_fmt": "[ ][ ][ ][1][1.][3][9]",
       "number": 11.39,
       "label": "The proportion of the total Bitcoin supply held in corporate treasuries"
     },
@@ -1524,16 +1524,16 @@
       "is_error": false,
       "panels": [
         "/USD",
+        " ",
+        " ",
+        "1",
         "5",
         "8",
-        ".",
-        "8",
-        "7",
         "/BIL"
       ],
-      "display": "USD58.87BIL",
-      "panels_fmt": "[/USD][5][8][.][8][7][/BIL]",
-      "number": 158872338348.0,
+      "display": "USD158BIL",
+      "panels_fmt": "[/USD][ ][ ][1][5][8][/BIL]",
+      "number": 158506641699.0,
       "label": "The value of Bitcoin held in corporate treasuries"
     },
     {
@@ -1603,11 +1603,11 @@
         " ",
         " ",
         "0.",
-        "3",
+        "2",
         "9"
       ],
-      "display": "USD0.39",
-      "panels_fmt": "[/USD][ ][ ][ ][0.][3][9]",
+      "display": "USD0.29",
+      "panels_fmt": "[/USD][ ][ ][ ][0.][2][9]",
       "number": 0.29,
       "label": "Average transaction fee in dollars, over the last 2016 blocks"
     },
@@ -1649,15 +1649,15 @@
       "is_error": false,
       "panels": [
         "/BTC",
+        " ",
+        " ",
+        " ",
         "7",
         "2",
-        "9",
-        ".",
-        "5",
-        "6"
+        "9"
       ],
-      "display": "BTC729.56",
-      "panels_fmt": "[/BTC][7][2][9][.][5][6]",
+      "display": "BTC729",
+      "panels_fmt": "[/BTC][ ][ ][ ][7][2][9]",
       "number": 729.55907257,
       "label": "Amount of Whirlpool-cycled Bitcoin spent over the prior month"
     },
@@ -1675,14 +1675,14 @@
       "panels": [
         "/BTC",
         "0.",
-        "6",
+        "5",
         "5",
         "1",
         "6",
         "9"
       ],
-      "display": "BTC0.65169",
-      "panels_fmt": "[/BTC][0.][6][5][1][6][9]",
+      "display": "BTC0.55169",
+      "panels_fmt": "[/BTC][0.][5][5][1][6][9]",
       "number": 0.55169098,
       "label": "Total volume entering Whirlpool over the prior month"
     },
@@ -1699,15 +1699,15 @@
       "is_error": false,
       "panels": [
         "/BTC",
+        " ",
         "5",
         "6",
         "5",
         "4",
-        "4",
         "/.46"
       ],
-      "display": "BTC56544.46",
-      "panels_fmt": "[/BTC][5][6][5][4][4][/.46]",
+      "display": "BTC5654.46",
+      "panels_fmt": "[/BTC][ ][5][6][5][4][/.46]",
       "number": 5654.45518493,
       "label": "Amount of unspent Bitcoin in the Whirlpool system"
     },
@@ -1749,16 +1749,16 @@
       "is_error": false,
       "panels": [
         "/USD",
-        "9",
+        " ",
+        " ",
         "3",
-        ".",
-        "0",
-        "4",
+        "9",
+        "2",
         "/MIL"
       ],
-      "display": "USD93.04MIL",
-      "panels_fmt": "[/USD][9][3][.][0][4][/MIL]",
-      "number": 393041180.0,
+      "display": "USD392MIL",
+      "panels_fmt": "[/USD][ ][ ][3][9][2][/MIL]",
+      "number": 392136467.0,
       "label": "Value of Whirlpool unspent outputs"
     }
   ]
