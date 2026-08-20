@@ -86,6 +86,7 @@ def main() -> None:
     for status_name in (
         TagStatus.OK.value,
         TagStatus.PLACEHOLDER.value,
+        TagStatus.SAMPLED.value,
         TagStatus.MISSING_DATA.value,
         TagStatus.UNIMPLEMENTED.value,
         TagStatus.UNKNOWN.value,

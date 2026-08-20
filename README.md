@@ -2,6 +2,8 @@
 
 Self-hosted pull backend for the [BLOCKCLOCK mini](https://blockclockmini.com/). Implements the TCP/CBOR protocol on port **21021** so your clock can use your server instead of Coinkite's cloud.
 
+Cursor AI was used in the creation of this application.
+
 ## Quick start (Windows or Linux / Raspberry Pi)
 
 ```powershell
@@ -53,9 +55,64 @@ The values phase prints a scrollable capture log (`Group \ Tag \ Value`) and tak
 
 Core tags with live data: `cm.markets.price`, `cm.blockchain.block_height`, `cm.markets.sats_per_dollar`, `cm.nextblock.median_fee`, `coinbase.BTC-USD.spot`, `memes.moscow_time`, `datetime.world.a`.
 
-All **28 static group tags** (`static.bitcoin`, `static.b-best`, `static.sell.*`, etc.) are replayed from captured Coinkite samples in `data/tag_samples.json`. Re-run `python scripts\crawl_coinkite.py` to refresh those samples; restart the server to pick up a new file.
+All **28 static group tags** (`static.bitcoin`, `static.b-best`, `static.sell.*`, etc.) are replayed from captured Coinkite samples in `data/tag_samples.json`. Other catalog tags that do not yet have live renderers are also replayed from those samples (`status=SAMPLED`) so they can be added to the clock's favorites list. Re-run `python scripts\crawl_coinkite.py` to refresh samples; restart the server to pick up a new file.
 
-Other catalog tags return `is_error` until renderers are added.
+Unknown tags (not in the catalog) still return `is_error` on `get_value`. Use `python scripts\audit_tags.py --status SAMPLED` to list tags waiting for a live renderer.
+
+## Implementing missing tags (files to know)
+
+clockblock does **not** aim to live-render every tag in the Coinkite catalog. Most tags are replayed from captured samples so they remain addable on the clock; a smaller set has real renderers; a few are explicit placeholders. If you want live data for a tag that is not implemented yet, start with the files below.
+
+### Tag statuses
+
+| Status | Meaning |
+|---|---|
+| `OK` | Live renderer in `server/render.py` (listed in `IMPLEMENTED_TAGS`) |
+| `PLACEHOLDER` | Stub renderer — returns a fixed layout, not live data (listed in `PLACEHOLDER_TAGS`) |
+| `SAMPLED` | Replayed from a Coinkite capture in `data/tag_samples.json` — addable, but not live |
+| `MISSING_DATA` | Live renderer exists, but upstream data was unavailable for this request |
+| `UNIMPLEMENTED` | In the catalog, but no sample and no renderer (shows error panels) |
+| `UNKNOWN` | Not in the catalog at all |
+
+Run `python scripts\audit_tags.py` to classify every catalog tag and write `data\tag_audit.json`. Filter with `--status SAMPLED` or `--group cm` to narrow the list.
+
+### Where groups and tags are defined
+
+| File | What to look for |
+|---|---|
+| `data/catalog_snapshot.json` | **Full group catalog** from Coinkite: `all_groups`, `common_tags`, and `group_tags` (which tags belong to which group). Loaded at runtime by `server/catalog.py`. Re-crawl with `python scripts\crawl_coinkite.py --catalog-only`. |
+| `server/catalog.py` | Built-in fallback catalog (`DEFAULT_GROUPS`, `DEFAULT_GROUP_TAGS`, `COMMON_TAGS`) used when no snapshot exists. `all_known_tags()` is the authoritative set of tags the server recognizes. |
+| `data/tag_samples.json` | **Captured `get_value` responses** per tag (`tags.<id>.tag_value`). Tags with `inferred_kind: "static"` are treated as static replay; all other successful samples are used as fallbacks for unimplemented tags. Re-crawl with `python scripts\crawl_coinkite.py`. |
+| `server/static_samples.py` | Loads `tag_samples.json`. `get_static_tag_value()` and `get_fallback_tag_value()` are what `render_tag_value()` calls when there is no live branch. |
+
+### Where renderers are implemented
+
+| File | What to look for |
+|---|---|
+| `server/render.py` | **Primary implementation file.** `IMPLEMENTED_TAGS` — tags with live logic. `PLACEHOLDER_TAGS` — tags with stub layouts. `render_tag_value()` — add new `if tag == "..."` branches here for live or placeholder renderers. Unmatched tags fall through to `get_fallback_tag_value()` (sample replay). |
+| `server/data.py` | `MarketSnapshot` and `DataCache` — fetches live BTC price, block height, fees, etc. Extend here when a new tag needs an external API not already cached. |
+| `server/display_log.py` | `TagStatus` enum and `classify_result()` — maps a rendered value to `OK` / `PLACEHOLDER` / `SAMPLED` / etc. Update if you add a new status category. |
+| `server/tag_html.py` | HTML preview for the clock Display UI (derived from `tag_value`). Usually no changes needed for a new tag unless the layout is unusual. |
+
+### Typical workflow to add a live tag
+
+1. **Find the tag** — search `data/catalog_snapshot.json` or run `python scripts\audit_tags.py --status SAMPLED`.
+2. **Inspect the target shape** — open `data/tag_samples.json` for that tag's `tag_value` (`contents`, `label`, `number`, etc.).
+3. **Add live logic** — in `server/render.py`, add a branch in `render_tag_value()` and register the tag in `IMPLEMENTED_TAGS`. Fetch new data in `server/data.py` if needed.
+4. **Verify** — restart the server, request the tag (or run `python scripts\audit_tags.py --status OK`), and check display logs for `status=OK`.
+
+For a stub you do not plan to implement soon, add the tag to `PLACEHOLDER_TAGS` and return a fixed layout (see `halvening.expected` in `render.py`) instead of relying on sample replay.
+
+## Pull protocol commands
+
+| Command | Reply | Purpose |
+|---|---|---|
+| `get_groups` | `common_tags`, `all_groups` (push) | Group catalog |
+| `get_group` | `group_info` | Tags in one group |
+| `get_value` | `tag_value` | Rendered value for display |
+| `get_html` | `tag_html` | HTML preview for the clock Display UI (generated from `tag_value`) |
+| `search` / `find` | `group_info` | Tag search (3+ chars, `-token` excludes) |
+| `ping` | `pong` | Heartbeat |
 
 ## Display diagnostics
 
@@ -66,9 +123,14 @@ When `BLOCKCLOCK_DISPLAY_LOG=true` (default), each `get_value` request logs a li
 2026-08-19 20:06:32 [BTC/USD$69306] uuid=VABSUMHRYA tag=cm.markets.price group=cm/Coinkite Metrics status=OK panels=[/BTC/USD][$][69306][.][  ][  ][  ] number=69306.0 label="Market price of Bitcoin"
 ```
 
-**Broken tag (red `ERROR` prefix):**
+**Sampled catalog tag (orange prefix, `status=SAMPLED` — addable, not live yet):**
 ```
-2026-08-19 20:06:32 ERROR uuid=VABSUMHRYA tag=bitstamp.BTC-USD.vwap group=bitstamp/Bitstamp status=UNIMPLEMENTED panels=[-][-][-][-][-][-][-]
+2026-08-19 20:06:32 [3am/HERE3am/UTC4am/BST] uuid=VABSUMHRYA tag=datetime.world.b group=datetime/Date/Time status=SAMPLED panels=[/3am/HERE][/3am/UTC][/4am/BST][/11pm/EDT][/10pm/CDT][/8pm/MST][/8pm/PDT] number=null label="World Time (Group B)"
+```
+
+**Unknown tag (red `ERROR` prefix):**
+```
+2026-08-19 20:06:32 ERROR uuid=VABSUMHRYA tag=not.a.real.tag group=unknown/Unknown status=UNKNOWN panels=[-][-][-][-][-][-][-]
 ```
 
 Field labels (`uuid=`, `tag=`, etc.) are white; values are grey when `BLOCKCLOCK_COLOR_LOG=true` and the terminal supports ANSI (auto-off when not a TTY).
@@ -79,7 +141,7 @@ Field labels (`uuid=`, `tag=`, etc.) are white; values are grey when `BLOCKCLOCK
 python scripts\audit_tags.py
 python scripts\audit_tags.py --output data\tag_audit.json
 python scripts\audit_tags.py --group cm
-python scripts\audit_tags.py --status UNIMPLEMENTED
+python scripts\audit_tags.py --status SAMPLED
 ```
 
 ## Environment

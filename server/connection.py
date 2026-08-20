@@ -6,12 +6,13 @@ from datetime import datetime
 from typing import Any
 
 from server.auth import generate_challenge, verify_client_signature
-from server.catalog import load_catalog
+from server.catalog import load_catalog, search_tags
 from server.config import settings
 from server.data import data_cache
 from server.display_log import log_display_value
 from server.protocol import read_frame, write_frame
 from server.render import render_tag_value
+from server.tag_html import render_tag_html
 
 log = logging.getLogger(__name__)
 
@@ -84,12 +85,18 @@ class ClientSession:
         if cmd == "get_value":
             await self._reply_get_value(msg.get("arg"), reqid)
             return
+        if cmd == "get_html":
+            await self._reply_get_html(msg.get("arg"), reqid)
+            return
+        if cmd in ("search", "find"):
+            await self._reply_search(msg.get("arg"), reqid)
+            return
         if cmd == "ping":
             if reqid is not None:
                 await write_frame(self.writer, {"reqid": reqid, "pong": True})
             return
 
-        log.debug("ignored cmd=%s reqid=%s", cmd, reqid)
+        log.warning("ignored cmd=%s reqid=%s arg=%r", cmd, reqid, msg.get("arg"))
 
     async def _handle_client_auth(self, arg: dict[str, Any]) -> None:
         uuid = arg.get("uuid")
@@ -137,6 +144,22 @@ class ClientSession:
         _, group_tags, _ = load_catalog()
         tags = group_tags.get(str(group_name), [])
         await write_frame(self.writer, {"reqid": reqid, "group_info": tags})
+
+    async def _reply_search(self, query: Any, reqid: Any) -> None:
+        if reqid is None:
+            return
+        tags = search_tags(query)
+        await write_frame(self.writer, {"reqid": reqid, "group_info": tags})
+
+    async def _reply_get_html(self, tag: Any, reqid: Any) -> None:
+        if reqid is None:
+            return
+        tag_name = str(tag)
+        value = render_tag_value(tag_name, data_cache.snapshot, tz_name=self.timezone)
+        await write_frame(
+            self.writer,
+            {"reqid": reqid, "tag_html": render_tag_html(tag_name, value)},
+        )
 
     async def _reply_get_value(self, tag: Any, reqid: Any) -> None:
         if reqid is None:

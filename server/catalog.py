@@ -74,13 +74,22 @@ DEFAULT_GROUP_TAGS: dict[str, list[str]] = {
 _SNAPSHOT_PATH = Path(__file__).resolve().parent.parent / "data" / "catalog_snapshot.json"
 
 
+def _resolve_common_tags(group_tags: dict[str, list[str]], common_tags: Any) -> list[str]:
+    if isinstance(common_tags, list) and common_tags:
+        return list(common_tags)
+    common_group = group_tags.get("common") or []
+    if common_group:
+        return list(common_group)
+    return list(COMMON_TAGS)
+
+
 def load_catalog() -> tuple[list[list[str]], dict[str, list[str]], list[str]]:
     if not _SNAPSHOT_PATH.exists():
         return DEFAULT_GROUPS, DEFAULT_GROUP_TAGS, COMMON_TAGS
     data = json.loads(_SNAPSHOT_PATH.read_text(encoding="utf-8"))
     groups = data.get("all_groups", DEFAULT_GROUPS)
     group_tags = data.get("group_tags", DEFAULT_GROUP_TAGS)
-    common_tags = data.get("common_tags", COMMON_TAGS)
+    common_tags = _resolve_common_tags(group_tags, data.get("common_tags"))
     return groups, group_tags, common_tags
 
 
@@ -90,3 +99,25 @@ def all_known_tags() -> set[str]:
     for items in group_tags.values():
         tags.update(items)
     return tags
+
+
+def search_tags(query: Any) -> list[str]:
+    text = str(query or "").strip()
+    if not text:
+        return []
+
+    from server.static_samples import sample_label_for_tag
+
+    tokens = text.split()
+    include = [token.lower() for token in tokens if not token.startswith("-")]
+    exclude = [token[1:].lower() for token in tokens if token.startswith("-") and len(token) > 1]
+
+    matches: list[str] = []
+    for tag in sorted(all_known_tags()):
+        haystack = f"{tag} {sample_label_for_tag(tag)}".lower()
+        if include and not all(token in haystack for token in include):
+            continue
+        if any(token in haystack for token in exclude):
+            continue
+        matches.append(tag)
+    return matches

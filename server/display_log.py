@@ -21,6 +21,7 @@ _RESET = "\033[0m"
 class TagStatus(StrEnum):
     OK = "OK"
     PLACEHOLDER = "PLACEHOLDER"
+    SAMPLED = "SAMPLED"
     MISSING_DATA = "MISSING_DATA"
     UNIMPLEMENTED = "UNIMPLEMENTED"
     UNKNOWN = "UNKNOWN"
@@ -71,6 +72,8 @@ def classify_result(tag: str, value: dict[str, Any]) -> TagStatus:
         br_text = value.get("br_text")
         if br_text and "placeholder" in str(br_text).lower():
             return TagStatus.PLACEHOLDER
+        if tag not in IMPLEMENTED_TAGS:
+            return TagStatus.SAMPLED
         return TagStatus.OK
 
     if tag not in all_known_tags():
@@ -104,7 +107,7 @@ def format_log_line(
     label = value.get("label") or tag
     label_text = f'"{label}"'
 
-    if status in (TagStatus.OK, TagStatus.PLACEHOLDER):
+    if status in (TagStatus.OK, TagStatus.PLACEHOLDER, TagStatus.SAMPLED):
         prefix_body = format_compact_display(contents)
         prefix = f"[{prefix_body}]"
         if colored:

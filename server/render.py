@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 from server.catalog import all_known_tags
 from server.data import MarketSnapshot
-from server.static_samples import get_static_tag_value, static_tag_ids
+from server.static_samples import get_fallback_tag_value, get_static_tag_value, static_tag_ids
 
 IMPLEMENTED_TAGS: frozenset[str] = frozenset(
     {
@@ -230,7 +230,19 @@ def render_tag_value(tag: str, snap: MarketSnapshot, tz_name: str = "UTC") -> di
             "omit_line": False,
         }
 
-    if tag == "treas.pub.Strategy.hodl":
-        return _error_tag_value(tag, "Strategy - BTC held")
+    fallback = get_fallback_tag_value(tag)
+    if fallback is not None:
+        return fallback
 
-    return _error_tag_value(tag, f"{tag} (not implemented)")
+    return {
+        "tag": tag,
+        "label": tag,
+        "contents": ["-"] * 7,
+        "tl_text": tag,
+        "br_text": None,
+        "number": None,
+        "string": None,
+        "pair": None,
+        "is_error": False,
+        "omit_line": False,
+    }
